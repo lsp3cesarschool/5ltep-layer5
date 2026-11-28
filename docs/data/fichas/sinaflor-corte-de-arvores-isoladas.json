@@ -71,10 +71,10 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-11-27T08:18:33+00:00",
+   "evaluated_at": "2026-11-28T07:39:38+00:00",
    "current": true,
    "facts": {
-    "observations": 72,
+    "observations": 71,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/a1f609a7-3bcf-4639-ab86-665214e051d9#0b89295b63e4"
    },
@@ -180,30 +180,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-27T08:18:49.864229+00:00",
+   "generated_at": "2026-11-28T07:39:59.780221+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "b96a6069cb74bdaa3c5cb3ce497b0e1328da1222",
-      "date": "2026-11-27T08:18:50Z"
+      "sha": "33d8a9bf265ce64be05bb024f26814af17ab0fa9",
+      "date": "2026-11-28T07:39:59Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "dfb4ed6909f42a8035780eed1b27b837d074e266",
-      "date": "2026-11-27T12:56:43Z"
+      "sha": "c00490cbf629385d3af63e03b510b0a45fa1510b",
+      "date": "2026-11-28T12:09:48Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "b96a6069cb74bdaa3c5cb3ce497b0e1328da1222",
-      "date": "2026-11-27T08:18:50Z"
+      "sha": "33d8a9bf265ce64be05bb024f26814af17ab0fa9",
+      "date": "2026-11-28T07:39:59Z"
      }
     }
    ],
@@ -255,19 +255,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-11-27T14:56:39+00:00",
+ "generated_at": "2026-11-28T14:05:56+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "234f596f8307e371d0bfc51c4cc7080c713abb24",
-  "run_id": "46020418612"
+  "commit": "d66611b205f1613cad6dee8b4e29b882ecbf91ea",
+  "run_id": "46152891229"
  },
  "ficha": {
-  "id": "sha256:927212cd28eff54b62141450402dc57bbb2a63bfddc7c29ad53d0a46d28d85df",
+  "id": "sha256:fb5d331fcc3d0390109f59a4aa50954805a811b761df894ea1517be9d39f78d2",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-corte-de-arvores-isoladas",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/sinaflor-corte-de-arvores-isoladas.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'sinaflor-corte-de-arvores-isoladas' (IBAMA), 2026-11-27, sha256:927212cd28eff54b…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-corte-de-arvores-isoladas",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-corte-de-arvores-isoladas' (IBAMA), 2026-11-27, sha256:927212cd28eff54b…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-corte-de-arvores-isoladas"
+   "en": "5L-TEP Layer 5 record of 'sinaflor-corte-de-arvores-isoladas' (IBAMA), 2026-11-28, sha256:fb5d331fcc3d0390…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-corte-de-arvores-isoladas",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-corte-de-arvores-isoladas' (IBAMA), 2026-11-28, sha256:fb5d331fcc3d0390…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-corte-de-arvores-isoladas"
   }
  }
 }

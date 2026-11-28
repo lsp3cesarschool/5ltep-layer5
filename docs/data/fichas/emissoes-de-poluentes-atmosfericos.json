@@ -56,10 +56,10 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-11-27T08:18:33+00:00",
+   "evaluated_at": "2026-11-28T07:39:38+00:00",
    "current": true,
    "facts": {
-    "observations": 72,
+    "observations": 71,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/ed60fe6f-3e2f-4879-b194-c00f2481ff6a#05a5a3298ff1"
    },
@@ -139,30 +139,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-27T08:18:49.864229+00:00",
+   "generated_at": "2026-11-28T07:39:59.780221+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "b96a6069cb74bdaa3c5cb3ce497b0e1328da1222",
-      "date": "2026-11-27T08:18:50Z"
+      "sha": "33d8a9bf265ce64be05bb024f26814af17ab0fa9",
+      "date": "2026-11-28T07:39:59Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "dfb4ed6909f42a8035780eed1b27b837d074e266",
-      "date": "2026-11-27T12:56:43Z"
+      "sha": "c00490cbf629385d3af63e03b510b0a45fa1510b",
+      "date": "2026-11-28T12:09:48Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "b96a6069cb74bdaa3c5cb3ce497b0e1328da1222",
-      "date": "2026-11-27T08:18:50Z"
+      "sha": "33d8a9bf265ce64be05bb024f26814af17ab0fa9",
+      "date": "2026-11-28T07:39:59Z"
      }
     }
    ],
@@ -214,19 +214,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-11-27T14:56:39+00:00",
+ "generated_at": "2026-11-28T14:05:56+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "234f596f8307e371d0bfc51c4cc7080c713abb24",
-  "run_id": "46020418612"
+  "commit": "d66611b205f1613cad6dee8b4e29b882ecbf91ea",
+  "run_id": "46152891229"
  },
  "ficha": {
-  "id": "sha256:c18a3696645ecd19d1b05f14d1e1bd144f771c594f8317b467d70a316af111d4",
+  "id": "sha256:3727a141ac3fbe97d9b1c7d523f4c3ca774c25984e8eeaf2aa3710cfda928807",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=emissoes-de-poluentes-atmosfericos",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/emissoes-de-poluentes-atmosfericos.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'emissoes-de-poluentes-atmosfericos' (IBAMA), 2026-11-27, sha256:c18a3696645ecd19…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=emissoes-de-poluentes-atmosfericos",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'emissoes-de-poluentes-atmosfericos' (IBAMA), 2026-11-27, sha256:c18a3696645ecd19…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=emissoes-de-poluentes-atmosfericos"
+   "en": "5L-TEP Layer 5 record of 'emissoes-de-poluentes-atmosfericos' (IBAMA), 2026-11-28, sha256:3727a141ac3fbe97…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=emissoes-de-poluentes-atmosfericos",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'emissoes-de-poluentes-atmosfericos' (IBAMA), 2026-11-28, sha256:3727a141ac3fbe97…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=emissoes-de-poluentes-atmosfericos"
   }
  }
 }
