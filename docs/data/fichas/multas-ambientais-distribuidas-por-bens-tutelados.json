@@ -55,11 +55,11 @@
   "L4": {
    "status": "valid",
    "reason": null,
-   "rate": 0.9859154929577465,
-   "evaluated_at": "2026-11-28T07:39:38+00:00",
+   "rate": 0.9857142857142858,
+   "evaluated_at": "2026-11-29T07:16:55+00:00",
    "current": true,
    "facts": {
-    "observations": 71,
+    "observations": 70,
     "critical_in_window": 1,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/004c4ee8-5580-430e-8cec-b52ac7ea9461#34304b16a9ee"
    },
@@ -175,30 +175,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-28T07:39:59.780221+00:00",
+   "generated_at": "2026-11-29T07:17:12.378356+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "33d8a9bf265ce64be05bb024f26814af17ab0fa9",
-      "date": "2026-11-28T07:39:59Z"
+      "sha": "63d3d438d2d6aa7eb909d8432216b8da91cc830e",
+      "date": "2026-11-29T07:17:12Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "c00490cbf629385d3af63e03b510b0a45fa1510b",
-      "date": "2026-11-28T12:09:48Z"
+      "sha": "b3cc6bd489f642862fafb14a221bf6389b302255",
+      "date": "2026-11-29T12:22:45Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "33d8a9bf265ce64be05bb024f26814af17ab0fa9",
-      "date": "2026-11-28T07:39:59Z"
+      "sha": "63d3d438d2d6aa7eb909d8432216b8da91cc830e",
+      "date": "2026-11-29T07:17:12Z"
      }
     }
    ],
@@ -250,19 +250,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-11-28T14:05:56+00:00",
+ "generated_at": "2026-11-29T14:08:12+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "d66611b205f1613cad6dee8b4e29b882ecbf91ea",
-  "run_id": "46152891229"
+  "commit": "beea3d087e3422b5c7a3af1184ffa5bd3970b10d",
+  "run_id": "46271132994"
  },
  "ficha": {
-  "id": "sha256:808f6f19d545d6d8c317d6952673be63d94489b7cb24ef3b4f7ebc580f13e083",
+  "id": "sha256:198cab6f69ef93f9fee89dc731ed9f803a3d4ea5c22d0a9a452987fb38a558b8",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=multas-ambientais-distribuidas-por-bens-tutelados",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/multas-ambientais-distribuidas-por-bens-tutelados.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'multas-ambientais-distribuidas-por-bens-tutelados' (IBAMA), 2026-11-28, sha256:808f6f19d545d6d8…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=multas-ambientais-distribuidas-por-bens-tutelados",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'multas-ambientais-distribuidas-por-bens-tutelados' (IBAMA), 2026-11-28, sha256:808f6f19d545d6d8…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=multas-ambientais-distribuidas-por-bens-tutelados"
+   "en": "5L-TEP Layer 5 record of 'multas-ambientais-distribuidas-por-bens-tutelados' (IBAMA), 2026-11-29, sha256:198cab6f69ef93f9…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=multas-ambientais-distribuidas-por-bens-tutelados",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'multas-ambientais-distribuidas-por-bens-tutelados' (IBAMA), 2026-11-29, sha256:198cab6f69ef93f9…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=multas-ambientais-distribuidas-por-bens-tutelados"
   }
  }
 }
