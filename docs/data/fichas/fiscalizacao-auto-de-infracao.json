@@ -10,29 +10,44 @@
   "portal_page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao"
  },
  "qs": {
-  "kind": "none",
+  "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.2,
+  "coverage": 0.5,
   "valid_layers": [
+   "L1",
    "L4"
   ],
   "integrity": [],
-  "band": null
+  "low": 0.4328114492753623,
+  "high": 0.9328114492753623,
+  "band": "undetermined",
+  "eligible": false,
+  "missing_layers": [
+   "L2",
+   "L3"
+  ]
  },
  "layers": {
   "L1": {
-   "status": "missing",
-   "reason": "l1_level0",
-   "rate": null,
-   "evaluated_at": "2026-11-23T14:20:45+00:00",
-   "current": null,
+   "status": "valid",
+   "reason": null,
+   "rate": 0.7857,
+   "evaluated_at": "2026-11-30T14:10:54+00:00",
+   "current": true,
    "facts": {
-    "level": 0,
+    "level": 2,
     "tables": 14,
-    "verifiable": 0,
-    "conformant": 0
+    "verifiable": 14,
+    "conformant": 11
    },
-   "signals": []
+   "signals": [
+    {
+     "key": "L1:fiscalizacao-auto-de-infracao",
+     "count": 3,
+     "en": "3 of 14 verifiable file(s) do not conform to the declared schema",
+     "pt": "3 de 14 arquivo(s) verificável(is) fora do esquema declarado"
+    }
+   ]
   },
   "L2": {
    "status": "out_of_scope",
@@ -153,11 +168,11 @@
   "L4": {
    "status": "valid",
    "reason": null,
-   "rate": 0.9857142857142858,
-   "evaluated_at": "2026-11-29T07:16:55+00:00",
+   "rate": 0.9855072463768116,
+   "evaluated_at": "2026-11-30T08:07:09+00:00",
    "current": true,
    "facts": {
-    "observations": 70,
+    "observations": 69,
     "critical_in_window": 1,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9#d24cdd2783a1"
    },
@@ -165,6 +180,15 @@
   }
  },
  "findings": [
+  {
+   "layer": "L1",
+   "kind": "signal",
+   "key": "L1:fiscalizacao-auto-de-infracao",
+   "count": 3,
+   "when": null,
+   "en": "3 of 14 verifiable file(s) do not conform to the declared schema",
+   "pt": "3 de 14 arquivo(s) verificável(is) fora do esquema declarado"
+  },
   {
    "layer": "L2",
    "kind": "signal",
@@ -274,42 +298,10 @@
   {
    "layer": "L5",
    "kind": "unrecorded_change",
-   "when": "2026-11-23T14:10:20+00:00",
-   "resource_id": "b2aba344-95df-43c0-b2ba-f4353cfd9a00",
-   "en": "the bytes of resource b2aba344-95df-43c0-b2ba-f4353cfd9a00 changed between 2026-11-05 and 2026-11-23 with no change in the portal metadata",
-   "pt": "os bytes do recurso b2aba344-95df-43c0-b2ba-f4353cfd9a00 mudaram entre 2026-11-05 e 2026-11-23 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
    "when": "2026-11-25T14:45:40+00:00",
    "resource_id": "b2aba344-95df-43c0-b2ba-f4353cfd9a00",
-   "en": "the bytes of resource b2aba344-95df-43c0-b2ba-f4353cfd9a00 changed between 2026-11-23 and 2026-11-25 with no change in the portal metadata",
-   "pt": "os bytes do recurso b2aba344-95df-43c0-b2ba-f4353cfd9a00 mudaram entre 2026-11-23 e 2026-11-25 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-11-25T14:45:40+00:00",
-   "resource_id": "903120d7-9a73-46d2-8e22-93576f4f855b",
-   "en": "the bytes of resource 903120d7-9a73-46d2-8e22-93576f4f855b changed between 2026-11-23 and 2026-11-25 with no change in the portal metadata",
-   "pt": "os bytes do recurso 903120d7-9a73-46d2-8e22-93576f4f855b mudaram entre 2026-11-23 e 2026-11-25 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-11-25T14:45:40+00:00",
-   "resource_id": "160b14e2-d7d8-40aa-b06c-295575a5fb9c",
-   "en": "the bytes of resource 160b14e2-d7d8-40aa-b06c-295575a5fb9c changed between 2026-11-23 and 2026-11-25 with no change in the portal metadata",
-   "pt": "os bytes do recurso 160b14e2-d7d8-40aa-b06c-295575a5fb9c mudaram entre 2026-11-23 e 2026-11-25 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-11-25T14:45:40+00:00",
-   "resource_id": "afe30a48-eb96-4915-8f13-c4e838dae033",
-   "en": "the bytes of resource afe30a48-eb96-4915-8f13-c4e838dae033 changed between 2026-11-23 and 2026-11-25 with no change in the portal metadata",
-   "pt": "os bytes do recurso afe30a48-eb96-4915-8f13-c4e838dae033 mudaram entre 2026-11-23 e 2026-11-25 sem mudança nos metadados do portal"
+   "en": "the bytes of resource b2aba344-95df-43c0-b2ba-f4353cfd9a00 changed between 2026-11-05 and 2026-11-25 with no change in the portal metadata",
+   "pt": "os bytes do recurso b2aba344-95df-43c0-b2ba-f4353cfd9a00 mudaram entre 2026-11-05 e 2026-11-25 sem mudança nos metadados do portal"
   },
   {
    "layer": "L4",
@@ -618,6 +610,32 @@
      "67fa25c0-8869-4cd9-8938-36d4c7061e07": "1ece16e50cf0aeb7a90744d938ab55716765145882a050795c7934e7e7a9a94f"
     },
     "first_change_seen": "2026-11-11T12:39:10+00:00"
+   },
+   {
+    "key": "L1:fiscalizacao-auto-de-infracao",
+    "layer": "L1",
+    "first_reported": "2026-11-30T16:48:52+00:00",
+    "count": 3,
+    "evaluated_at": "2026-11-30T14:10:54+00:00",
+    "status": "reported",
+    "en": "3 of 14 verifiable file(s) do not conform to the declared schema",
+    "pt": "3 de 14 arquivo(s) verificável(is) fora do esquema declarado",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "f8b3c5d574bc8f374b00d5623220ca035e4999512c281690546d3424c05a4953",
+     "761dbd28-235b-4199-8613-92245416421e": "20a1a8ea7212f919c74bd25a95fc603ad61896f91561e7b4f4a851c259652cc2",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "a105bee91f5ad50dbb0bf744fa2b02b1b934bc8cd9729036e3977a6762dfbcbb",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "b677e08ce43de52e30228e72fec37dbe5cfc1a1e501ccce84b90857f8279c747",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "76287338a13015f863cf9d173275173338873a6449dc98a3eb339888b7475048",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "f72e11a000a7e93affee8f0575c01b28e9f3ef84932760d29103d0b5a6a9d2ff",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "920e148973d30d8c9044c7ad8c2cf4ad86c307bc5803f7b9c20941b57dccf85e",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "28507ab03e1ad1f14461ef13e4d657c1d7094f91e42acd6bd4878d276702b975",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "817b5ba34cfca74b6b283f4327496fbee3b235941d74dc9420b70a60f751358e",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "98d3fbc5e6c0d29eb0e467bd3978f0415bd90f8df69ade1d808b0bc6a81c6b18",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "885819ac12d792eacd1b6e6191ba7c4b523181b2404ca763c41c312667d5616d",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "3d64d5f3f62b5c3b5bd29590b4d50525aa254f46399925bee139e734f565dfdf",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "141b77ff71d7e5290b0452d0fecc75d71e9628c46b0e0bb28e2c7b975823d1d8",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "42f4386e3568ede58ba7d30cf4faf130b693117d42986d2ae221ae4f80081f4a"
+    }
    }
   ],
   "closed": [
@@ -657,22 +675,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-23T17:48:44+00:00",
+   "generated_at": "2026-11-30T16:47:40+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/layer1_summary.json",
      "commit": {
-      "sha": "afa31ddfb838eb495b24102eacec055380bf0295",
-      "date": "2026-11-23T17:48:45Z"
+      "sha": "77cd1e7d5e0e31bc7e36971023935f8c5edaea2d",
+      "date": "2026-11-30T16:47:40Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/validation.json",
      "commit": {
-      "sha": "afa31ddfb838eb495b24102eacec055380bf0295",
-      "date": "2026-11-23T17:48:45Z"
+      "sha": "2e7c5452f32721a3f1db1d8a8272581f1c66aa6a",
+      "date": "2026-11-30T16:46:03Z"
      }
     }
    ],
@@ -721,30 +739,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-29T07:17:12.378356+00:00",
+   "generated_at": "2026-11-30T08:07:31.977782+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "63d3d438d2d6aa7eb909d8432216b8da91cc830e",
-      "date": "2026-11-29T07:17:12Z"
+      "sha": "0dbfc9c318d3ed1809b73e9a146becefd832ac64",
+      "date": "2026-11-30T08:07:32Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "b3cc6bd489f642862fafb14a221bf6389b302255",
-      "date": "2026-11-29T12:22:45Z"
+      "sha": "86f1a2a234dc6149b74fd35d75ad5fa514bd0a31",
+      "date": "2026-11-30T14:12:56Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "63d3d438d2d6aa7eb909d8432216b8da91cc830e",
-      "date": "2026-11-29T07:17:12Z"
+      "sha": "0dbfc9c318d3ed1809b73e9a146becefd832ac64",
+      "date": "2026-11-30T08:07:32Z"
      }
     }
    ],
@@ -796,19 +814,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-11-29T14:08:12+00:00",
+ "generated_at": "2026-11-30T16:48:52+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "beea3d087e3422b5c7a3af1184ffa5bd3970b10d",
-  "run_id": "46271132994"
+  "commit": "87ff7f75abdd32c4e7bd5c944db3883eb31b5f06",
+  "run_id": "46466170792"
  },
  "ficha": {
-  "id": "sha256:8ed36b2a7e333482867e7916e4155cd62d4e12e97f82966ffe7cc587fe60ab94",
+  "id": "sha256:25ca3c7ff8ec6d78cba83ec0090cbbaddfdceff26d97f8ac47dd4b9cd7365ebe",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-auto-de-infracao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-11-29, sha256:8ed36b2a7e333482…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-11-29, sha256:8ed36b2a7e333482…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao"
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-11-30, sha256:25ca3c7ff8ec6d78…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-11-30, sha256:25ca3c7ff8ec6d78…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao"
   }
  }
 }
