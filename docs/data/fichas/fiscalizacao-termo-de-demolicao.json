@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.40001,
+  "low": 0.20001,
   "high": 0.90001,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-11-30T08:07:09+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-01T01:53:13+00:00",
+   "current": null,
    "facts": {
-    "observations": 69,
+    "observations": 67,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/49e2db1d-3b84-4556-9c87-e5b0dbd9e6a6#0f47809ad250"
    },
@@ -90,30 +90,6 @@
    "when": null,
    "en": "1 of 3 verifiable file(s) do not conform to the declared schema",
    "pt": "1 de 3 arquivo(s) verificável(is) fora do esquema declarado"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-11-30T16:34:53+00:00",
-   "resource_id": "0522b605-5c8e-4d04-a57a-ce217ce9bb61",
-   "en": "the bytes of resource 0522b605-5c8e-4d04-a57a-ce217ce9bb61 changed between 2026-11-23 and 2026-11-30 with no change in the portal metadata",
-   "pt": "os bytes do recurso 0522b605-5c8e-4d04-a57a-ce217ce9bb61 mudaram entre 2026-11-23 e 2026-11-30 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-11-30T16:34:57+00:00",
-   "resource_id": "9e715d83-f7eb-4dcc-b686-23252325ebbf",
-   "en": "the bytes of resource 9e715d83-f7eb-4dcc-b686-23252325ebbf changed between 2026-11-23 and 2026-11-30 with no change in the portal metadata",
-   "pt": "os bytes do recurso 9e715d83-f7eb-4dcc-b686-23252325ebbf mudaram entre 2026-11-23 e 2026-11-30 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-11-30T16:34:59+00:00",
-   "resource_id": "e62430da-5c2e-4447-94f7-bd2d92496137",
-   "en": "the bytes of resource e62430da-5c2e-4447-94f7-bd2d92496137 changed between 2026-11-23 and 2026-11-30 with no change in the portal metadata",
-   "pt": "os bytes do recurso e62430da-5c2e-4447-94f7-bd2d92496137 mudaram entre 2026-11-23 e 2026-11-30 sem mudança nos metadados do portal"
   }
  ],
  "outcomes": {
@@ -205,30 +181,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-30T08:07:31.977782+00:00",
+   "generated_at": "2026-12-01T01:53:29.112566+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "0dbfc9c318d3ed1809b73e9a146becefd832ac64",
-      "date": "2026-11-30T08:07:32Z"
+      "sha": "6d4cc703c867d4c042cea569a7be324a2fc87fbf",
+      "date": "2026-12-01T01:53:29Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "86f1a2a234dc6149b74fd35d75ad5fa514bd0a31",
-      "date": "2026-11-30T14:12:56Z"
+      "sha": "d7ea6b347dea6921df9ee098d02af3c941c27511",
+      "date": "2026-12-01T21:49:05Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "0dbfc9c318d3ed1809b73e9a146becefd832ac64",
-      "date": "2026-11-30T08:07:32Z"
+      "sha": "6d4cc703c867d4c042cea569a7be324a2fc87fbf",
+      "date": "2026-12-01T01:53:29Z"
      }
     }
    ],
@@ -280,19 +256,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-11-30T16:48:52+00:00",
+ "generated_at": "2026-12-01T23:43:18+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "87ff7f75abdd32c4e7bd5c944db3883eb31b5f06",
-  "run_id": "46466170792"
+  "commit": "08834ec7bc25f7105f1bc0d8e9cc66a742a71009",
+  "run_id": "46772422086"
  },
  "ficha": {
-  "id": "sha256:f98b19fb3729fe251f5d9b960cb028b4565dc6a0b87a9c696f51858ce1cf5959",
+  "id": "sha256:3b7a0c93497c25dbe4d01fa727cda025ed1d9172f0df3f0782645599ee220d47",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-demolicao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-termo-de-demolicao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-demolicao' (IBAMA), 2026-11-30, sha256:f98b19fb3729fe25…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-demolicao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-demolicao' (IBAMA), 2026-11-30, sha256:f98b19fb3729fe25…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-demolicao"
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-demolicao' (IBAMA), 2026-12-01, sha256:3b7a0c93497c25db…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-demolicao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-demolicao' (IBAMA), 2026-12-01, sha256:3b7a0c93497c25db…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-demolicao"
   }
  }
 }

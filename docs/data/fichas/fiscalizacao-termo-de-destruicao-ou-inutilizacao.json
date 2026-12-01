@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.38,
-  "high": 0.88,
+  "low": 0.18,
+  "high": 0.8799999999999999,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-11-30T08:07:09+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-01T01:53:13+00:00",
+   "current": null,
    "facts": {
-    "observations": 69,
+    "observations": 67,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/656f3fbb-febc-428a-9e01-2e2d4d54adab#3e6dfb350f30"
    },
@@ -90,46 +90,6 @@
    "when": null,
    "en": "2 of 5 verifiable file(s) do not conform to the declared schema",
    "pt": "2 de 5 arquivo(s) verificável(is) fora do esquema declarado"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-11-30T16:35:00+00:00",
-   "resource_id": "e2279c55-804e-409b-aaaf-1b7408d8ca52",
-   "en": "the bytes of resource e2279c55-804e-409b-aaaf-1b7408d8ca52 changed between 2026-11-23 and 2026-11-30 with no change in the portal metadata",
-   "pt": "os bytes do recurso e2279c55-804e-409b-aaaf-1b7408d8ca52 mudaram entre 2026-11-23 e 2026-11-30 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-11-30T16:35:05+00:00",
-   "resource_id": "13f87098-c079-458d-93b6-810b708eb1e3",
-   "en": "the bytes of resource 13f87098-c079-458d-93b6-810b708eb1e3 changed between 2026-11-23 and 2026-11-30 with no change in the portal metadata",
-   "pt": "os bytes do recurso 13f87098-c079-458d-93b6-810b708eb1e3 mudaram entre 2026-11-23 e 2026-11-30 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-11-30T16:35:09+00:00",
-   "resource_id": "17d20dcb-1848-4f8a-a972-fa7dfe4a1e7f",
-   "en": "the bytes of resource 17d20dcb-1848-4f8a-a972-fa7dfe4a1e7f changed between 2026-11-23 and 2026-11-30 with no change in the portal metadata",
-   "pt": "os bytes do recurso 17d20dcb-1848-4f8a-a972-fa7dfe4a1e7f mudaram entre 2026-11-23 e 2026-11-30 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-11-30T16:35:12+00:00",
-   "resource_id": "62d099c5-e2b2-4e24-874e-46374cf9fa9e",
-   "en": "the bytes of resource 62d099c5-e2b2-4e24-874e-46374cf9fa9e changed between 2026-11-23 and 2026-11-30 with no change in the portal metadata",
-   "pt": "os bytes do recurso 62d099c5-e2b2-4e24-874e-46374cf9fa9e mudaram entre 2026-11-23 e 2026-11-30 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-11-30T16:35:14+00:00",
-   "resource_id": "0d58b13b-3909-43da-a242-11a3e95100f5",
-   "en": "the bytes of resource 0d58b13b-3909-43da-a242-11a3e95100f5 changed between 2026-11-23 and 2026-11-30 with no change in the portal metadata",
-   "pt": "os bytes do recurso 0d58b13b-3909-43da-a242-11a3e95100f5 mudaram entre 2026-11-23 e 2026-11-30 sem mudança nos metadados do portal"
   }
  ],
  "outcomes": {
@@ -223,30 +183,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-30T08:07:31.977782+00:00",
+   "generated_at": "2026-12-01T01:53:29.112566+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "0dbfc9c318d3ed1809b73e9a146becefd832ac64",
-      "date": "2026-11-30T08:07:32Z"
+      "sha": "6d4cc703c867d4c042cea569a7be324a2fc87fbf",
+      "date": "2026-12-01T01:53:29Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "86f1a2a234dc6149b74fd35d75ad5fa514bd0a31",
-      "date": "2026-11-30T14:12:56Z"
+      "sha": "d7ea6b347dea6921df9ee098d02af3c941c27511",
+      "date": "2026-12-01T21:49:05Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "0dbfc9c318d3ed1809b73e9a146becefd832ac64",
-      "date": "2026-11-30T08:07:32Z"
+      "sha": "6d4cc703c867d4c042cea569a7be324a2fc87fbf",
+      "date": "2026-12-01T01:53:29Z"
      }
     }
    ],
@@ -298,19 +258,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-11-30T16:48:52+00:00",
+ "generated_at": "2026-12-01T23:43:18+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "87ff7f75abdd32c4e7bd5c944db3883eb31b5f06",
-  "run_id": "46466170792"
+  "commit": "08834ec7bc25f7105f1bc0d8e9cc66a742a71009",
+  "run_id": "46772422086"
  },
  "ficha": {
-  "id": "sha256:fe2ef95e6c898154b8a15b9a656e1312edd322be945ddd2ab45075662b79d994",
+  "id": "sha256:ce072abfbf0380ec753fd556e0358af16005cfad223fcd9936058e293e6113bf",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-termo-de-destruicao-ou-inutilizacao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-11-30, sha256:fe2ef95e6c898154…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-11-30, sha256:fe2ef95e6c898154…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao"
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-12-01, sha256:ce072abfbf0380ec…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-12-01, sha256:ce072abfbf0380ec…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao"
   }
  }
 }
