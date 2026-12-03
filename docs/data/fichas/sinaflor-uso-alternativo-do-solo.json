@@ -71,10 +71,10 @@
    "status": "expired",
    "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-01T01:53:13+00:00",
+   "evaluated_at": "2026-12-02T02:09:21+00:00",
    "current": null,
    "facts": {
-    "observations": 67,
+    "observations": 63,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/bd827dc1-ca3d-41c7-b554-5fdbaee77a2e#46274d0c5e1d"
    },
@@ -139,14 +139,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-25T14:49:36+00:00",
+   "generated_at": "2026-12-03T04:09:10+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2/main/docs/data/layer2.json",
      "commit": {
-      "sha": "de345e6757a0450ea0d0d1d7cb46673aa57270b6",
-      "date": "2026-11-25T14:50:00Z"
+      "sha": "2cc3c2fb16493ef1cd8596d2377f549db26ed9cd",
+      "date": "2026-12-03T04:09:31Z"
      }
     }
    ],
@@ -179,30 +179,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-01T01:53:29.112566+00:00",
+   "generated_at": "2026-12-02T02:09:45.707128+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "6d4cc703c867d4c042cea569a7be324a2fc87fbf",
-      "date": "2026-12-01T01:53:29Z"
+      "sha": "737ad57c23390737767203747a9ee5ba9f1d603a",
+      "date": "2026-12-02T02:09:45Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d7ea6b347dea6921df9ee098d02af3c941c27511",
-      "date": "2026-12-01T21:49:05Z"
+      "sha": "e66710f3c74004c10951154841ffe58551623155",
+      "date": "2026-12-03T02:55:26Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "6d4cc703c867d4c042cea569a7be324a2fc87fbf",
-      "date": "2026-12-01T01:53:29Z"
+      "sha": "737ad57c23390737767203747a9ee5ba9f1d603a",
+      "date": "2026-12-02T02:09:45Z"
      }
     }
    ],
@@ -254,19 +254,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-01T23:43:18+00:00",
+ "generated_at": "2026-12-03T04:50:50+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "08834ec7bc25f7105f1bc0d8e9cc66a742a71009",
-  "run_id": "46772422086"
+  "commit": "af15d019ae0f091829703cef8aa07b8e9aef3066",
+  "run_id": "47038217165"
  },
  "ficha": {
-  "id": "sha256:22638c8d1d38b37a23c58347d2f6d5604ab72946bbc69995d25789717160ca71",
+  "id": "sha256:82c9eabda6f04d7c21cc23377843bc509f4b937c88973f983012f4a86c27c06c",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-uso-alternativo-do-solo",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/sinaflor-uso-alternativo-do-solo.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'sinaflor-uso-alternativo-do-solo' (IBAMA), 2026-12-01, sha256:22638c8d1d38b37a…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-uso-alternativo-do-solo",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-uso-alternativo-do-solo' (IBAMA), 2026-12-01, sha256:22638c8d1d38b37a…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-uso-alternativo-do-solo"
+   "en": "5L-TEP Layer 5 record of 'sinaflor-uso-alternativo-do-solo' (IBAMA), 2026-12-03, sha256:82c9eabda6f04d7c…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-uso-alternativo-do-solo",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-uso-alternativo-do-solo' (IBAMA), 2026-12-03, sha256:82c9eabda6f04d7c…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-uso-alternativo-do-solo"
   }
  }
 }

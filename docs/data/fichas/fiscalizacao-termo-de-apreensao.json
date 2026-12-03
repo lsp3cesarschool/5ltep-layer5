@@ -4,9 +4,9 @@
   "title": "Fiscalização - termo de apreensão",
   "id": "89568872-a865-4e19-8a7c-6f11965a3195",
   "resources": 18,
-  "last_change": "2026-11-25T21:37:13+00:00",
+  "last_change": "2026-12-02T02:09:21+00:00",
   "last_type": "CONTENT_MOD",
-  "entity": "https://dadosabertos.ibama.gov.br/dataset/89568872-a865-4e19-8a7c-6f11965a3195#5bd6c22c3dd3",
+  "entity": "https://dadosabertos.ibama.gov.br/dataset/89568872-a865-4e19-8a7c-6f11965a3195#96f2822f8e6a",
   "portal_page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-apreensao"
  },
  "qs": {
@@ -33,7 +33,7 @@
    "reason": null,
    "rate": 0.8571,
    "evaluated_at": "2026-11-30T14:33:01+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "level": 1,
     "tables": 7,
@@ -53,7 +53,7 @@
    "status": "missing",
    "reason": "l2_not_evaluated",
    "rate": null,
-   "evaluated_at": "2026-11-25T14:49:36+00:00",
+   "evaluated_at": "2026-12-03T04:09:10+00:00",
    "current": null,
    "facts": {
     "rules": [],
@@ -85,12 +85,12 @@
    "status": "expired",
    "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-01T01:53:13+00:00",
+   "evaluated_at": "2026-12-02T02:09:21+00:00",
    "current": null,
    "facts": {
-    "observations": 67,
+    "observations": 63,
     "critical_in_window": 0,
-    "entity": "https://dadosabertos.ibama.gov.br/dataset/89568872-a865-4e19-8a7c-6f11965a3195#5bd6c22c3dd3"
+    "entity": "https://dadosabertos.ibama.gov.br/dataset/89568872-a865-4e19-8a7c-6f11965a3195#96f2822f8e6a"
    },
    "signals": [
     {
@@ -106,12 +106,6 @@
      "when": "2026-11-25T21:37:13+00:00",
      "en": "9 resource URL(s) changed (9 moved from dadosabertos.ibama.gov.br to stibamadadosabertosprd.blob.core.windows.net; 9 zip → plain file)",
      "pt": "9 URL(s) de recurso alterada(s) (9 movida(s) de dadosabertos.ibama.gov.br para stibamadadosabertosprd.blob.core.windows.net; 9 zip → arquivo simples)"
-    },
-    {
-     "key": "L4:cross_check:fiscalizacao-termo-de-apreensao",
-     "count": 1,
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente"
     }
    ]
   }
@@ -143,15 +137,6 @@
    "when": "2026-11-25T21:37:13+00:00",
    "en": "9 resource URL(s) changed (9 moved from dadosabertos.ibama.gov.br to stibamadadosabertosprd.blob.core.windows.net; 9 zip → plain file)",
    "pt": "9 URL(s) de recurso alterada(s) (9 movida(s) de dadosabertos.ibama.gov.br para stibamadadosabertosprd.blob.core.windows.net; 9 zip → arquivo simples)"
-  },
-  {
-   "layer": "L4",
-   "kind": "signal",
-   "key": "L4:cross_check:fiscalizacao-termo-de-apreensao",
-   "count": 1,
-   "when": null,
-   "en": "unreconciled divergence in the independent cross-check",
-   "pt": "divergência não reconciliada no cross-check independente"
   },
   {
    "layer": "L2",
@@ -264,36 +249,6 @@
      "e8f66578-2df7-424e-bd85-bcbf260243a9": "b42d6c7c28de64591315d9a8780d81b13ca2a51470a40b9d66a4247571ac3a0d"
     },
     "first_change_seen": "2026-11-30T16:48:52+00:00"
-   },
-   {
-    "key": "L4:cross_check:fiscalizacao-termo-de-apreensao",
-    "layer": "L4",
-    "first_reported": "2026-12-01T23:43:18+00:00",
-    "count": 1,
-    "evaluated_at": "2026-12-01T01:53:13+00:00",
-    "status": "reported",
-    "en": "unreconciled divergence in the independent cross-check",
-    "pt": "divergência não reconciliada no cross-check independente",
-    "digests": {
-     "3364a902-067a-469a-bd9a-b865d234eed9": "f92db55212b73e4be92a3e9777f3d7b3415a77bb0f029da9ea7404b11c96a8ec",
-     "67c67a93-f99e-4764-b0ee-4a2911d79c7a": "78530c50d3776adf5c14caf260ca15fcae37e7c2d6e0ea9e0d609e5da77f075e",
-     "27242a34-0690-436a-83e9-572f2e9cbc0e": "3091b98113b667da9d7e10a2f7433691f0cd07fa87c3955bbdcc881f3bd67b12",
-     "beab1a59-3fd2-4e00-871d-0d2052ef2425": "704c6850d8eaf9d93408539c89555e9bc064a8e629657687207dae90c87d4096",
-     "0c3335d3-cd37-48f6-9785-9de6864dfeb8": "94572a53253d402a2450b134465e8b2cdc10a4353cf1ad2ceb5ba7c822b90706",
-     "26063153-1102-4cc1-ba71-df8f2bb00727": "ec267785cf69970c14a845744fabf24e3697507ceaf31c43c7b6b14d24ce172b",
-     "081627a0-d158-44a8-88b0-600929e93526": "a5df90a164b6e069e4e164deaec9cc6aaad55d26db16a6686d80ec9bfe217ab3",
-     "122931cd-78da-4064-87b6-3f2a89406c61": "4b09e2d7c7527084628799cc308a39c7e08209ac151b56ac61dc2a0f30225160",
-     "27706b6b-e099-4cd7-bb87-2a45a47f9446": "f6f5bf786e50fd3a570b687078c38b3a10cd6c37e9162966c4fd0ec62a120102",
-     "10869c00-3e91-4da2-99a9-e73c976a9af6": "4603768bab8708514cdbc8693b0900e8c429cad99c84b81ee2c116b5a125b7cd",
-     "4d0993b3-3fc3-4708-b617-7e86485dbb99": "aeef0517567b0b2f2a2e61d10cfb2af8c9815a978eff15025217b1a395e711ea",
-     "f7195f5e-26ac-444a-ad98-d1bd69081d58": "abd5f02be35b61b92502de521b91ce97a5409cff9e88b25d6b04d4e3a17ad327",
-     "c49419ca-efed-4090-a32e-565c2ec68084": "9e63646dde96fef2b437a64e8c080081a228df13bcac419c7aba55e856f396a7",
-     "497ac942-f584-415c-bed8-a5bb09f97463": "8fedd2d6ef2b5e0073333173ab52c90515f4a2e34fe1317042d70fcf9cb95e5b",
-     "76095503-a1e2-4e5d-8f02-fd05aa632522": "e332556ae6729b64f55e4e73bab3413a3af60ca781df41b0b5dc0aa77ee1446d",
-     "a96d568d-2beb-44bd-84ce-19522dd0f856": "1c6066bab88070dd1592b02fea5424c5b8325afb9b2e9385f73669dbc6d539ac",
-     "3b99c21e-30b2-410b-8823-356bb73012e0": "4090a12a865fa8cefb0d891f45fbef5600776f5e1550b14b13d6405f28701ee7",
-     "e8f66578-2df7-424e-bd85-bcbf260243a9": "fd10b558110330bbe3a6482a962018ce45ffb098de7bd7e2b7895687d1a1038e"
-    }
    }
   ],
   "closed": [
@@ -364,6 +319,40 @@
     "dataset": "fiscalizacao-termo-de-apreensao",
     "outcome": "remediated_observed",
     "at": "2026-11-25T15:30:11+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-01T23:43:18+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-01T01:53:13+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "3364a902-067a-469a-bd9a-b865d234eed9": "f92db55212b73e4be92a3e9777f3d7b3415a77bb0f029da9ea7404b11c96a8ec",
+     "67c67a93-f99e-4764-b0ee-4a2911d79c7a": "78530c50d3776adf5c14caf260ca15fcae37e7c2d6e0ea9e0d609e5da77f075e",
+     "27242a34-0690-436a-83e9-572f2e9cbc0e": "3091b98113b667da9d7e10a2f7433691f0cd07fa87c3955bbdcc881f3bd67b12",
+     "beab1a59-3fd2-4e00-871d-0d2052ef2425": "704c6850d8eaf9d93408539c89555e9bc064a8e629657687207dae90c87d4096",
+     "0c3335d3-cd37-48f6-9785-9de6864dfeb8": "94572a53253d402a2450b134465e8b2cdc10a4353cf1ad2ceb5ba7c822b90706",
+     "26063153-1102-4cc1-ba71-df8f2bb00727": "ec267785cf69970c14a845744fabf24e3697507ceaf31c43c7b6b14d24ce172b",
+     "081627a0-d158-44a8-88b0-600929e93526": "a5df90a164b6e069e4e164deaec9cc6aaad55d26db16a6686d80ec9bfe217ab3",
+     "122931cd-78da-4064-87b6-3f2a89406c61": "4b09e2d7c7527084628799cc308a39c7e08209ac151b56ac61dc2a0f30225160",
+     "27706b6b-e099-4cd7-bb87-2a45a47f9446": "f6f5bf786e50fd3a570b687078c38b3a10cd6c37e9162966c4fd0ec62a120102",
+     "10869c00-3e91-4da2-99a9-e73c976a9af6": "4603768bab8708514cdbc8693b0900e8c429cad99c84b81ee2c116b5a125b7cd",
+     "4d0993b3-3fc3-4708-b617-7e86485dbb99": "aeef0517567b0b2f2a2e61d10cfb2af8c9815a978eff15025217b1a395e711ea",
+     "f7195f5e-26ac-444a-ad98-d1bd69081d58": "abd5f02be35b61b92502de521b91ce97a5409cff9e88b25d6b04d4e3a17ad327",
+     "c49419ca-efed-4090-a32e-565c2ec68084": "9e63646dde96fef2b437a64e8c080081a228df13bcac419c7aba55e856f396a7",
+     "497ac942-f584-415c-bed8-a5bb09f97463": "8fedd2d6ef2b5e0073333173ab52c90515f4a2e34fe1317042d70fcf9cb95e5b",
+     "76095503-a1e2-4e5d-8f02-fd05aa632522": "e332556ae6729b64f55e4e73bab3413a3af60ca781df41b0b5dc0aa77ee1446d",
+     "a96d568d-2beb-44bd-84ce-19522dd0f856": "1c6066bab88070dd1592b02fea5424c5b8325afb9b2e9385f73669dbc6d539ac",
+     "3b99c21e-30b2-410b-8823-356bb73012e0": "4090a12a865fa8cefb0d891f45fbef5600776f5e1550b14b13d6405f28701ee7",
+     "e8f66578-2df7-424e-bd85-bcbf260243a9": "fd10b558110330bbe3a6482a962018ce45ffb098de7bd7e2b7895687d1a1038e"
+    },
+    "first_change_seen": "2026-12-03T04:50:50+00:00",
+    "key": "L4:cross_check:fiscalizacao-termo-de-apreensao",
+    "dataset": "fiscalizacao-termo-de-apreensao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-03T04:50:50+00:00"
    }
   ]
  },
@@ -395,14 +384,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-25T14:49:36+00:00",
+   "generated_at": "2026-12-03T04:09:10+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2/main/docs/data/layer2.json",
      "commit": {
-      "sha": "de345e6757a0450ea0d0d1d7cb46673aa57270b6",
-      "date": "2026-11-25T14:50:00Z"
+      "sha": "2cc3c2fb16493ef1cd8596d2377f549db26ed9cd",
+      "date": "2026-12-03T04:09:31Z"
      }
     }
    ],
@@ -435,30 +424,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-01T01:53:29.112566+00:00",
+   "generated_at": "2026-12-02T02:09:45.707128+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "6d4cc703c867d4c042cea569a7be324a2fc87fbf",
-      "date": "2026-12-01T01:53:29Z"
+      "sha": "737ad57c23390737767203747a9ee5ba9f1d603a",
+      "date": "2026-12-02T02:09:45Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d7ea6b347dea6921df9ee098d02af3c941c27511",
-      "date": "2026-12-01T21:49:05Z"
+      "sha": "e66710f3c74004c10951154841ffe58551623155",
+      "date": "2026-12-03T02:55:26Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "6d4cc703c867d4c042cea569a7be324a2fc87fbf",
-      "date": "2026-12-01T01:53:29Z"
+      "sha": "737ad57c23390737767203747a9ee5ba9f1d603a",
+      "date": "2026-12-02T02:09:45Z"
      }
     }
    ],
@@ -510,19 +499,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-01T23:43:18+00:00",
+ "generated_at": "2026-12-03T04:50:50+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "08834ec7bc25f7105f1bc0d8e9cc66a742a71009",
-  "run_id": "46772422086"
+  "commit": "af15d019ae0f091829703cef8aa07b8e9aef3066",
+  "run_id": "47038217165"
  },
  "ficha": {
-  "id": "sha256:1012df22d3d27df3777d53ad1e3eb74c60095aebb2cd0497390bdb71295d3152",
+  "id": "sha256:7531e9d33252aeca0e936e954012be1eeac798e70c98cf77874ce4f2c5a9d9d7",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-apreensao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-termo-de-apreensao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-apreensao' (IBAMA), 2026-12-01, sha256:1012df22d3d27df3…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-apreensao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-apreensao' (IBAMA), 2026-12-01, sha256:1012df22d3d27df3…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-apreensao"
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-apreensao' (IBAMA), 2026-12-03, sha256:7531e9d33252aeca…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-apreensao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-apreensao' (IBAMA), 2026-12-03, sha256:7531e9d33252aeca…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-apreensao"
   }
  }
 }

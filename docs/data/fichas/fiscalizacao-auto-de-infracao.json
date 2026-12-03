@@ -12,17 +12,17 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.6,
   "valid_layers": [
-   "L1"
+   "L1",
+   "L2"
   ],
   "integrity": [],
-  "low": 0.23570999999999998,
-  "high": 0.9357099999999999,
+  "low": 0.5299181254067048,
+  "high": 0.9299181254067048,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
-   "L2",
    "L3",
    "L4"
   ]
@@ -33,7 +33,7 @@
    "reason": null,
    "rate": 0.7857,
    "evaluated_at": "2026-11-30T14:10:54+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "level": 2,
     "tables": 14,
@@ -50,32 +50,41 @@
    ]
   },
   "L2": {
-   "status": "out_of_scope",
-   "reason": "structure_changed_after",
-   "rate": 0.9697714822044944,
-   "evaluated_at": "2026-11-25T14:48:58+00:00",
-   "current": null,
+   "status": "valid",
+   "reason": null,
+   "rate": 0.9806937513556827,
+   "evaluated_at": "2026-12-03T04:08:36+00:00",
+   "current": true,
    "facts": {
     "rules": [
      "act-end-before-start",
-     "biomes-without-infraction",
      "embargo-link-without-term",
      "fact-after-issue",
      "fine-outside-legal-limits",
      "infraction-coordinates-missing-or-zero",
      "issued-over-five-years-after-fact",
-     "legal-basis-without-infraction",
      "notice-before-issue",
      "notice-date-implausible",
-     "species-without-infraction",
      "municipality-state"
     ],
-    "checks": 4041217,
-    "signals": 122160,
+    "checks": 3015086,
+    "signals": 58210,
     "not_evaluated": [
+     {
+      "rule": "biomes-without-infraction",
+      "reason": "source_resource_not_found"
+     },
+     {
+      "rule": "legal-basis-without-infraction",
+      "reason": "source_resource_not_found"
+     },
      {
       "rule": "seizure-link-without-term",
       "reason": "archive_invalid"
+     },
+     {
+      "rule": "species-without-infraction",
+      "reason": "source_resource_not_found"
      }
     ]
    },
@@ -83,68 +92,50 @@
     {
      "key": "L2:act-end-before-start",
      "count": 639,
-     "en": "639 signal(s) of rule 'Unequivocal act ending before it starts' in 87980 check(s)",
-     "pt": "639 sinal(is) da regra 'Fim do ato inequívoco anterior ao início' em 87980 verificação(ões)"
-    },
-    {
-     "key": "L2:biomes-without-infraction",
-     "count": 24132,
-     "en": "24132 signal(s) of rule 'Biome record without a matching infraction notice' in 296909 check(s)",
-     "pt": "24132 sinal(is) da regra 'Registro de bioma sem auto de infração correspondente' em 296909 verificação(ões)"
+     "en": "639 signal(s) of rule 'Unequivocal act ending before it starts' in 88277 check(s)",
+     "pt": "639 sinal(is) da regra 'Fim do ato inequívoco anterior ao início' em 88277 verificação(ões)"
     },
     {
      "key": "L2:embargo-link-without-term",
-     "count": 21950,
-     "en": "21950 signal(s) of rule 'Embargo term cited by the notice but not published' in 97202 check(s)",
-     "pt": "21950 sinal(is) da regra 'Termo de embargo citado no auto e não publicado' em 97202 verificação(ões)"
+     "count": 21982,
+     "en": "21982 signal(s) of rule 'Embargo term cited by the notice but not published' in 97239 check(s)",
+     "pt": "21982 sinal(is) da regra 'Termo de embargo citado no auto e não publicado' em 97239 verificação(ões)"
     },
     {
      "key": "L2:fact-after-issue",
-     "count": 2144,
-     "en": "2144 signal(s) of rule 'Offence dated after the infraction notice was issued' in 87983 check(s)",
-     "pt": "2144 sinal(is) da regra 'Fato infracional posterior à lavratura do auto' em 87983 verificação(ões)"
+     "count": 2150,
+     "en": "2150 signal(s) of rule 'Offence dated after the infraction notice was issued' in 88280 check(s)",
+     "pt": "2150 sinal(is) da regra 'Fato infracional posterior à lavratura do auto' em 88280 verificação(ões)"
     },
     {
      "key": "L2:fine-outside-legal-limits",
      "count": 1490,
-     "en": "1490 signal(s) of rule 'Simple fine outside the legal limits (BRL 50.00 to BRL 50,000,000.00)' in 544182 check(s)",
-     "pt": "1490 sinal(is) da regra 'Multa simples fora dos limites legais (R$ 50,00 a R$ 50.000.000,00)' em 544182 verificação(ões)"
+     "en": "1490 signal(s) of rule 'Simple fine outside the legal limits (BRL 50.00 to BRL 50,000,000.00)' in 544424 check(s)",
+     "pt": "1490 sinal(is) da regra 'Multa simples fora dos limites legais (R$ 50,00 a R$ 50.000.000,00)' em 544424 verificação(ões)"
     },
     {
      "key": "L2:infraction-coordinates-missing-or-zero",
      "count": 28362,
-     "en": "28362 signal(s) of rule 'Infraction notice without coordinates or at (0,0)' in 248090 check(s)",
-     "pt": "28362 sinal(is) da regra 'Auto de infração sem coordenada ou em (0,0)' em 248090 verificação(ões)"
+     "en": "28362 signal(s) of rule 'Infraction notice without coordinates or at (0,0)' in 248333 check(s)",
+     "pt": "28362 sinal(is) da regra 'Auto de infração sem coordenada ou em (0,0)' em 248333 verificação(ões)"
     },
     {
      "key": "L2:issued-over-five-years-after-fact",
-     "count": 1659,
-     "en": "1659 signal(s) of rule 'Notice issued more than five years after the offence' in 85839 check(s)",
-     "pt": "1659 sinal(is) da regra 'Lavratura mais de cinco anos depois do fato' em 85839 verificação(ões)"
-    },
-    {
-     "key": "L2:legal-basis-without-infraction",
-     "count": 35923,
-     "en": "35923 signal(s) of rule 'Legal basis record without a matching infraction notice' in 692775 check(s)",
-     "pt": "35923 sinal(is) da regra 'Registro de enquadramento sem auto de infração correspondente' em 692775 verificação(ões)"
+     "count": 1663,
+     "en": "1663 signal(s) of rule 'Notice issued more than five years after the offence' in 86130 check(s)",
+     "pt": "1663 sinal(is) da regra 'Lavratura mais de cinco anos depois do fato' em 86130 verificação(ões)"
     },
     {
      "key": "L2:notice-before-issue",
-     "count": 1109,
-     "en": "1109 signal(s) of rule 'Offender notified before the notice was issued' in 433868 check(s)",
-     "pt": "1109 sinal(is) da regra 'Ciência do autuado anterior à lavratura' em 433868 verificação(ões)"
-    },
-    {
-     "key": "L2:species-without-infraction",
-     "count": 3938,
-     "en": "3938 signal(s) of rule 'Specimen record without a matching infraction notice' in 38599 check(s)",
-     "pt": "3938 sinal(is) da regra 'Registro de espécime sem auto de infração correspondente' em 38599 verificação(ões)"
+     "count": 1110,
+     "en": "1110 signal(s) of rule 'Offender notified before the notice was issued' in 434125 check(s)",
+     "pt": "1110 sinal(is) da regra 'Ciência do autuado anterior à lavratura' em 434125 verificação(ões)"
     },
     {
      "key": "L2:municipality-state",
      "count": 814,
-     "en": "814 signal(s) of rule 'Municipality code consistent with the state of the same place' in 713895 check(s)",
-     "pt": "814 sinal(is) da regra 'Código do município compatível com a UF do mesmo local' em 713895 verificação(ões)"
+     "en": "814 signal(s) of rule 'Municipality code consistent with the state of the same place' in 714139 check(s)",
+     "pt": "814 sinal(is) da regra 'Código do município compatível com a UF do mesmo local' em 714139 verificação(ões)"
     }
    ]
   },
@@ -168,11 +159,11 @@
   "L4": {
    "status": "expired",
    "reason": "summary_too_old",
-   "rate": 0.9850746268656716,
-   "evaluated_at": "2026-12-01T01:53:13+00:00",
+   "rate": 0.9841269841269842,
+   "evaluated_at": "2026-12-02T02:09:21+00:00",
    "current": null,
    "facts": {
-    "observations": 67,
+    "observations": 63,
     "critical_in_window": 1,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9#d24cdd2783a1"
    },
@@ -195,35 +186,26 @@
    "key": "L2:act-end-before-start",
    "count": 639,
    "when": null,
-   "en": "639 signal(s) of rule 'Unequivocal act ending before it starts' in 87980 check(s)",
-   "pt": "639 sinal(is) da regra 'Fim do ato inequívoco anterior ao início' em 87980 verificação(ões)"
-  },
-  {
-   "layer": "L2",
-   "kind": "signal",
-   "key": "L2:biomes-without-infraction",
-   "count": 24132,
-   "when": null,
-   "en": "24132 signal(s) of rule 'Biome record without a matching infraction notice' in 296909 check(s)",
-   "pt": "24132 sinal(is) da regra 'Registro de bioma sem auto de infração correspondente' em 296909 verificação(ões)"
+   "en": "639 signal(s) of rule 'Unequivocal act ending before it starts' in 88277 check(s)",
+   "pt": "639 sinal(is) da regra 'Fim do ato inequívoco anterior ao início' em 88277 verificação(ões)"
   },
   {
    "layer": "L2",
    "kind": "signal",
    "key": "L2:embargo-link-without-term",
-   "count": 21950,
+   "count": 21982,
    "when": null,
-   "en": "21950 signal(s) of rule 'Embargo term cited by the notice but not published' in 97202 check(s)",
-   "pt": "21950 sinal(is) da regra 'Termo de embargo citado no auto e não publicado' em 97202 verificação(ões)"
+   "en": "21982 signal(s) of rule 'Embargo term cited by the notice but not published' in 97239 check(s)",
+   "pt": "21982 sinal(is) da regra 'Termo de embargo citado no auto e não publicado' em 97239 verificação(ões)"
   },
   {
    "layer": "L2",
    "kind": "signal",
    "key": "L2:fact-after-issue",
-   "count": 2144,
+   "count": 2150,
    "when": null,
-   "en": "2144 signal(s) of rule 'Offence dated after the infraction notice was issued' in 87983 check(s)",
-   "pt": "2144 sinal(is) da regra 'Fato infracional posterior à lavratura do auto' em 87983 verificação(ões)"
+   "en": "2150 signal(s) of rule 'Offence dated after the infraction notice was issued' in 88280 check(s)",
+   "pt": "2150 sinal(is) da regra 'Fato infracional posterior à lavratura do auto' em 88280 verificação(ões)"
   },
   {
    "layer": "L2",
@@ -231,8 +213,8 @@
    "key": "L2:fine-outside-legal-limits",
    "count": 1490,
    "when": null,
-   "en": "1490 signal(s) of rule 'Simple fine outside the legal limits (BRL 50.00 to BRL 50,000,000.00)' in 544182 check(s)",
-   "pt": "1490 sinal(is) da regra 'Multa simples fora dos limites legais (R$ 50,00 a R$ 50.000.000,00)' em 544182 verificação(ões)"
+   "en": "1490 signal(s) of rule 'Simple fine outside the legal limits (BRL 50.00 to BRL 50,000,000.00)' in 544424 check(s)",
+   "pt": "1490 sinal(is) da regra 'Multa simples fora dos limites legais (R$ 50,00 a R$ 50.000.000,00)' em 544424 verificação(ões)"
   },
   {
    "layer": "L2",
@@ -240,44 +222,26 @@
    "key": "L2:infraction-coordinates-missing-or-zero",
    "count": 28362,
    "when": null,
-   "en": "28362 signal(s) of rule 'Infraction notice without coordinates or at (0,0)' in 248090 check(s)",
-   "pt": "28362 sinal(is) da regra 'Auto de infração sem coordenada ou em (0,0)' em 248090 verificação(ões)"
+   "en": "28362 signal(s) of rule 'Infraction notice without coordinates or at (0,0)' in 248333 check(s)",
+   "pt": "28362 sinal(is) da regra 'Auto de infração sem coordenada ou em (0,0)' em 248333 verificação(ões)"
   },
   {
    "layer": "L2",
    "kind": "signal",
    "key": "L2:issued-over-five-years-after-fact",
-   "count": 1659,
+   "count": 1663,
    "when": null,
-   "en": "1659 signal(s) of rule 'Notice issued more than five years after the offence' in 85839 check(s)",
-   "pt": "1659 sinal(is) da regra 'Lavratura mais de cinco anos depois do fato' em 85839 verificação(ões)"
-  },
-  {
-   "layer": "L2",
-   "kind": "signal",
-   "key": "L2:legal-basis-without-infraction",
-   "count": 35923,
-   "when": null,
-   "en": "35923 signal(s) of rule 'Legal basis record without a matching infraction notice' in 692775 check(s)",
-   "pt": "35923 sinal(is) da regra 'Registro de enquadramento sem auto de infração correspondente' em 692775 verificação(ões)"
+   "en": "1663 signal(s) of rule 'Notice issued more than five years after the offence' in 86130 check(s)",
+   "pt": "1663 sinal(is) da regra 'Lavratura mais de cinco anos depois do fato' em 86130 verificação(ões)"
   },
   {
    "layer": "L2",
    "kind": "signal",
    "key": "L2:notice-before-issue",
-   "count": 1109,
+   "count": 1110,
    "when": null,
-   "en": "1109 signal(s) of rule 'Offender notified before the notice was issued' in 433868 check(s)",
-   "pt": "1109 sinal(is) da regra 'Ciência do autuado anterior à lavratura' em 433868 verificação(ões)"
-  },
-  {
-   "layer": "L2",
-   "kind": "signal",
-   "key": "L2:species-without-infraction",
-   "count": 3938,
-   "when": null,
-   "en": "3938 signal(s) of rule 'Specimen record without a matching infraction notice' in 38599 check(s)",
-   "pt": "3938 sinal(is) da regra 'Registro de espécime sem auto de infração correspondente' em 38599 verificação(ões)"
+   "en": "1110 signal(s) of rule 'Offender notified before the notice was issued' in 434125 check(s)",
+   "pt": "1110 sinal(is) da regra 'Ciência do autuado anterior à lavratura' em 434125 verificação(ões)"
   },
   {
    "layer": "L2",
@@ -285,8 +249,8 @@
    "key": "L2:municipality-state",
    "count": 814,
    "when": null,
-   "en": "814 signal(s) of rule 'Municipality code consistent with the state of the same place' in 713895 check(s)",
-   "pt": "814 sinal(is) da regra 'Código do município compatível com a UF do mesmo local' em 713895 verificação(ões)"
+   "en": "814 signal(s) of rule 'Municipality code consistent with the state of the same place' in 714139 check(s)",
+   "pt": "814 sinal(is) da regra 'Código do município compatível com a UF do mesmo local' em 714139 verificação(ões)"
   },
   {
    "layer": "L4",
@@ -298,10 +262,10 @@
   {
    "layer": "L5",
    "kind": "unrecorded_change",
-   "when": "2026-11-25T14:45:40+00:00",
+   "when": "2026-12-03T04:06:42+00:00",
    "resource_id": "b2aba344-95df-43c0-b2ba-f4353cfd9a00",
-   "en": "the bytes of resource b2aba344-95df-43c0-b2ba-f4353cfd9a00 changed between 2026-11-05 and 2026-11-25 with no change in the portal metadata",
-   "pt": "os bytes do recurso b2aba344-95df-43c0-b2ba-f4353cfd9a00 mudaram entre 2026-11-05 e 2026-11-25 sem mudança nos metadados do portal"
+   "en": "the bytes of resource b2aba344-95df-43c0-b2ba-f4353cfd9a00 changed between 2026-11-30 and 2026-12-03 with no change in the portal metadata",
+   "pt": "os bytes do recurso b2aba344-95df-43c0-b2ba-f4353cfd9a00 mudaram entre 2026-11-30 e 2026-12-03 sem mudança nos metadados do portal"
   },
   {
    "layer": "L4",
@@ -323,33 +287,6 @@
     "status": "changed_signal_persists",
     "en": "634 signal(s) of rule 'Unequivocal act ending before it starts' in 86295 check(s)",
     "pt": "634 sinal(is) da regra 'Fim do ato inequívoco anterior ao início' em 86295 verificação(ões)",
-    "digests": {
-     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
-     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
-     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
-     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
-     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
-     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
-     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
-     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
-     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
-     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
-     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
-     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
-     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
-     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
-    },
-    "first_change_seen": "2026-10-14T10:05:24+00:00"
-   },
-   {
-    "key": "L2:biomes-without-infraction",
-    "layer": "L2",
-    "first_reported": "2026-10-13T19:15:59+00:00",
-    "count": 23233,
-    "evaluated_at": "2026-10-09T13:34:49+00:00",
-    "status": "changed_signal_persists",
-    "en": "23233 signal(s) of rule 'Biome record without a matching infraction notice' in 294563 check(s)",
-    "pt": "23233 sinal(is) da regra 'Registro de bioma sem auto de infração correspondente' em 294563 verificação(ões)",
     "digests": {
      "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
      "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
@@ -477,33 +414,6 @@
     "first_change_seen": "2026-10-14T10:05:24+00:00"
    },
    {
-    "key": "L2:legal-basis-without-infraction",
-    "layer": "L2",
-    "first_reported": "2026-10-13T19:15:59+00:00",
-    "count": 34751,
-    "evaluated_at": "2026-10-09T13:34:49+00:00",
-    "status": "changed_signal_persists",
-    "en": "34751 signal(s) of rule 'Legal basis record without a matching infraction notice' in 689929 check(s)",
-    "pt": "34751 sinal(is) da regra 'Registro de enquadramento sem auto de infração correspondente' em 689929 verificação(ões)",
-    "digests": {
-     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
-     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
-     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
-     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
-     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
-     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
-     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
-     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
-     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
-     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
-     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
-     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
-     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
-     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
-    },
-    "first_change_seen": "2026-10-14T10:05:24+00:00"
-   },
-   {
     "key": "L2:notice-before-issue",
     "layer": "L2",
     "first_reported": "2026-10-13T19:15:59+00:00",
@@ -512,33 +422,6 @@
     "status": "changed_signal_persists",
     "en": "1093 signal(s) of rule 'Offender notified before the notice was issued' in 432266 check(s)",
     "pt": "1093 sinal(is) da regra 'Ciência do autuado anterior à lavratura' em 432266 verificação(ões)",
-    "digests": {
-     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
-     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
-     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
-     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
-     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
-     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
-     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
-     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
-     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
-     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
-     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
-     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
-     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
-     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
-    },
-    "first_change_seen": "2026-10-14T10:05:24+00:00"
-   },
-   {
-    "key": "L2:species-without-infraction",
-    "layer": "L2",
-    "first_reported": "2026-10-13T19:15:59+00:00",
-    "count": 3395,
-    "evaluated_at": "2026-10-09T13:34:49+00:00",
-    "status": "changed_signal_persists",
-    "en": "3395 signal(s) of rule 'Specimen record without a matching infraction notice' in 38056 check(s)",
-    "pt": "3395 sinal(is) da regra 'Registro de espécime sem auto de infração correspondente' em 38056 verificação(ões)",
     "digests": {
      "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
      "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
@@ -635,7 +518,8 @@
      "2783a310-045b-4255-869a-c46a5647f8fc": "3d64d5f3f62b5c3b5bd29590b4d50525aa254f46399925bee139e734f565dfdf",
      "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "141b77ff71d7e5290b0452d0fecc75d71e9628c46b0e0bb28e2c7b975823d1d8",
      "67fa25c0-8869-4cd9-8938-36d4c7061e07": "42f4386e3568ede58ba7d30cf4faf130b693117d42986d2ae221ae4f80081f4a"
-    }
+    },
+    "first_change_seen": "2026-12-03T04:50:50+00:00"
    }
   ],
   "closed": [
@@ -668,6 +552,96 @@
     "dataset": "fiscalizacao-auto-de-infracao",
     "outcome": "remediated_observed",
     "at": "2026-11-25T15:30:11+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 23233,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "23233 signal(s) of rule 'Biome record without a matching infraction notice' in 294563 check(s)",
+    "pt": "23233 sinal(is) da regra 'Registro de bioma sem auto de infração correspondente' em 294563 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:biomes-without-infraction",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-03T04:50:50+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 34751,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "34751 signal(s) of rule 'Legal basis record without a matching infraction notice' in 689929 check(s)",
+    "pt": "34751 sinal(is) da regra 'Registro de enquadramento sem auto de infração correspondente' em 689929 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:legal-basis-without-infraction",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-03T04:50:50+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 3395,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "3395 signal(s) of rule 'Specimen record without a matching infraction notice' in 38056 check(s)",
+    "pt": "3395 sinal(is) da regra 'Registro de espécime sem auto de infração correspondente' em 38056 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:species-without-infraction",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-03T04:50:50+00:00"
    }
   ]
  },
@@ -699,14 +673,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-25T14:49:36+00:00",
+   "generated_at": "2026-12-03T04:09:10+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2/main/docs/data/layer2.json",
      "commit": {
-      "sha": "de345e6757a0450ea0d0d1d7cb46673aa57270b6",
-      "date": "2026-11-25T14:50:00Z"
+      "sha": "2cc3c2fb16493ef1cd8596d2377f549db26ed9cd",
+      "date": "2026-12-03T04:09:31Z"
      }
     }
    ],
@@ -739,30 +713,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-01T01:53:29.112566+00:00",
+   "generated_at": "2026-12-02T02:09:45.707128+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "6d4cc703c867d4c042cea569a7be324a2fc87fbf",
-      "date": "2026-12-01T01:53:29Z"
+      "sha": "737ad57c23390737767203747a9ee5ba9f1d603a",
+      "date": "2026-12-02T02:09:45Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d7ea6b347dea6921df9ee098d02af3c941c27511",
-      "date": "2026-12-01T21:49:05Z"
+      "sha": "e66710f3c74004c10951154841ffe58551623155",
+      "date": "2026-12-03T02:55:26Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "6d4cc703c867d4c042cea569a7be324a2fc87fbf",
-      "date": "2026-12-01T01:53:29Z"
+      "sha": "737ad57c23390737767203747a9ee5ba9f1d603a",
+      "date": "2026-12-02T02:09:45Z"
      }
     }
    ],
@@ -814,19 +788,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-01T23:43:18+00:00",
+ "generated_at": "2026-12-03T04:50:50+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "08834ec7bc25f7105f1bc0d8e9cc66a742a71009",
-  "run_id": "46772422086"
+  "commit": "af15d019ae0f091829703cef8aa07b8e9aef3066",
+  "run_id": "47038217165"
  },
  "ficha": {
-  "id": "sha256:e8e6d8e439e8e3ef215786b55b0976269ef33299a9cc87fe4707058909b876e2",
+  "id": "sha256:d3176e25bdb417493e887b2aee8498ebd4a28ac1ecd647e2956713cd5b707800",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-auto-de-infracao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-12-01, sha256:e8e6d8e439e8e3ef…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-12-01, sha256:e8e6d8e439e8e3ef…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao"
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-12-03, sha256:d3176e25bdb41749…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-12-03, sha256:d3176e25bdb41749…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao"
   }
  }
 }
