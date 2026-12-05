@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.5,
   "valid_layers": [
-   "L1"
+   "L1",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.18,
-  "high": 0.8799999999999999,
+  "low": 0.38,
+  "high": 0.88,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
@@ -68,11 +68,11 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-03T07:02:58+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-05T07:36:49+00:00",
+   "current": true,
    "facts": {
     "observations": 61,
     "critical_in_window": 0,
@@ -183,30 +183,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-03T07:03:19.952580+00:00",
+   "generated_at": "2026-12-05T07:37:10.800678+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "c4532fcacc6ef9f21bdc9cc66cd673cca4ffbe13",
-      "date": "2026-12-03T07:03:20Z"
+      "sha": "21acfa0aa4bdbfd2c2ed40b2af5d6834fe6da92b",
+      "date": "2026-12-05T07:37:10Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "871f9e762e5cb1b47c33434ed9f0998269532b56",
-      "date": "2026-12-04T04:42:12Z"
+      "sha": "a46b4a7ab09034288bfe46350685e0133ca135a8",
+      "date": "2026-12-05T12:27:06Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "c4532fcacc6ef9f21bdc9cc66cd673cca4ffbe13",
-      "date": "2026-12-03T07:03:20Z"
+      "sha": "21acfa0aa4bdbfd2c2ed40b2af5d6834fe6da92b",
+      "date": "2026-12-05T07:37:10Z"
      }
     }
    ],
@@ -258,19 +258,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-04T05:51:50+00:00",
+ "generated_at": "2026-12-05T14:13:45+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "b78101e5cef3ad2f84db70ede738df50e35c38e1",
-  "run_id": "47276963922"
+  "commit": "b6bca028cffc461a6e954f3b61df181799a4bc87",
+  "run_id": "47529314699"
  },
  "ficha": {
-  "id": "sha256:b658dd1479035b0c6d2f439b0c9cc19ac75051d69ea3e8b34390155f9909213c",
+  "id": "sha256:e3660b3545cc5323101fdafd699bfd515f029f5e5cfd1fe0d00e7d2ba51f0723",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-termo-de-destruicao-ou-inutilizacao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-12-04, sha256:b658dd1479035b0c…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-12-04, sha256:b658dd1479035b0c…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao"
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-12-05, sha256:e3660b3545cc5323…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-12-05, sha256:e3660b3545cc5323…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao"
   }
  }
 }
