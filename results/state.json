@@ -1,6 +1,6 @@
 {
- "round": "2026-12-05T14:13:45+00:00",
- "rounds": 54,
+ "round": "2026-12-06T14:18:59+00:00",
+ "rounds": 55,
  "datasets": {
   "arrecadacao-com-tcfa": {
    "signals": {
@@ -2843,1129 +2843,1129 @@
  ],
  "digests": {
   "2873d587-4e02-44c9-a9e6-29bb6c7bacea": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "arrecadacao-com-tcfa",
    "sha256": "ce43de1480eb2de97810ab50041f7be3035f0ca86de8176a1a20b42e18b2f3b2",
    "at": "2026-11-30T14:13:35+00:00"
   },
   "d8876290-bd5f-427b-a8c7-f3777ab376d7": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "arrecadacao-com-tcfa",
    "sha256": "fdfcf894b8a0b23f2c1d9fbad226e4180c0bac733b79f7de4f60a5590cdfa012",
    "at": "2026-11-30T14:13:31+00:00"
   },
   "52b00d0a-c548-41b4-abec-230960350d8f": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "arrecadacao-com-tcfa",
    "sha256": "3f9d7129b60ac46bbc00e140acd98f070ad164d195be421944b26bcf02051492",
    "at": "2026-11-30T14:13:33+00:00"
   },
   "cd55e477-2f11-43e5-b994-7be34e275561": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "arrecadacao-de-multas-ambientais-bens-tutelados",
    "sha256": "97accc9a1ff8f88810d66ebc1ce2280236a76389e852f1ab80d72f88250b7879",
    "at": "2026-11-30T14:11:40+00:00"
   },
   "9d371390-73e7-4010-af9f-d8f672697094": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "arrecadacao-de-multas-ambientais-bens-tutelados",
    "sha256": "43cd034edbb401f34767ab3bb827b7cb31d828d775d059c17f56a6e52f1e46c1",
    "at": "2026-11-30T14:11:42+00:00"
   },
   "2d4550a2-6d6b-4e10-8822-7544fdb12099": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "arrecadacao-de-multas-ambientais-bens-tutelados",
    "sha256": "2c1a5597dce3dc2032a8563ab2ddea11e2163aa955f30f0ab8767d71d791b274",
    "at": "2026-11-30T14:11:56+00:00"
   },
   "09494a73-726a-4341-92ca-b97cf35914b2": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L2 (previous round) (previous round) (previous round)",
    "dataset": "ato-declaratorio-ambiental-ada",
    "sha256": "8d15e142f3ecec5bd7de382dbdda79dde3b3b6f11fd41bc3dcd4c6b4b282cfc2",
    "at": "2026-12-03T04:06:42+00:00"
   },
   "13f44201-5207-4aa9-92d1-69830f642142": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ato-declaratorio-ambiental-ada",
    "sha256": "4cdce380cf131abbee6ec53b977539b5ce0c9c9aeb0c3c0aab1726d466bb5d74",
    "at": "2026-11-30T16:15:14+00:00"
   },
   "c4c9db21-036a-4eb7-9d96-cb979f8448c9": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "ato-declaratorio-ambiental-ada",
    "sha256": "eb74a79f24e906a594b144c8bcdf3385f42fce14ff9644106b77683d160e5bfe",
    "at": "2026-11-30T16:16:55+00:00"
   },
   "d5c0fa8b-b522-446a-a281-15f587783935": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "autorizacao-ambiental-para-o-transporte-interestadual-de-produtos-perigosos-aatipp",
    "sha256": "dcb0177954bd2b3c40594900b0c95edcb74e950e4db231a3a6344396ff881e3d",
    "at": "2026-11-30T14:17:12+00:00"
   },
   "18f536f4-f584-48ba-869d-5db9d61dd4cd": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "autorizacao-ambiental-para-o-transporte-interestadual-de-produtos-perigosos-aatipp",
    "sha256": "90032a7c34748156ccf38b5b0f89b97048c51090a921d7ecf47ad22a1f0a24be",
    "at": "2026-11-30T14:15:00+00:00"
   },
   "e66352e2-be24-4fc2-89a0-c18d59b334a5": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "autorizacao-ambiental-para-o-transporte-interestadual-de-produtos-perigosos-aatipp",
    "sha256": "7762aa34c49dd9f16330efb0a5ef22d56121df9224c1b685976bda9221e93f48",
    "at": "2026-11-30T14:16:05+00:00"
   },
   "4aed5817-45fd-49b9-ad42-e5d8addc8621": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "certificados-ambientais",
    "sha256": "ec26a5a20992f50244bc0f1590fb0bf94e6c459f02b8230d170154a946edb213",
    "at": "2026-11-30T14:07:22+00:00"
   },
   "edf548f1-1920-4003-8c24-6d33b10701da": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-autorizacoes-de-exploracao-florestal",
    "sha256": "73206d5191dc741b99797a26af2d645fec96f974cc4dc76861b748e673e14b9b",
    "at": "2026-11-30T16:17:57+00:00"
   },
   "2d3c0058-d466-49d8-b5dd-b92f46b7da63": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-autorizacoes-de-exploracao-florestal",
    "sha256": "62a67b15d07c9914bdfc7afc6bad1b3591aaf805bfb07ff075374d75307569a8",
    "at": "2026-11-30T16:19:15+00:00"
   },
   "9713832d-dd76-457d-926a-d398ca2f716e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-autorizacoes-de-exploracao-florestal",
    "sha256": "474084e9149c823f7344262fd95102c5944e7fb880008c3a7efaedc244e079c0",
    "at": "2026-11-30T16:21:01+00:00"
   },
   "5f9d395c-41ec-4b8d-a0c0-3ad1a5b9192a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-conversoes-de-produtos-florestais",
    "sha256": "b7689af00e0d71d58e45a25472e47f7b1efc613921af54369967caac262c4741",
    "at": "2026-11-30T16:22:40+00:00"
   },
   "762ce581-1096-4e83-bceb-dcaea43d7790": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-conversoes-de-produtos-florestais",
    "sha256": "7a48127363e505e3befe822687b67a8a8d105423997f39dc925a76099f8de355",
    "at": "2026-11-30T16:23:09+00:00"
   },
   "c1414b9c-b760-45e7-8ad2-3a5f226e2e9b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-conversoes-de-produtos-florestais",
    "sha256": "9ca650a0a137d9c91d0238aa2ad787fbf0013a1694457f06b888ab383eb0cb75",
    "at": "2026-11-30T16:26:19+00:00"
   },
   "f89e36de-38a6-41b0-8c46-556cbbb28895": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-transportes-de-produtos-florestais",
    "sha256": "e808be1103b1bb4c9d22010c7a56ccb71cf734e5ada22c3c4a0fdb33395884f1",
    "at": "2026-11-30T14:35:05+00:00"
   },
   "992f4336-5392-448a-bef1-fff7e7c45d3d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-transportes-de-produtos-florestais",
    "sha256": "1c40a9c434f1454f4ca0fd58f03c9b8f538071fb780c6fa7873105132c9bdf44",
    "at": "2026-11-30T15:23:29+00:00"
   },
   "a7fe3ed9-8981-495a-9f26-63351422e700": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-transportes-de-produtos-florestais",
    "sha256": "ed44c89b71959859add60253a9a98181b56d9d440df68a858cb74e5dfff7c7cf",
    "at": "2026-11-30T14:48:36+00:00"
   },
   "21e21d34-b71c-4f41-8ad3-ee5743fb8e00": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-trechos-e-veiculos-de-transportes-florestais-detalhes",
    "sha256": "625ddc75c886ecfb00ac6805ce1fe2c113157e8138e7e6eb40125f46af037d5a",
    "at": "2026-11-30T16:26:55+00:00"
   },
   "45702319-7f8c-4e22-ade4-607935928c5e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-trechos-e-veiculos-de-transportes-florestais-detalhes",
    "sha256": "b17c3f41a704611c006f2ce5d17edc7e8a0ad935f5b4c9760037c9fe8cebe792",
    "at": "2026-11-30T16:30:34+00:00"
   },
   "2b2107f4-8aea-4b27-9c0e-739f9d799026": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "dof-trechos-e-veiculos-de-transportes-florestais-detalhes",
    "sha256": "06689cd227c3300e768ee2744b2fe81b7d0ae65eb74983014a22232aa0a75f9a",
    "at": "2026-11-30T16:31:14+00:00"
   },
   "9ae4b7c3-6dd2-4e83-a117-7411c2cad222": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "efluentes-liquidos",
    "sha256": "d7a76f4739e2691cf87f58008afa586188350aea6c29ba7e0903e496f99ba77a",
    "at": "2026-11-30T14:07:23+00:00"
   },
   "74e90d52-2540-4b75-a1b8-6336d25f81e3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "emissoes-de-poluentes-atmosfericos",
    "sha256": "581e7be286e3c05b470d2f53319ff89553e2ec73603c2cc97a7fe4742bd782a5",
    "at": "2026-11-30T14:07:25+00:00"
   },
   "e6a5c7ff-4dea-4b34-bd2e-9486cc6fcd56": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "evolucao-das-receitas-arrecadadas",
    "sha256": "06108a32c6767e8f57e974c3b02cff73448e12497f5a7a7abc2680afd3e6e23c",
    "at": "2026-11-30T14:44:38+00:00"
   },
   "cc7367e8-10b8-4a42-8f4a-e1ef02867ed5": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "exploracao-economica-da-madeira-ou-lenha-e-subprodutos-florestais",
    "sha256": "115ed7340e1d43a1b2e9d83bf39d05e28f68b3ff67a91f29f8b274d823e84302",
    "at": "2026-11-30T14:07:26+00:00"
   },
   "ec986109-95a4-4361-ac9b-197883eae365": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "extracao-e-tratamento-de-produtos-minerais",
    "sha256": "9b8bb367f061aa5f66f70e24557e3fc3b435189c34879fc7b339a8f341eb8aaa",
    "at": "2026-11-30T14:07:29+00:00"
   },
   "c7d0f645-ee23-4efd-9d3f-a270a97ffd75": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal",
    "sha256": "46c5570d771b9d7cafa51e84384ee75855b846503b845a918daea013345cf15f",
    "at": "2026-11-30T14:07:30+00:00"
   },
   "eb580641-414e-4ae1-b430-d7b71c8c6709": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fila-de-acompanhamento-de-registro-de-agrotoxicos-quimicos",
    "sha256": "f99ab38640892cbe6256e980cd5d59f3daec33a7abdc3df9a911cf1f32f141de",
    "at": "2026-11-30T14:44:43+00:00"
   },
   "b2aba344-95df-43c0-b2ba-f4353cfd9a00": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L3",
    "dataset": "fiscalizacao-auto-de-infracao",
-   "sha256": "5ac4426f693445211abdf93d6c2e7236f9af150ee20663ff4bd912092c31df48",
-   "at": "2026-12-03T04:06:42+00:00"
+   "sha256": "8e59672bd946dd746007e96c5930f91fa527ff018d1f32a0c22116170049a3a7",
+   "at": "2026-12-05T14:57:01+00:00"
   },
   "761dbd28-235b-4199-8613-92245416421e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "20a1a8ea7212f919c74bd25a95fc603ad61896f91561e7b4f4a851c259652cc2",
    "at": "2026-11-30T14:07:48+00:00"
   },
   "c3aea257-5c96-44ee-9e49-c1d3a439b61d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "a105bee91f5ad50dbb0bf744fa2b02b1b934bc8cd9729036e3977a6762dfbcbb",
    "at": "2026-11-30T14:07:59+00:00"
   },
   "903120d7-9a73-46d2-8e22-93576f4f855b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "b677e08ce43de52e30228e72fec37dbe5cfc1a1e501ccce84b90857f8279c747",
    "at": "2026-11-30T14:09:02+00:00"
   },
   "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "76287338a13015f863cf9d173275173338873a6449dc98a3eb339888b7475048",
    "at": "2026-11-30T14:09:22+00:00"
   },
   "6f8b8b68-ee86-4ce0-9799-13698ad91062": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "f72e11a000a7e93affee8f0575c01b28e9f3ef84932760d29103d0b5a6a9d2ff",
    "at": "2026-11-30T14:09:54+00:00"
   },
   "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "920e148973d30d8c9044c7ad8c2cf4ad86c307bc5803f7b9c20941b57dccf85e",
    "at": "2026-11-30T14:10:18+00:00"
   },
   "96c79c3e-a979-47a1-9a05-1eba3df4ce20": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "28507ab03e1ad1f14461ef13e4d657c1d7094f91e42acd6bd4878d276702b975",
    "at": "2026-11-30T14:10:24+00:00"
   },
   "160b14e2-d7d8-40aa-b06c-295575a5fb9c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "817b5ba34cfca74b6b283f4327496fbee3b235941d74dc9420b70a60f751358e",
    "at": "2026-11-30T14:10:27+00:00"
   },
   "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "98d3fbc5e6c0d29eb0e467bd3978f0415bd90f8df69ade1d808b0bc6a81c6b18",
    "at": "2026-11-30T14:10:31+00:00"
   },
   "afe30a48-eb96-4915-8f13-c4e838dae033": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "885819ac12d792eacd1b6e6191ba7c4b523181b2404ca763c41c312667d5616d",
    "at": "2026-11-30T14:10:35+00:00"
   },
   "2783a310-045b-4255-869a-c46a5647f8fc": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "3d64d5f3f62b5c3b5bd29590b4d50525aa254f46399925bee139e734f565dfdf",
    "at": "2026-11-30T14:10:39+00:00"
   },
   "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "141b77ff71d7e5290b0452d0fecc75d71e9628c46b0e0bb28e2c7b975823d1d8",
    "at": "2026-11-30T14:10:40+00:00"
   },
   "67fa25c0-8869-4cd9-8938-36d4c7061e07": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-auto-de-infracao",
    "sha256": "42f4386e3568ede58ba7d30cf4faf130b693117d42986d2ae221ae4f80081f4a",
    "at": "2026-11-30T14:10:54+00:00"
   },
   "826b90b3-1fff-4ed2-a892-d3bb85370e15": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-notificacao",
    "sha256": "a908126732ded5c9de90190a05f09b6a195592647297f5d2ce5afac181cf1ad1",
    "at": "2026-11-30T16:34:42+00:00"
   },
   "3364a902-067a-469a-bd9a-b865d234eed9": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L2 (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "f92db55212b73e4be92a3e9777f3d7b3415a77bb0f029da9ea7404b11c96a8ec",
    "at": "2026-12-03T04:06:42+00:00"
   },
   "67c67a93-f99e-4764-b0ee-4a2911d79c7a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "78530c50d3776adf5c14caf260ca15fcae37e7c2d6e0ea9e0d609e5da77f075e",
    "at": "2026-11-02T11:32:27+00:00"
   },
   "27242a34-0690-436a-83e9-572f2e9cbc0e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "3091b98113b667da9d7e10a2f7433691f0cd07fa87c3955bbdcc881f3bd67b12",
    "at": "2026-11-02T11:32:30+00:00"
   },
   "beab1a59-3fd2-4e00-871d-0d2052ef2425": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "704c6850d8eaf9d93408539c89555e9bc064a8e629657687207dae90c87d4096",
    "at": "2026-11-30T14:32:57+00:00"
   },
   "0c3335d3-cd37-48f6-9785-9de6864dfeb8": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "94572a53253d402a2450b134465e8b2cdc10a4353cf1ad2ceb5ba7c822b90706",
    "at": "2026-11-02T11:36:44+00:00"
   },
   "26063153-1102-4cc1-ba71-df8f2bb00727": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "ec267785cf69970c14a845744fabf24e3697507ceaf31c43c7b6b14d24ce172b",
    "at": "2026-11-02T11:37:00+00:00"
   },
   "081627a0-d158-44a8-88b0-600929e93526": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "a5df90a164b6e069e4e164deaec9cc6aaad55d26db16a6686d80ec9bfe217ab3",
    "at": "2026-11-30T14:13:21+00:00"
   },
   "122931cd-78da-4064-87b6-3f2a89406c61": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "4b09e2d7c7527084628799cc308a39c7e08209ac151b56ac61dc2a0f30225160",
    "at": "2026-11-02T11:37:21+00:00"
   },
   "27706b6b-e099-4cd7-bb87-2a45a47f9446": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "f6f5bf786e50fd3a570b687078c38b3a10cd6c37e9162966c4fd0ec62a120102",
    "at": "2026-11-02T11:37:22+00:00"
   },
   "10869c00-3e91-4da2-99a9-e73c976a9af6": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "4603768bab8708514cdbc8693b0900e8c429cad99c84b81ee2c116b5a125b7cd",
    "at": "2026-11-30T14:13:25+00:00"
   },
   "4d0993b3-3fc3-4708-b617-7e86485dbb99": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "aeef0517567b0b2f2a2e61d10cfb2af8c9815a978eff15025217b1a395e711ea",
    "at": "2026-11-30T14:13:25+00:00"
   },
   "f7195f5e-26ac-444a-ad98-d1bd69081d58": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "abd5f02be35b61b92502de521b91ce97a5409cff9e88b25d6b04d4e3a17ad327",
    "at": "2026-11-02T11:39:30+00:00"
   },
   "c49419ca-efed-4090-a32e-565c2ec68084": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "9e63646dde96fef2b437a64e8c080081a228df13bcac419c7aba55e856f396a7",
    "at": "2026-11-02T11:40:36+00:00"
   },
   "497ac942-f584-415c-bed8-a5bb09f97463": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "8fedd2d6ef2b5e0073333173ab52c90515f4a2e34fe1317042d70fcf9cb95e5b",
    "at": "2026-11-30T14:33:01+00:00"
   },
   "76095503-a1e2-4e5d-8f02-fd05aa632522": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "e332556ae6729b64f55e4e73bab3413a3af60ca781df41b0b5dc0aa77ee1446d",
    "at": "2026-11-02T11:40:39+00:00"
   },
   "a96d568d-2beb-44bd-84ce-19522dd0f856": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "1c6066bab88070dd1592b02fea5424c5b8325afb9b2e9385f73669dbc6d539ac",
    "at": "2026-11-02T11:40:39+00:00"
   },
   "3b99c21e-30b2-410b-8823-356bb73012e0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "4090a12a865fa8cefb0d891f45fbef5600776f5e1550b14b13d6405f28701ee7",
    "at": "2026-11-02T11:40:40+00:00"
   },
   "e8f66578-2df7-424e-bd85-bcbf260243a9": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-apreensao",
    "sha256": "fd10b558110330bbe3a6482a962018ce45ffb098de7bd7e2b7895687d1a1038e",
    "at": "2026-11-30T14:13:27+00:00"
   },
   "0522b605-5c8e-4d04-a57a-ce217ce9bb61": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-demolicao",
    "sha256": "8d44d36d21e3a2a79b3c67c1a5e21f9a93bf352f71583a1091118be96bfa0ee4",
    "at": "2026-11-30T16:34:53+00:00"
   },
   "9e715d83-f7eb-4dcc-b686-23252325ebbf": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-demolicao",
    "sha256": "cdd5b476ef532f1f64b5468195a0de74c61c3686cb2936f3494d974e36bf0b60",
    "at": "2026-11-30T16:34:57+00:00"
   },
   "e62430da-5c2e-4447-94f7-bd2d92496137": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-demolicao",
    "sha256": "3f4f7fb278961def696b8e54b65c4e20b209413d9b97547dbdc1d79203e0beb3",
    "at": "2026-11-30T16:34:59+00:00"
   },
   "e2279c55-804e-409b-aaaf-1b7408d8ca52": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
    "sha256": "ae49b48b31dedcf642568fb4bdba082eba13062b521c8f99ccd74e28dd02e41d",
    "at": "2026-11-30T16:35:00+00:00"
   },
   "13f87098-c079-458d-93b6-810b708eb1e3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
    "sha256": "51f0fd878530d489ae90aff17e3a190c410ea6560a128ca1ff85f08c6b9233d7",
    "at": "2026-11-30T16:35:05+00:00"
   },
   "17d20dcb-1848-4f8a-a972-fa7dfe4a1e7f": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
    "sha256": "32136aa6d81f410fbf91b68f434301143b5c4d5613278e92ebd22cecc3e253bd",
    "at": "2026-11-30T16:35:09+00:00"
   },
   "62d099c5-e2b2-4e24-874e-46374cf9fa9e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
    "sha256": "f55ce58d3bc4cd5ac695bf618c75068081da0abb3bddc41f769e7cc6d86e1b01",
    "at": "2026-11-30T16:35:12+00:00"
   },
   "0d58b13b-3909-43da-a242-11a3e95100f5": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
    "sha256": "9caeb8f8d9d8b5b9cf806f9036dbde9807cf30c7446e4198759de814cd91e1fe",
    "at": "2026-11-30T16:35:14+00:00"
   },
   "2f335d4d-6707-4862-995d-f2fb6c7dd052": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b",
    "sha256": "12d977b407af8087738021e9f942a93fc0286d96a51c15b0979243cd410089ea",
    "at": "2026-11-30T14:44:40+00:00"
   },
   "92f92021-28df-42b7-bbbb-a4f77b3a078e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b",
    "sha256": "7a5fd82beeed6ac6ca088d68fc69c65d527473ede853ae5331c48ab29a85a088",
    "at": "2026-11-30T14:13:28+00:00"
   },
   "0224f6a5-1f51-4a64-a8c4-f34729f04285": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b",
    "sha256": "b83ba3d54ccdc7097b9b632566999814e27b4d069967501cfa9c3b46923243ad",
    "at": "2026-11-30T14:33:37+00:00"
   },
   "2c53046a-664c-4d27-8dd1-159b5f054448": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-doacao",
    "sha256": "7808843334102c9e7a1a9b36026e2767814abcede01915e5be1b31f0d5d49721",
    "at": "2026-11-30T16:35:18+00:00"
   },
   "4d98126c-73c1-42fe-8cb0-19fe0374e0be": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-doacao",
    "sha256": "db1c9b6ec5df1fa7399904939982b8de5938f1e70ec839a6a99947d4562885e2",
    "at": "2026-11-30T16:35:24+00:00"
   },
   "7409947a-637a-4ac6-827f-caf439617944": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-doacao",
    "sha256": "d254da7c356185b1d2f9f642f0a1143e0f8bc7ee014ced62483c5d6b1356c9d5",
    "at": "2026-11-30T16:35:28+00:00"
   },
   "194b9635-bd97-4555-8ea8-48fab4a9c972": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-doacao",
    "sha256": "3b2f99f9b7dfbe11a8c7c9df73652a25f39c1948eb21933c053003a0dfb3c8a6",
    "at": "2026-11-30T16:35:31+00:00"
   },
   "d9c1208f-1f35-4708-b9fb-abd022de894c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-doacao",
    "sha256": "870036b5b484b91017ab6c3d70ba5b3187680b6faf09604f3feffcb5c638f89d",
    "at": "2026-11-30T16:35:35+00:00"
   },
   "8f88b43e-287a-470b-a730-db440f9e37fa": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L2 (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-embargo",
    "sha256": "372079bc245f130f7ddd0804fa49ea3b14ea3822b347a18285f1bd88a476244e",
    "at": "2026-12-03T04:06:42+00:00"
   },
   "aba90ea8-e2f3-431e-a0cc-1ae24773843b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-embargo",
    "sha256": "6811af2e0409a50cce2341a53edbbc775970c52faaff479be4cbbae9cd6e3581",
    "at": "2026-11-30T14:11:01+00:00"
   },
   "90d17ce7-6a9b-4bfb-804c-6d52e43af264": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-embargo",
    "sha256": "63679214e0f1bc60a790931d1017fdf545c04709c6d207d482349365b9ffa028",
    "at": "2026-11-30T14:12:19+00:00"
   },
   "3360882c-a038-4129-a1f0-7013af37926a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-embargo",
    "sha256": "70363aea25208bdf4b50124d3599494754d481d5d916783a09299b3b8bca3bf2",
    "at": "2026-11-30T14:12:24+00:00"
   },
   "0a4284aa-e142-4d6d-823f-9958f26c829e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-embargo",
    "sha256": "ee9b563058bca77642e4c97ce77e746e9087f8cbc23662c194bb16ef7b9e661d",
    "at": "2026-11-30T14:11:05+00:00"
   },
   "ccdbf737-0fbf-4547-adf6-267204aa4413": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-embargo",
    "sha256": "5b7d6a3df0e3798110e6486c65eb1d4833d4fd5a9afec86357bc4d90112de63e",
    "at": "2026-11-30T14:12:27+00:00"
   },
   "21347475-cd71-41de-a677-f0fbaa8c02b2": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-embargo",
    "sha256": "8fedd2d6ef2b5e0073333173ab52c90515f4a2e34fe1317042d70fcf9cb95e5b",
    "at": "2026-11-30T14:12:31+00:00"
   },
   "04f7998d-58e1-4717-85f5-401dc9994b19": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-embargo",
    "sha256": "177f36933ff63bc14a859fc1f86524be555222e8d2fd54d14e0282761ae0c471",
    "at": "2026-11-30T14:11:31+00:00"
   },
   "f0073116-1642-4e4d-ac1f-153f3fcd21b4": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-incineracao",
    "sha256": "d486e05fc4b7df210ba076856f8061c0916224297c0f7b12ff610e8b1d35bbda",
    "at": "2026-11-30T16:35:38+00:00"
   },
   "08a27674-c9f2-4cd9-a4b9-2b2e3cf00948": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-incineracao",
    "sha256": "7a35122ee38a22e8041b5a6c64b474ad5935f946b2aa158861dc0e9fb438d438",
    "at": "2026-11-30T16:35:42+00:00"
   },
   "589ea44c-cc80-4d1c-9797-af3b8646202c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-incineracao",
    "sha256": "e1c1e849064e4ce4d5476f9a7b8b2858e02dad977a293567898724e7cb00b6a9",
    "at": "2026-11-30T16:35:45+00:00"
   },
   "24251a10-7e8d-424d-878c-8d2aa908cf7b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-soltura",
    "sha256": "e9ac88b62073e97d6529626a0012b455431d29a11894bcaffa69ef2df27db2af",
    "at": "2026-11-30T14:44:55+00:00"
   },
   "8911eaf9-ebb9-4821-a4d7-b5e2cfe3c390": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-soltura",
    "sha256": "9f1f41ddd1e4caaabacda0d5b2902ee9906c6ac822434c991b7fbde4a2b95cdb",
    "at": "2026-11-30T14:44:59+00:00"
   },
   "d57ca40d-d5c0-4bd5-8bc1-cdfb79ae1a3e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-soltura",
    "sha256": "605e01ee6bd4efe2b2c9b30016e3b53facd0a83f274ef65adaa2dbc9fc90d724",
    "at": "2026-11-30T14:45:02+00:00"
   },
   "6a4222f1-353f-4f61-a6a9-38d8f4f50c3e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-soltura",
    "sha256": "92277a84e6af33c90d097d4b664c43f04b396f61aad6129e3c082e09cafddab3",
    "at": "2026-11-30T14:45:03+00:00"
   },
   "7dad7932-3761-456c-93fa-32413ba48703": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-soltura",
    "sha256": "9c049558cd1da03015bad465b65a5a6979d05e3044da05c306ed35137ee96e09",
    "at": "2026-11-30T14:45:08+00:00"
   },
   "4822e6fa-c4af-4ab8-8ca6-04014f4b3c45": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-suspensao",
    "sha256": "7c518089aba0fa701d78d663d145efc1ec801a04d056950e8fca4d9563019ab5",
    "at": "2026-11-30T16:35:46+00:00"
   },
   "5b31395e-1e45-4840-ab84-a2532212caa3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-suspensao",
    "sha256": "afba816ba4b76823b1ef445daa3323995a8031e2dad974b793a1e13f6c3d0deb",
    "at": "2026-11-30T16:35:50+00:00"
   },
   "0c2237c6-bfca-4ab7-8063-03dc8bf72c11": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fiscalizacao-termo-de-suspensao",
    "sha256": "1575a0623574736948c96106a126cae41eece6af62ce5965506e29d40fbbb4af",
    "at": "2026-11-30T16:35:53+00:00"
   },
   "98d0aeb5-4843-421a-9e3c-cfb8d8b885e5": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fonte-energetica",
    "sha256": "3c7aea9b8052639faea07a7c0064f251e4ea2f9093129e00fe18339ac21fd61b",
    "at": "2026-11-30T14:07:31+00:00"
   },
   "dccac66a-382f-418d-beb4-65c1c2c5991d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "fontes-energeticas",
    "sha256": "d73584260ab0b0ecc438d1748215f2b22084c5e6dcbbdce7e1dd877f7d7546bc",
    "at": "2026-11-30T14:07:36+00:00"
   },
   "9b04fdf7-d6da-4621-a1e7-460b53b399a6": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "importador-exportador-de-fauna-e-flora-produtos-parte",
    "sha256": "419e32748b233c473f4ac9f8f6137d2d64b30068063cff104e54711f8a650380",
    "at": "2026-11-30T14:07:37+00:00"
   },
   "6fe07a2f-718a-4d04-a386-2a1cd3e96afb": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L2 (previous round) (previous round) (previous round)",
    "dataset": "julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama",
    "sha256": "fa40b8bdc0130db70b32e009cb15b14abcd7174bf0b84e60c1f7861b113904dd",
    "at": "2026-12-03T04:06:42+00:00"
   },
   "3cfe4e2f-8806-4179-9601-c55739d36f76": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama",
    "sha256": "b909452a514986794c3590a3baf5b6d8fcd079fc8b6dc7d0ffffd4876c5a653c",
    "at": "2026-11-30T14:16:07+00:00"
   },
   "f1073229-9748-44f1-9b88-17ca4c5b04a1": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama",
    "sha256": "fd2b9ac6311955e229439a8beb33536292fecb670bce6087045f54b17b1b92ce",
    "at": "2026-11-30T14:16:17+00:00"
   },
   "9e4873d3-10d8-464f-a883-88be3b3abf06": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L2 (previous round) (previous round) (previous round)",
    "dataset": "licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama",
    "sha256": "df2aa28e85e5dfe6c3f2c5d968dc7d0aa2ad4439b365fce20c17aee54ff4f41b",
    "at": "2026-12-03T04:06:42+00:00"
   },
   "3d9c4d47-9d44-4971-922c-4a9143d071a6": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "multas-ambientais-distribuidas-por-bens-tutelados",
    "sha256": "ce4a679fb0de611018fb42e5de836d1c8acacde4567b2fa2a8647c1de3a15af2",
    "at": "2026-11-30T14:12:34+00:00"
   },
   "4f9c7227-2bbd-4e88-8599-a3fbe787fb5b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "multas-ambientais-distribuidas-por-bens-tutelados",
    "sha256": "036c916818441a6d18f7c4329a6bc49254bbbe836e9ee6e5c00b1e855a55010d",
    "at": "2026-11-30T14:12:48+00:00"
   },
   "f7db373a-09a3-48c7-a370-fe71da7dcf8b": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "multas-ambientais-distribuidas-por-bens-tutelados",
    "sha256": "82213942095d34c8cda8b564fcf12b30b486d7cf90cfa3a142e822bf8b66f723",
    "at": "2026-11-30T14:12:56+00:00"
   },
   "69580d03-480d-4380-a2f7-1ffdd9a4e848": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "pescador-profissional",
    "sha256": "e1747a6ef11770bd8f0dcf6b95e9e769d5521ce4adbaa2f2016e97c61b53b0f2",
    "at": "2026-11-30T14:07:41+00:00"
   },
   "3a9b322c-ac27-4e36-bc07-a81fff885dac": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "pessoas-juridicas-inscritas-no-ctf-aida",
    "sha256": "b82758db4eab4d39fabc224d6ca098d5247fa949da9c49247c8a569699a52593",
    "at": "2026-11-30T14:11:31+00:00"
   },
   "6c07749d-da36-46b2-af2f-baa84194380a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "pessoas-juridicas-inscritas-no-ctf-app",
    "sha256": "086fa9bc0871f55db38191270c4fe656b7cac9cdbcd87c70cdeae160176147dc",
    "at": "2026-11-30T14:45:17+00:00"
   },
   "9d35f568-b77f-453b-9cac-b47b87c85125": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "pessoas-juridicas-inscritas-no-ctf-app",
    "sha256": "5d58487bcc031856e97e783a76bf8132bc7c6115f1fa0904e3e54b52d9bcf3f1",
    "at": "2026-11-30T14:46:04+00:00"
   },
   "3d3ac98e-6737-429b-a1c3-bfd73b259003": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "pessoas-juridicas-inscritas-no-ctf-app",
    "sha256": "e7e672caa1f14a0a91946e61debbc88a93f713764e1060c9ce3ef7da466a40d9",
    "at": "2026-11-30T14:47:59+00:00"
   },
   "cc55dbc7-f200-4f84-916b-534c02d2fe4a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "plantacao-vegetacao-nativa",
    "sha256": "f1170c76c179c83f33c9ff7b361f707209b9c28be872b5c213ea2a7666a5cffa",
    "at": "2026-11-30T14:07:42+00:00"
   },
   "82312442-c03c-4527-a9df-45d2cc78dd50": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "produtos-reciclados",
    "sha256": "cf13525c3654b05a2aed653b12ad1675f266cec5c8764592b6dcb87814a13a65",
    "at": "2026-11-30T14:07:43+00:00"
   },
   "305df277-08a9-44d4-a5af-be3e2eddb950": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "910124438642f923639dba08082fdf39b4bf161189180f4aa846f7b6d799a683",
    "at": "2026-11-30T14:48:25+00:00"
   },
   "473e8496-3530-4c95-897a-447db2bf8b7e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "2ad8fe2bba1ae20aae06e7f65a1f90b3e3d599f2db1d1705e5f3d1fdad8289db",
    "at": "2026-11-30T14:48:25+00:00"
   },
   "53af19d0-356e-4e4a-ba52-98982cdc047c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "5b0afde5f76328cf4c1b63a8c17475fa107aa8a46364e52fea39f4d6a313d7d6",
    "at": "2026-11-30T14:48:25+00:00"
   },
   "cc755979-551a-4e07-8be1-0a3d615286c0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "d853af9380edb3bb1eb1ee9e21a1472d0dc43a0faa2467268b1a648d1e99abbe",
    "at": "2026-11-30T14:48:26+00:00"
   },
   "d42ef134-d6f2-4129-a7f7-497c06dcf695": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "be6d47351e72efb2d11c9d02d2d5a0ec3f94689022b22efe424e187d7a154fc0",
    "at": "2026-11-30T14:48:26+00:00"
   },
   "819ac66f-8c8f-465f-9f30-4def5e81ece6": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "0acbb255b3cf0113648a6cd2197e19ad4756a31af0f0420d2f56b171a84eacff",
    "at": "2026-11-30T14:48:26+00:00"
   },
   "6bde1c16-692f-4706-be68-bd2b3c1ac7d4": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "f404b92889a622482f6fb2939dc3598c0afab635e626decb7cf2e726826667c3",
    "at": "2026-11-30T14:44:42+00:00"
   },
   "4c02546d-c971-44b2-a007-87e2127c02b3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "eeaacf96982b51cd49be09e1345363ad6bc81d2d6d47b7250cbc76cceac5f0e6",
    "at": "2026-11-30T14:48:27+00:00"
   },
   "336f347e-21f9-4bef-82f2-a4984aaa66d6": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "3d1bb3bf3bc9845d4171776e1404e673d416ddcd99c85a57abe73a2abe71e11d",
    "at": "2026-11-30T14:48:30+00:00"
   },
   "5329587b-8db8-4c39-b7bf-8b2230495f16": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "f81d498cbdf9b0ad250bcb136d7404431f2ee970f4c5226267dec27e122e7952",
    "at": "2026-11-30T14:48:34+00:00"
   },
   "2f8116fe-968a-4efb-9895-3e35f41ee300": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "7050cbb36cf90e14ed3f4f297320be1d86deb02f123da5f8b9be645d071f49a5",
    "at": "2026-11-30T14:48:35+00:00"
   },
   "2e2cb2ba-95bf-4680-bf65-abc5777e229d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "60feed23b803ecd4c8c964b58a23105f07b7ba2bbfc3a972861e214e68851b27",
    "at": "2026-11-30T14:48:35+00:00"
   },
   "9fbedfb0-618c-43d9-931a-7b5925a88842": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "82aa3c61b8e23b002493651978f2798ff8ab6488d9392063e5539ed089ae8127",
    "at": "2026-11-30T14:48:35+00:00"
   },
   "058e6e91-eb09-4df6-8452-e1cfa21eb05e": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "ab107551396aec0bd4646d5aec77763d9f7bcb3f00f70bfcf6d25fa82717bb19",
    "at": "2026-11-30T14:48:35+00:00"
   },
   "1013018f-2a1d-4af8-8ffd-8acb7219e73a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-fabricante-nacional",
    "sha256": "c38f66d6e4f0ce88e4a69646318a7def744e7ff8354bb3eea53ea489e42034bc",
    "at": "2026-11-30T14:48:35+00:00"
   },
   "6c96417b-b6bf-4599-bb11-471c14ddbe56": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "940eab0fcf3f8a8672227fb6e7bcf721a7111aeeddadb5bf5aa9352fbd81d478",
    "at": "2026-11-30T16:35:55+00:00"
   },
   "0dcf7b76-12fd-498e-9ae2-d3de8e5331cb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "98562c65739d55c3286fa83110869d3998120a29c41fbbcf1b3e5f58f91ec039",
    "at": "2026-11-30T16:35:55+00:00"
   },
   "8b4cc0cb-f3c6-4fe3-be79-94ab1867df71": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "a47d7ff43a911e3cbba6148d16cbfbf97112962ccb45effc43cde2cb784a43fe",
    "at": "2026-11-30T16:35:56+00:00"
   },
   "85efc1b6-c4bb-4e1b-96cc-8fb4e39dd811": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "9c715f9a828d839c2597e65d9da3c57bcba79ce9ed5c18cfc4bf960f83cb39f2",
    "at": "2026-11-30T14:44:43+00:00"
   },
   "78692bb1-017c-4ba4-a954-ff619bdc53ed": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "31d2802bca71143b909e721561a16afd39175f6ce2a934862ee0e7d876185bdf",
    "at": "2026-11-30T14:44:43+00:00"
   },
   "c60c95d4-ce2b-4d27-884d-1a572a604576": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "3f432123dd8d3a01b863804c54fe770a088e2732216cbacd1416d96094e06019",
    "at": "2026-11-30T14:44:43+00:00"
   },
   "4260f6e2-6598-415a-a371-0a8bf7b16bd6": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "e2f7a1efe491f4efeb5bac3ebbc8183837ca88070a6e0e8ce29c392c68365912",
    "at": "2026-11-30T16:35:57+00:00"
   },
   "7fcc2bcd-fdb0-4be5-b215-37973dc6dd2f": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "b81b1e5f08c8adb481fc3950534045d9d127d1aaa12c56eb88f1a407cf6f15e1",
    "at": "2026-11-30T16:35:57+00:00"
   },
   "ebca9d7f-aceb-4c50-9f48-34f502d2eb55": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "c0cac6d43c8db0c788f2953b4c1010787f69b1e416f838e31fef6bd4c8345460",
    "at": "2026-11-30T16:35:57+00:00"
   },
   "6c1ec9e7-6615-4b99-bd38-a64d1267a3c8": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "41bdfc00d3447c0f0fd2e54fbc1aac836033d693b13ae88e3a71721792c91c70",
    "at": "2026-11-30T16:35:58+00:00"
   },
   "d7f3fcc4-4a5d-413e-9213-9f6ede3a1380": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "1b4cc8511eafa15d070833eb17fb7cb57e1e07ed7e9c5da227a05e89e8df3327",
    "at": "2026-11-30T16:35:58+00:00"
   },
   "a2adba95-0b96-4ccf-9630-13cc1668396a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "aa797f8cc1582965f7fbc0200e3fc57a8212a421f80a1bfdc6ca7ff64c420e20",
    "at": "2026-11-30T16:36:00+00:00"
   },
   "c10fc1fd-3c85-4e12-a9cd-79fe464602c3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "b3724023cec666a89723bf47be43fe4093f588e107ad9249d17eef2b52927bd9",
    "at": "2026-11-30T14:44:45+00:00"
   },
   "cb9cf40d-f0fa-4304-ae73-3c857c3d59d0": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "c63ed7edb52ba910a963db7583763f88b2f04137250c8c3d436f3f4eb9298e79",
    "at": "2026-11-30T14:44:45+00:00"
   },
   "e6a02e7b-98c0-44e4-aa7c-2f61b9552e04": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "9ebf8961d631617519538ac821e9a38b30922aaf49c20bb2bd1239e23af8e1cc",
    "at": "2026-11-30T14:44:46+00:00"
   },
   "6cd160bc-baf4-4966-a520-47ac533f8890": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "0dc628f100e681aa409ff1f1f59f656d566df379e0bfefacafd31f2298fdaa5e",
    "at": "2026-11-30T16:36:01+00:00"
   },
   "de5ffe29-1873-4b34-87e9-fa5cb7e1a6a7": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "32b396628509035498c1d8a1de32f5548fbeb078468f7cc7ee06405abd004c64",
    "at": "2026-11-30T16:36:02+00:00"
   },
   "a262adef-7e05-47fe-b1ab-56cc86980a05": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-importador",
    "sha256": "258467925378a8d72fa09397968e543583624af9757a6dfd41f088c2ff32b19c",
    "at": "2026-11-30T16:36:02+00:00"
   },
   "3cf1fc83-c401-4b9f-b2fd-3ffddb35ddcb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "rapp-pilhas-e-baterias-reciclador",
    "sha256": "694e837c7814f953fb81cfbd6aa2be95fbb55ead2971909676f828adcc56314a",
    "at": "2026-11-30T16:36:02+00:00"
   },
   "5baa8719-cbc7-4a31-956c-d8d016ab5672": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L2 (previous round) (previous round) (previous round)",
    "dataset": "relatorios-de-comercializacao-de-agrotoxicos",
    "sha256": "a36990d7f2972d1d0e1ad46f8a32879139ed0d3896166e2673de67e7c4424ed1",
    "at": "2026-12-03T04:06:42+00:00"
   },
   "1fb9c97f-13b8-4385-95e9-8249b974746c": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "relatorios-de-comercializacao-de-agrotoxicos",
    "sha256": "81b0cd03609bd74a0fe17bafe75fec74bf329c657307bc91d16f3343e3fda16f",
    "at": "2026-11-30T15:23:29+00:00"
   },
   "570e4b24-e728-4887-bd6c-864cc8c9f587": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "relatorios-de-comercializacao-de-agrotoxicos",
    "sha256": "23fb26673dc050c3ea30a42685a4a01ef1a97c2bda0087a93a9f07a73432830e",
    "at": "2026-11-30T16:36:10+00:00"
   },
   "4f1236db-ec33-465a-80c7-d31ac05338ee": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "residuos-solidos-armazenador",
    "sha256": "03faf1f9b1583f7764ac00894404f8ce57e05779255fa3a112245b0ac54a577a",
    "at": "2026-11-30T14:07:45+00:00"
   },
   "532a6fec-dfc2-4b49-ab95-86d46b9cd4f3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "residuos-solidos-destinador",
    "sha256": "7a3b386f3e5098d982a96a34bd63328e78adeaed9456bcaa76b71e30ddfdcc60",
    "at": "2026-11-30T14:07:48+00:00"
   },
   "3033f34f-b622-4da6-a188-f9a56cbb2b2a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "residuos-solidos-gerador-a-partir-de-2012",
    "sha256": "291c8e9026dc931ea1153b66137b977169142df0dafd9be777fe8d01196bc174",
    "at": "2026-11-30T14:08:48+00:00"
   },
   "5d78cd9f-a990-4d65-acf3-aa5a18937143": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "residuos-solidos-gerador-anterior-a-2012",
    "sha256": "8ce74d15e75f7f7f6a183cce7f5f0e637a346e105f939405fd506193f0b81794",
    "at": "2026-11-30T14:10:49+00:00"
   },
   "5907b69f-64dd-47d1-b9ee-f81eb19c6012": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "residuos-solidos-transportador",
    "sha256": "e50db77bd3b0eac7ae3b21d5d7aba2110379a344e458acbf3ea8f43e5e93955f",
    "at": "2026-11-30T14:11:08+00:00"
   },
   "dada25a0-4e75-4a5e-8b8a-a9f5767127f3": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "silvicultura",
    "sha256": "6f220173dc253347a1ff58a68ec1e9f8177f41f390befb8a93860caec72af046",
    "at": "2026-11-30T14:11:09+00:00"
   },
   "e257dc08-786d-4223-86e5-9e8597fb716d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-autorizacao-de-supressao-de-vegetacao",
    "sha256": "8dea23e2a89f0ce125b9b11df8a8dcb467fdddcb68496d62e14dae69791f1798",
    "at": "2026-11-30T16:13:31+00:00"
   },
   "7a275dac-4a9c-4664-a6b5-b4ff12af3786": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal",
    "sha256": "b09ac6112d8924a86c0328f289f9764104efa86f22be3061e0f178956ab6a0df",
    "at": "2026-11-30T16:13:32+00:00"
   },
   "26f5a30e-53d2-4509-b5b3-5e980ae706f1": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-autorizacao-especial",
    "sha256": "14f4afe7db714d160bdf12d50d33fa78469459a46af2607df1c08e1518c6a5d1",
    "at": "2026-11-30T16:13:32+00:00"
   },
   "91b0bde2-9b66-4ba1-bb5c-b955571b075d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-corte-de-arvores-isoladas",
    "sha256": "2b624cb6fad9185672a206c70edb95c07ee14457c697796ec2059ef942fe3afb",
    "at": "2026-11-30T16:13:35+00:00"
   },
   "1db30067-2c1a-43f6-abff-d3258cdc376a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-corte-de-arvores-isoladas",
    "sha256": "7ce8052d27ea5d8d1c1cc0201d8b866e7ef42598200c19ab1d4ddcdbab32be46",
    "at": "2026-11-30T16:13:36+00:00"
   },
   "3d6fb0d5-4efd-4f22-8321-a075d1d48c38": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-empreendimentos-de-base-florestal",
    "sha256": "6bf74b7ec5db3e0edbbd931a85e4f0f5cd40652c14b46b31ba3c093329bfc816",
    "at": "2026-11-30T14:44:48+00:00"
   },
   "402741a2-8072-4365-b5d8-4dcb915be169": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-exploracao-de-floresta-plantada",
    "sha256": "f30c20739051b421c6d1a9cff145b0bae62f4fd4de1071b4bf5c1761a2b62e98",
    "at": "2026-11-30T16:13:36+00:00"
   },
   "fac201c9-8e09-49d5-9113-1608cf45b8c8": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L2 (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-pmfs-amazonia-legal",
    "sha256": "3249d137698f209cd1383414e6bde0651aaadae063018df2714b5e0dd6455051",
    "at": "2026-12-03T04:06:42+00:00"
   },
   "b36eeee5-f885-45e3-8926-3b822be5735a": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-pmfs-outros-biomas",
    "sha256": "22e20eb5ec5d1315f753ec4ba8c10226f7d07b2b9b3daca4ee53c128d3585bf5",
    "at": "2026-11-30T16:36:18+00:00"
   },
   "a913bfaa-61c1-43da-a98e-5a5a366eaeec": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-poa-amazonia-legal",
    "sha256": "071c77a055cfa3c55b1593e421c0476f1256255e7fe8aa5ea698b2f4acefd61d",
    "at": "2026-11-30T16:13:42+00:00"
   },
   "b2f0b4a5-0664-469d-aa6a-be980b45d2cb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-poa-outros-biomas",
    "sha256": "52c198e1c88a8745929773d6dfa04252ee24406b9b924bb6871102dccb33decd",
    "at": "2026-11-30T16:13:46+00:00"
   },
   "cf25bc77-14d7-47ca-9e61-4e45f5cdf2b9": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-responsavel-tecnico",
    "sha256": "f1c31de1d97e9de54b695e8c1e5962639c6a1a2d102a6f71fcba5a6b5d35c27c",
    "at": "2026-11-30T16:13:49+00:00"
   },
   "09a00f90-3eba-4a57-a557-dfdf6030c188": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-uso-alternativo-do-solo",
    "sha256": "b4fe9d20982952ff5161b34fda6e2be0ebb173ebde3239b187827f452b671f90",
    "at": "2026-11-30T16:36:22+00:00"
   },
   "eeb2d948-dcdd-44c8-916a-1dd131deacfb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sinaflor-uso-alternativo-do-solo-agricultor-familiar",
    "sha256": "c430d619ffef5d5f265c333d75e618a890240985b82220b1697fa188ff733c07",
    "at": "2026-11-30T16:36:35+00:00"
   },
   "dddd819f-275a-4653-9104-772dd7519e6a": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L2 (previous round) (previous round) (previous round)",
    "dataset": "siscites-licencas-de-fauna-e-flora-emitidas",
    "sha256": "592062eb1411797308bde6671b8989af957e885bc92281c8c4ff5bf126b904a8",
    "at": "2026-12-03T04:06:42+00:00"
   },
   "0b1167c8-4a2a-4a9b-9959-3b24c51b6d09": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sisfauna-comercializacao-de-partes-produtos",
    "sha256": "56a40dc2ce5bcfdac782590d9c3da40fb181c901e3f3182b531275427c44b0c9",
    "at": "2026-11-30T14:11:12+00:00"
   },
   "7944b91e-085f-4f72-a9af-fc4207a3ecb8": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "sisfauna-plantel-estimado",
    "sha256": "ad70c33a3a6be0023122cef15b1a2fbe7ad7b986437dec44ef60e21c8dea226e",
    "at": "2026-11-30T14:11:12+00:00"
   },
   "a271ddd8-aac6-4b58-9017-37b57b3b80dd": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L2 (previous round) (previous round) (previous round)",
    "dataset": "sisfauna-plantel-exato",
    "sha256": "26250d38da458413546d7f981ebc115f80c0d278aa5edef3304f372ff075ab8e",
    "at": "2026-12-03T04:06:42+00:00"
   },
   "c2ac514d-3701-4255-9b47-fcbb042fb9b2": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L2 (previous round) (previous round) (previous round)",
    "dataset": "sisfogo-roi",
    "sha256": "1e26d497b332bf3dde1663524c92522343c1c6a3c1ed94444f678128dbd791a1",
    "at": "2026-12-03T04:06:42+00:00"
   },
   "b922cba7-1e20-4087-9e7d-41e8d3c12598": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "transporte-de-produtos-quimicos-perigosos-ou-combustiveis",
    "sha256": "cb0fb2bb02dee90ad7667f7b42223d52fd0d0a57bc5a7a6fb3d0c4796101aa12",
    "at": "2026-11-30T14:11:31+00:00"
   },
   "03610c0c-b1b0-4a93-a90b-b57cb46c8ad6": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "unidade-poluidora",
    "sha256": "f7c8c60b65791d6ade1b01c8b45ed405ddee2ae17ff810c4c01d6f959060b1c6",
    "at": "2026-11-30T14:11:36+00:00"
   },
   "f7120b1d-e413-4520-a921-b1976be1900d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "vias-despavimentadas",
    "sha256": "29144685eb3acf0d6da6240b6c3b6821d5510ca677744c58031a23982e19f3c4",
    "at": "2026-11-30T14:13:25+00:00"
   },
   "ac345e77-863b-472c-a06a-4f171263bc70": {
-   "layer": "L2 (previous round) (previous round)",
+   "layer": "L2 (previous round) (previous round) (previous round)",
    "dataset": "volumes-explorados-if-100",
    "sha256": "cc75b9acdd1b4bd044b686a084dfe439d133f76f8dc05f8860b87bfd2eb4ff54",
    "at": "2026-12-03T04:06:42+00:00"
   },
   "f27715d9-8f23-4c01-8440-5cc0c2567b00": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "volumes-explorados-if-100",
    "sha256": "664edd6dcd0eda4158a86a956a8bed28ccd93d8460cdbc1a3628851eecf30e6f",
    "at": "2026-11-30T16:13:58+00:00"
   },
   "cc66d4ce-5eca-4a07-bc2c-aa4f567bc82f": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "volumes-explorados-if-100",
    "sha256": "726cd77888ecde45065112f4e2b641e24b512eca402e2616d55d301110657299",
    "at": "2026-11-30T16:14:01+00:00"
   },
   "8b868981-3062-414c-9bd9-e6a896c050fb": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "volumes-explorados-inventario-amostral",
    "sha256": "bf316a0b38137b62f4f61e66490b73cb97e825b163d65c0328248df3f49021c6",
    "at": "2026-11-30T16:36:38+00:00"
   },
   "86a438d0-d599-462e-b771-28f69bcf2395": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "volumes-explorados-inventario-amostral",
    "sha256": "ffdd44c6f8df92e4fb002f37b9e47cb65e31f51b1b83cd0e14b931c55973dff3",
    "at": "2026-11-30T16:37:28+00:00"
   },
   "5d6f99ec-b9e1-4a62-ba03-231ff9f7234d": {
-   "layer": "L1 (previous round) (previous round) (previous round) (previous round)",
+   "layer": "L1 (previous round) (previous round) (previous round) (previous round) (previous round)",
    "dataset": "volumes-explorados-inventario-amostral",
    "sha256": "4f078b03d9cf890a22e1ee7ca61633e1cfb7871351f7546103ab3bdbe6855794",
    "at": "2026-11-30T16:39:42+00:00"

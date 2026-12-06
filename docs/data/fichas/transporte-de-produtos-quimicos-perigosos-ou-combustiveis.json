@@ -56,7 +56,7 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-05T07:36:49+00:00",
+   "evaluated_at": "2026-12-06T07:23:53+00:00",
    "current": true,
    "facts": {
     "observations": 61,
@@ -115,7 +115,7 @@
   "L3": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-05T14:36:10+00:00",
+   "generated_at": "2026-12-05T15:38:04+00:00",
    "files": [
     {
      "path": "docs/data/index.json",
@@ -129,8 +129,8 @@
      "path": "results/ibama-autos-infracao/layer3_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3/main/results/ibama-autos-infracao/layer3_summary.json",
      "commit": {
-      "sha": "b9c36025bbfedc18d07f6977f08c2de9486a9a4c",
-      "date": "2026-11-05T14:36:10Z"
+      "sha": "ee6e8793e4ed906e9e204d7635891d8accf74dfb",
+      "date": "2026-12-05T15:38:04Z"
      }
     }
    ],
@@ -139,30 +139,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-05T07:37:10.800678+00:00",
+   "generated_at": "2026-12-06T07:24:09.135034+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "21acfa0aa4bdbfd2c2ed40b2af5d6834fe6da92b",
-      "date": "2026-12-05T07:37:10Z"
+      "sha": "ae2277170936d8be5dcc399582c24e103c51f510",
+      "date": "2026-12-06T07:24:09Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "a46b4a7ab09034288bfe46350685e0133ca135a8",
-      "date": "2026-12-05T12:27:06Z"
+      "sha": "f9ac4a8a4ffb2aa27196a2f6b3082487462fde22",
+      "date": "2026-12-06T12:23:25Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "21acfa0aa4bdbfd2c2ed40b2af5d6834fe6da92b",
-      "date": "2026-12-05T07:37:10Z"
+      "sha": "ae2277170936d8be5dcc399582c24e103c51f510",
+      "date": "2026-12-06T07:24:09Z"
      }
     }
    ],
@@ -214,19 +214,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-05T14:13:45+00:00",
+ "generated_at": "2026-12-06T14:18:59+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "b6bca028cffc461a6e954f3b61df181799a4bc87",
-  "run_id": "47529314699"
+  "commit": "8eab9ea2092c74d42d5338851889d1ba22c58533",
+  "run_id": "47660098732"
  },
  "ficha": {
-  "id": "sha256:ac6c57e67e799257cb5ea46257fd90962914509a32b7b4556b77d5bcb76d5bc8",
+  "id": "sha256:ad57868be11d5e38e3123645f607aee092315b4f000a6e15c281794fd87b3425",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=transporte-de-produtos-quimicos-perigosos-ou-combustiveis",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/transporte-de-produtos-quimicos-perigosos-ou-combustiveis.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'transporte-de-produtos-quimicos-perigosos-ou-combustiveis' (IBAMA), 2026-12-05, sha256:ac6c57e67e799257…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=transporte-de-produtos-quimicos-perigosos-ou-combustiveis",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'transporte-de-produtos-quimicos-perigosos-ou-combustiveis' (IBAMA), 2026-12-05, sha256:ac6c57e67e799257…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=transporte-de-produtos-quimicos-perigosos-ou-combustiveis"
+   "en": "5L-TEP Layer 5 record of 'transporte-de-produtos-quimicos-perigosos-ou-combustiveis' (IBAMA), 2026-12-06, sha256:ad57868be11d5e38…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=transporte-de-produtos-quimicos-perigosos-ou-combustiveis",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'transporte-de-produtos-quimicos-perigosos-ou-combustiveis' (IBAMA), 2026-12-06, sha256:ad57868be11d5e38…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=transporte-de-produtos-quimicos-perigosos-ou-combustiveis"
   }
  }
 }
