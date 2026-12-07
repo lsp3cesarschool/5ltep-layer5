@@ -71,7 +71,7 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-06T07:23:53+00:00",
+   "evaluated_at": "2026-12-07T07:57:53+00:00",
    "current": true,
    "facts": {
     "observations": 61,
@@ -210,30 +210,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-06T07:24:09.135034+00:00",
+   "generated_at": "2026-12-07T07:58:12.460798+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "ae2277170936d8be5dcc399582c24e103c51f510",
-      "date": "2026-12-06T07:24:09Z"
+      "sha": "3f003bad51da4924c76f74a8334104f987dee605",
+      "date": "2026-12-07T07:58:12Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "f9ac4a8a4ffb2aa27196a2f6b3082487462fde22",
-      "date": "2026-12-06T12:23:25Z"
+      "sha": "a134dcdd4a12a646d8486397953011a7c79ef731",
+      "date": "2026-12-07T13:59:54Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "ae2277170936d8be5dcc399582c24e103c51f510",
-      "date": "2026-12-06T07:24:09Z"
+      "sha": "3f003bad51da4924c76f74a8334104f987dee605",
+      "date": "2026-12-07T07:58:12Z"
      }
     }
    ],
@@ -285,19 +285,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-06T14:18:59+00:00",
+ "generated_at": "2026-12-07T16:52:34+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "8eab9ea2092c74d42d5338851889d1ba22c58533",
-  "run_id": "47660098732"
+  "commit": "4a065606a96329eeb57b1d92c5c30f89bc23aa13",
+  "run_id": "47871793432"
  },
  "ficha": {
-  "id": "sha256:dee4be37b272ee5762cc9d15ef775a56f6900361f73b375f04e38f15ad2cd4b5",
+  "id": "sha256:70d65cdd50f28307105dca80985e7b6f0751cf845d4b5033badbfced78863a8e",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-poa-amazonia-legal",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/sinaflor-poa-amazonia-legal.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'sinaflor-poa-amazonia-legal' (IBAMA), 2026-12-06, sha256:dee4be37b272ee57…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-poa-amazonia-legal",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-poa-amazonia-legal' (IBAMA), 2026-12-06, sha256:dee4be37b272ee57…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-poa-amazonia-legal"
+   "en": "5L-TEP Layer 5 record of 'sinaflor-poa-amazonia-legal' (IBAMA), 2026-12-07, sha256:70d65cdd50f28307…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-poa-amazonia-legal",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-poa-amazonia-legal' (IBAMA), 2026-12-07, sha256:70d65cdd50f28307…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-poa-amazonia-legal"
   }
  }
 }
