@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.8,
+  "coverage": 0.6,
   "valid_layers": [
    "L1",
-   "L2",
-   "L4"
+   "L2"
   ],
   "integrity": [],
-  "low": 0.6091689051517134,
-  "high": 0.8091689051517135,
+  "low": 0.41244759367630357,
+  "high": 0.8124475936763036,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -32,8 +32,8 @@
    "status": "valid",
    "reason": null,
    "rate": 0.375,
-   "evaluated_at": "2026-11-30T14:12:31+00:00",
-   "current": false,
+   "evaluated_at": "2026-12-07T14:05:07+00:00",
+   "current": true,
    "facts": {
     "level": 2,
     "tables": 8,
@@ -54,7 +54,7 @@
    "reason": null,
    "rate": 0.9998253122543453,
    "evaluated_at": "2026-12-03T04:08:03+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "rules": [
      "embargo-date-implausible",
@@ -89,13 +89,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
-   "rate": 0.9836065573770492,
-   "evaluated_at": "2026-12-07T07:57:53+00:00",
-   "current": true,
+   "status": "expired",
+   "reason": "summary_too_old",
+   "rate": 0.9830508474576272,
+   "evaluated_at": "2026-12-08T01:55:03+00:00",
+   "current": null,
    "facts": {
-    "observations": 61,
+    "observations": 59,
     "critical_in_window": 1,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558#864a4d3c0e8f"
    },
@@ -205,10 +205,66 @@
   {
    "layer": "L5",
    "kind": "unrecorded_change",
-   "when": "2026-12-03T04:06:42+00:00",
+   "when": "2026-12-07T13:57:34+00:00",
    "resource_id": "8f88b43e-287a-470b-a730-db440f9e37fa",
-   "en": "the bytes of resource 8f88b43e-287a-470b-a730-db440f9e37fa changed between 2026-11-30 and 2026-12-03 with no change in the portal metadata",
-   "pt": "os bytes do recurso 8f88b43e-287a-470b-a730-db440f9e37fa mudaram entre 2026-11-30 e 2026-12-03 sem mudança nos metadados do portal"
+   "en": "the bytes of resource 8f88b43e-287a-470b-a730-db440f9e37fa changed between 2026-12-03 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso 8f88b43e-287a-470b-a730-db440f9e37fa mudaram entre 2026-12-03 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T14:03:27+00:00",
+   "resource_id": "aba90ea8-e2f3-431e-a0cc-1ae24773843b",
+   "en": "the bytes of resource aba90ea8-e2f3-431e-a0cc-1ae24773843b changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso aba90ea8-e2f3-431e-a0cc-1ae24773843b mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T14:04:53+00:00",
+   "resource_id": "90d17ce7-6a9b-4bfb-804c-6d52e43af264",
+   "en": "the bytes of resource 90d17ce7-6a9b-4bfb-804c-6d52e43af264 changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso 90d17ce7-6a9b-4bfb-804c-6d52e43af264 mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T14:04:59+00:00",
+   "resource_id": "3360882c-a038-4129-a1f0-7013af37926a",
+   "en": "the bytes of resource 3360882c-a038-4129-a1f0-7013af37926a changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso 3360882c-a038-4129-a1f0-7013af37926a mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T14:03:30+00:00",
+   "resource_id": "0a4284aa-e142-4d6d-823f-9958f26c829e",
+   "en": "the bytes of resource 0a4284aa-e142-4d6d-823f-9958f26c829e changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso 0a4284aa-e142-4d6d-823f-9958f26c829e mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T14:05:02+00:00",
+   "resource_id": "ccdbf737-0fbf-4547-adf6-267204aa4413",
+   "en": "the bytes of resource ccdbf737-0fbf-4547-adf6-267204aa4413 changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso ccdbf737-0fbf-4547-adf6-267204aa4413 mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T14:05:07+00:00",
+   "resource_id": "21347475-cd71-41de-a677-f0fbaa8c02b2",
+   "en": "the bytes of resource 21347475-cd71-41de-a677-f0fbaa8c02b2 changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso 21347475-cd71-41de-a677-f0fbaa8c02b2 mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T14:03:53+00:00",
+   "resource_id": "04f7998d-58e1-4717-85f5-401dc9994b19",
+   "en": "the bytes of resource 04f7998d-58e1-4717-85f5-401dc9994b19 changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso 04f7998d-58e1-4717-85f5-401dc9994b19 mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
   },
   {
    "layer": "L4",
@@ -480,22 +536,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-30T16:47:40+00:00",
+   "generated_at": "2026-12-07T18:32:07+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/layer1_summary.json",
      "commit": {
-      "sha": "77cd1e7d5e0e31bc7e36971023935f8c5edaea2d",
-      "date": "2026-11-30T16:47:40Z"
+      "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
+      "date": "2026-12-07T18:32:07Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/validation.json",
      "commit": {
-      "sha": "2e7c5452f32721a3f1db1d8a8272581f1c66aa6a",
-      "date": "2026-11-30T16:46:03Z"
+      "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
+      "date": "2026-12-07T18:32:07Z"
      }
     }
    ],
@@ -544,30 +600,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:58:12.460798+00:00",
+   "generated_at": "2026-12-08T01:55:21.187677+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3f003bad51da4924c76f74a8334104f987dee605",
-      "date": "2026-12-07T07:58:12Z"
+      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
+      "date": "2026-12-08T01:55:21Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "a134dcdd4a12a646d8486397953011a7c79ef731",
-      "date": "2026-12-07T13:59:54Z"
+      "sha": "8412d09328bfacb2f9e2ad385c4103066f251d03",
+      "date": "2026-12-08T14:46:56Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "3f003bad51da4924c76f74a8334104f987dee605",
-      "date": "2026-12-07T07:58:12Z"
+      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
+      "date": "2026-12-08T01:55:21Z"
      }
     }
    ],
@@ -619,19 +675,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:52:34+00:00",
+ "generated_at": "2026-12-08T16:34:48+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "4a065606a96329eeb57b1d92c5c30f89bc23aa13",
-  "run_id": "47871793432"
+  "commit": "4d0edf9572c56cd879e4038c766eebe0c5817569",
+  "run_id": "48107629872"
  },
  "ficha": {
-  "id": "sha256:c1fabf30118bb96c32f7c4025736d693c574f5244735384006cf4c2fc2fdf8d3",
+  "id": "sha256:9c697fe06525c5ce715790666162d1d3bd1346575e002e71646d35037fafa15f",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-termo-de-embargo.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-07, sha256:c1fabf30118bb96c…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-07, sha256:c1fabf30118bb96c…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo"
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-08, sha256:9c697fe06525c5ce…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-08, sha256:9c697fe06525c5ce…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo"
   }
  }
 }

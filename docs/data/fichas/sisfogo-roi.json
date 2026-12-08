@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.8,
+  "coverage": 0.6,
   "valid_layers": [
    "L1",
-   "L2",
-   "L4"
+   "L2"
   ],
   "integrity": [],
-  "low": 0.49948533540409773,
+  "low": 0.2994853354040977,
   "high": 0.6994853354040977,
   "band": "critical",
   "eligible": false,
   "missing_layers": [
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -32,7 +32,7 @@
    "status": "valid",
    "reason": null,
    "rate": 0.0,
-   "evaluated_at": "2026-11-30T14:33:14+00:00",
+   "evaluated_at": "2026-12-07T14:33:01+00:00",
    "current": true,
    "facts": {
     "level": 2,
@@ -82,13 +82,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-07T07:57:53+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-08T01:55:03+00:00",
+   "current": null,
    "facts": {
-    "observations": 61,
+    "observations": 59,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/d2eb0087-6500-4315-92ec-e66fe2c56ec1#de48f007d0a5"
    },
@@ -191,22 +191,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-30T16:47:40+00:00",
+   "generated_at": "2026-12-07T18:32:07+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/layer1_summary.json",
      "commit": {
-      "sha": "77cd1e7d5e0e31bc7e36971023935f8c5edaea2d",
-      "date": "2026-11-30T16:47:40Z"
+      "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
+      "date": "2026-12-07T18:32:07Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/validation.json",
      "commit": {
-      "sha": "2e7c5452f32721a3f1db1d8a8272581f1c66aa6a",
-      "date": "2026-11-30T16:46:03Z"
+      "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
+      "date": "2026-12-07T18:32:07Z"
      }
     }
    ],
@@ -255,30 +255,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:58:12.460798+00:00",
+   "generated_at": "2026-12-08T01:55:21.187677+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3f003bad51da4924c76f74a8334104f987dee605",
-      "date": "2026-12-07T07:58:12Z"
+      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
+      "date": "2026-12-08T01:55:21Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "a134dcdd4a12a646d8486397953011a7c79ef731",
-      "date": "2026-12-07T13:59:54Z"
+      "sha": "8412d09328bfacb2f9e2ad385c4103066f251d03",
+      "date": "2026-12-08T14:46:56Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "3f003bad51da4924c76f74a8334104f987dee605",
-      "date": "2026-12-07T07:58:12Z"
+      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
+      "date": "2026-12-08T01:55:21Z"
      }
     }
    ],
@@ -330,19 +330,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:52:34+00:00",
+ "generated_at": "2026-12-08T16:34:48+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "4a065606a96329eeb57b1d92c5c30f89bc23aa13",
-  "run_id": "47871793432"
+  "commit": "4d0edf9572c56cd879e4038c766eebe0c5817569",
+  "run_id": "48107629872"
  },
  "ficha": {
-  "id": "sha256:d78395847c4c2e6b3c6bb9252fa0f762a721f0a1909b42d7f231c5c4b2a213d1",
+  "id": "sha256:56e6661a126c4a2599ce2d25867fa81fad12fc443ca9eb2813b3995be799a432",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sisfogo-roi",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/sisfogo-roi.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'sisfogo-roi' (IBAMA), 2026-12-07, sha256:d78395847c4c2e6b…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sisfogo-roi",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'sisfogo-roi' (IBAMA), 2026-12-07, sha256:d78395847c4c2e6b…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sisfogo-roi"
+   "en": "5L-TEP Layer 5 record of 'sisfogo-roi' (IBAMA), 2026-12-08, sha256:56e6661a126c4a25…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sisfogo-roi",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'sisfogo-roi' (IBAMA), 2026-12-08, sha256:56e6661a126c4a25…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sisfogo-roi"
   }
  }
 }

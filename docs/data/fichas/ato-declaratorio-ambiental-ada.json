@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L2",
-   "L4"
+   "L2"
   ],
   "integrity": [],
-  "low": 0.4977521989358236,
+  "low": 0.2977521989358236,
   "high": 0.9977521989358236,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L1",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -32,7 +32,7 @@
    "status": "missing",
    "reason": "l1_level0",
    "rate": null,
-   "evaluated_at": "2026-11-30T16:41:03+00:00",
+   "evaluated_at": "2026-12-07T17:45:09+00:00",
    "current": null,
    "facts": {
     "level": 0,
@@ -47,7 +47,7 @@
    "reason": null,
    "rate": 0.9925073297860788,
    "evaluated_at": "2026-12-03T04:09:08+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "rules": [
      "declared-areas-above-property"
@@ -75,13 +75,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-07T07:57:53+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-08T01:55:03+00:00",
+   "current": null,
    "facts": {
-    "observations": 61,
+    "observations": 59,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/0429abfc-f4ba-4942-86ca-2c2554a80fd0#d80d5e68f366"
    },
@@ -97,6 +97,30 @@
    "when": null,
    "en": "46506 signal(s) of rule 'Permanent protection and net legal reserve above the property area' in 6206866 check(s)",
    "pt": "46506 sinal(is) da regra 'APP e reserva legal líquida acima da área do imóvel' em 6206866 verificação(ões)"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T17:40:21+00:00",
+   "resource_id": "09494a73-726a-4341-92ca-b97cf35914b2",
+   "en": "the bytes of resource 09494a73-726a-4341-92ca-b97cf35914b2 changed between 2026-12-03 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso 09494a73-726a-4341-92ca-b97cf35914b2 mudaram entre 2026-12-03 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T17:40:52+00:00",
+   "resource_id": "13f44201-5207-4aa9-92d1-69830f642142",
+   "en": "the bytes of resource 13f44201-5207-4aa9-92d1-69830f642142 changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso 13f44201-5207-4aa9-92d1-69830f642142 mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T17:45:09+00:00",
+   "resource_id": "c4c9db21-036a-4eb7-9d96-cb979f8448c9",
+   "en": "the bytes of resource c4c9db21-036a-4eb7-9d96-cb979f8448c9 changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso c4c9db21-036a-4eb7-9d96-cb979f8448c9 mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
   }
  ],
  "outcomes": {
@@ -124,22 +148,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-30T16:47:40+00:00",
+   "generated_at": "2026-12-07T18:32:07+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/layer1_summary.json",
      "commit": {
-      "sha": "77cd1e7d5e0e31bc7e36971023935f8c5edaea2d",
-      "date": "2026-11-30T16:47:40Z"
+      "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
+      "date": "2026-12-07T18:32:07Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/validation.json",
      "commit": {
-      "sha": "2e7c5452f32721a3f1db1d8a8272581f1c66aa6a",
-      "date": "2026-11-30T16:46:03Z"
+      "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
+      "date": "2026-12-07T18:32:07Z"
      }
     }
    ],
@@ -188,30 +212,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:58:12.460798+00:00",
+   "generated_at": "2026-12-08T01:55:21.187677+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3f003bad51da4924c76f74a8334104f987dee605",
-      "date": "2026-12-07T07:58:12Z"
+      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
+      "date": "2026-12-08T01:55:21Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "a134dcdd4a12a646d8486397953011a7c79ef731",
-      "date": "2026-12-07T13:59:54Z"
+      "sha": "8412d09328bfacb2f9e2ad385c4103066f251d03",
+      "date": "2026-12-08T14:46:56Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "3f003bad51da4924c76f74a8334104f987dee605",
-      "date": "2026-12-07T07:58:12Z"
+      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
+      "date": "2026-12-08T01:55:21Z"
      }
     }
    ],
@@ -263,19 +287,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:52:34+00:00",
+ "generated_at": "2026-12-08T16:34:48+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "4a065606a96329eeb57b1d92c5c30f89bc23aa13",
-  "run_id": "47871793432"
+  "commit": "4d0edf9572c56cd879e4038c766eebe0c5817569",
+  "run_id": "48107629872"
  },
  "ficha": {
-  "id": "sha256:861d0b2959165792af7f5ecefbdb46d760f4377908db2209afd7e4ca8cb62644",
+  "id": "sha256:1ed932eea8f52ec5bc48857c4d24c45d2b2691db4194fdcf00d86497f3812c9b",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=ato-declaratorio-ambiental-ada",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/ato-declaratorio-ambiental-ada.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'ato-declaratorio-ambiental-ada' (IBAMA), 2026-12-07, sha256:861d0b2959165792…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=ato-declaratorio-ambiental-ada",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'ato-declaratorio-ambiental-ada' (IBAMA), 2026-12-07, sha256:861d0b2959165792…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=ato-declaratorio-ambiental-ada"
+   "en": "5L-TEP Layer 5 record of 'ato-declaratorio-ambiental-ada' (IBAMA), 2026-12-08, sha256:1ed932eea8f52ec5…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=ato-declaratorio-ambiental-ada",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'ato-declaratorio-ambiental-ada' (IBAMA), 2026-12-08, sha256:1ed932eea8f52ec5…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=ato-declaratorio-ambiental-ada"
   }
  }
 }

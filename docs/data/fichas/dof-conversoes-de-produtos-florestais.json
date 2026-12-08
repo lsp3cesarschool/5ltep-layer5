@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.2,
+  "low": 0.0,
   "high": 0.7,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -32,7 +32,7 @@
    "status": "valid",
    "reason": null,
    "rate": 0.0,
-   "evaluated_at": "2026-11-30T16:26:19+00:00",
+   "evaluated_at": "2026-12-07T17:58:22+00:00",
    "current": true,
    "facts": {
     "level": 1,
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-07T07:57:53+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-08T01:55:03+00:00",
+   "current": null,
    "facts": {
-    "observations": 61,
+    "observations": 59,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/69f05b5f-d4fa-4c16-a4bd-6f152afa4503#9c4e18540315"
    },
@@ -90,6 +90,30 @@
    "when": null,
    "en": "3 of 3 verifiable file(s) do not conform to the declared schema",
    "pt": "3 de 3 arquivo(s) verificável(is) fora do esquema declarado"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T17:54:12+00:00",
+   "resource_id": "5f9d395c-41ec-4b8d-a0c0-3ad1a5b9192a",
+   "en": "the bytes of resource 5f9d395c-41ec-4b8d-a0c0-3ad1a5b9192a changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso 5f9d395c-41ec-4b8d-a0c0-3ad1a5b9192a mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T17:57:07+00:00",
+   "resource_id": "762ce581-1096-4e83-bceb-dcaea43d7790",
+   "en": "the bytes of resource 762ce581-1096-4e83-bceb-dcaea43d7790 changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso 762ce581-1096-4e83-bceb-dcaea43d7790 mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T17:58:22+00:00",
+   "resource_id": "c1414b9c-b760-45e7-8ad2-3a5f226e2e9b",
+   "en": "the bytes of resource c1414b9c-b760-45e7-8ad2-3a5f226e2e9b changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso c1414b9c-b760-45e7-8ad2-3a5f226e2e9b mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
   }
  ],
  "outcomes": {
@@ -117,22 +141,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-30T16:47:40+00:00",
+   "generated_at": "2026-12-07T18:32:07+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/layer1_summary.json",
      "commit": {
-      "sha": "77cd1e7d5e0e31bc7e36971023935f8c5edaea2d",
-      "date": "2026-11-30T16:47:40Z"
+      "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
+      "date": "2026-12-07T18:32:07Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/validation.json",
      "commit": {
-      "sha": "2e7c5452f32721a3f1db1d8a8272581f1c66aa6a",
-      "date": "2026-11-30T16:46:03Z"
+      "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
+      "date": "2026-12-07T18:32:07Z"
      }
     }
    ],
@@ -181,30 +205,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:58:12.460798+00:00",
+   "generated_at": "2026-12-08T01:55:21.187677+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3f003bad51da4924c76f74a8334104f987dee605",
-      "date": "2026-12-07T07:58:12Z"
+      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
+      "date": "2026-12-08T01:55:21Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "a134dcdd4a12a646d8486397953011a7c79ef731",
-      "date": "2026-12-07T13:59:54Z"
+      "sha": "8412d09328bfacb2f9e2ad385c4103066f251d03",
+      "date": "2026-12-08T14:46:56Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
      "commit": {
-      "sha": "3f003bad51da4924c76f74a8334104f987dee605",
-      "date": "2026-12-07T07:58:12Z"
+      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
+      "date": "2026-12-08T01:55:21Z"
      }
     }
    ],
@@ -256,19 +280,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:52:34+00:00",
+ "generated_at": "2026-12-08T16:34:48+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "4a065606a96329eeb57b1d92c5c30f89bc23aa13",
-  "run_id": "47871793432"
+  "commit": "4d0edf9572c56cd879e4038c766eebe0c5817569",
+  "run_id": "48107629872"
  },
  "ficha": {
-  "id": "sha256:a9acebe3129e9e3c7bb1721a3430f335e5ebc9b6487be54da4ce5af84d1f25e0",
+  "id": "sha256:b7de439c72da64b30ebd695a1066f0845ab65ac93de8a6fea20798d264ad3be4",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=dof-conversoes-de-produtos-florestais",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/dof-conversoes-de-produtos-florestais.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'dof-conversoes-de-produtos-florestais' (IBAMA), 2026-12-07, sha256:a9acebe3129e9e3c…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=dof-conversoes-de-produtos-florestais",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'dof-conversoes-de-produtos-florestais' (IBAMA), 2026-12-07, sha256:a9acebe3129e9e3c…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=dof-conversoes-de-produtos-florestais"
+   "en": "5L-TEP Layer 5 record of 'dof-conversoes-de-produtos-florestais' (IBAMA), 2026-12-08, sha256:b7de439c72da64b3…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=dof-conversoes-de-produtos-florestais",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'dof-conversoes-de-produtos-florestais' (IBAMA), 2026-12-08, sha256:b7de439c72da64b3…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=dof-conversoes-de-produtos-florestais"
   }
  }
 }
