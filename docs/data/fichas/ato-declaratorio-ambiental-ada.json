@@ -10,22 +10,14 @@
   "portal_page": "https://dadosabertos.ibama.gov.br/dataset/ato-declaratorio-ambiental-ada"
  },
  "qs": {
-  "kind": "partial",
+  "kind": "none",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.2,
   "valid_layers": [
-   "L2"
+   "L4"
   ],
   "integrity": [],
-  "low": 0.2977521989358236,
-  "high": 0.9977521989358236,
-  "band": "undetermined",
-  "eligible": false,
-  "missing_layers": [
-   "L1",
-   "L3",
-   "L4"
-  ]
+  "band": null
  },
  "layers": {
   "L1": {
@@ -43,27 +35,23 @@
    "signals": []
   },
   "L2": {
-   "status": "valid",
-   "reason": null,
-   "rate": 0.9925073297860788,
-   "evaluated_at": "2026-12-03T04:09:08+00:00",
-   "current": false,
+   "status": "missing",
+   "reason": "l2_not_evaluated",
+   "rate": null,
+   "evaluated_at": "2026-12-09T18:20:46+00:00",
+   "current": null,
    "facts": {
-    "rules": [
-     "declared-areas-above-property"
-    ],
-    "checks": 6206866,
-    "signals": 46506,
-    "not_evaluated": []
+    "rules": [],
+    "checks": 0,
+    "signals": 0,
+    "not_evaluated": [
+     {
+      "rule": "declared-areas-above-property",
+      "reason": "source_portal_unreachable"
+     }
+    ]
    },
-   "signals": [
-    {
-     "key": "L2:declared-areas-above-property",
-     "count": 46506,
-     "en": "46506 signal(s) of rule 'Permanent protection and net legal reserve above the property area' in 6206866 check(s)",
-     "pt": "46506 sinal(is) da regra 'APP e reserva legal líquida acima da área do imóvel' em 6206866 verificação(ões)"
-    }
-   ]
+   "signals": []
   },
   "L3": {
    "status": "missing",
@@ -75,13 +63,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
-   "current": null,
+   "current": true,
    "facts": {
-    "observations": 59,
+    "observations": 56,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/0429abfc-f4ba-4942-86ca-2c2554a80fd0#d80d5e68f366"
    },
@@ -91,47 +79,22 @@
  "findings": [
   {
    "layer": "L2",
-   "kind": "signal",
-   "key": "L2:declared-areas-above-property",
-   "count": 46506,
-   "when": null,
-   "en": "46506 signal(s) of rule 'Permanent protection and net legal reserve above the property area' in 6206866 check(s)",
-   "pt": "46506 sinal(is) da regra 'APP e reserva legal líquida acima da área do imóvel' em 6206866 verificação(ões)"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-12-07T17:40:21+00:00",
-   "resource_id": "09494a73-726a-4341-92ca-b97cf35914b2",
-   "en": "the bytes of resource 09494a73-726a-4341-92ca-b97cf35914b2 changed between 2026-12-03 and 2026-12-07 with no change in the portal metadata",
-   "pt": "os bytes do recurso 09494a73-726a-4341-92ca-b97cf35914b2 mudaram entre 2026-12-03 e 2026-12-07 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-12-07T17:40:52+00:00",
-   "resource_id": "13f44201-5207-4aa9-92d1-69830f642142",
-   "en": "the bytes of resource 13f44201-5207-4aa9-92d1-69830f642142 changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
-   "pt": "os bytes do recurso 13f44201-5207-4aa9-92d1-69830f642142 mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-12-07T17:45:09+00:00",
-   "resource_id": "c4c9db21-036a-4eb7-9d96-cb979f8448c9",
-   "en": "the bytes of resource c4c9db21-036a-4eb7-9d96-cb979f8448c9 changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
-   "pt": "os bytes do recurso c4c9db21-036a-4eb7-9d96-cb979f8448c9 mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
+   "kind": "evidence_lost",
+   "when": "2026-12-09T18:51:27+00:00",
+   "reason": "l2_not_evaluated",
+   "en": "L2 had evidence on this dataset and no longer has it",
+   "pt": "a L2 tinha evidência sobre este conjunto e deixou de ter"
   }
  ],
  "outcomes": {
-  "open": [
+  "open": [],
+  "closed": [
    {
-    "key": "L2:declared-areas-above-property",
     "layer": "L2",
     "first_reported": "2026-10-13T19:15:59+00:00",
     "count": 46506,
     "evaluated_at": "2026-10-09T13:35:18+00:00",
-    "status": "changed_signal_persists",
+    "status": "remediated_observed",
     "en": "46506 signal(s) of rule 'Permanent protection and net legal reserve above the property area' in 6206666 check(s)",
     "pt": "46506 sinal(is) da regra 'APP e reserva legal líquida acima da área do imóvel' em 6206666 verificação(ões)",
     "digests": {
@@ -139,10 +102,13 @@
      "13f44201-5207-4aa9-92d1-69830f642142": "5d71a752e272a552106dd511c343615f5f896820b9ef4430d04607a9f9ee30e2",
      "c4c9db21-036a-4eb7-9d96-cb979f8448c9": "7f907b73ca3596b744ae9861fafd7e3bfb760d52b906e5ae21d1528c1acf24e5"
     },
-    "first_change_seen": "2026-10-21T10:03:08+00:00"
+    "first_change_seen": "2026-10-21T10:03:08+00:00",
+    "key": "L2:declared-areas-above-property",
+    "dataset": "ato-declaratorio-ambiental-ada",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
    }
-  ],
-  "closed": []
+  ]
  },
  "sources": {
   "L1": {
@@ -172,14 +138,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-03T04:09:10+00:00",
+   "generated_at": "2026-12-09T18:20:46+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2/main/docs/data/layer2.json",
      "commit": {
-      "sha": "2cc3c2fb16493ef1cd8596d2377f549db26ed9cd",
-      "date": "2026-12-03T04:09:31Z"
+      "sha": "097d5e3177c5ee497b1d858e5225a7c17dba341a",
+      "date": "2026-12-09T18:21:05Z"
      }
     }
    ],
@@ -212,22 +178,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-08T01:55:21.187677+00:00",
+   "generated_at": "2026-12-09T11:10:57.560528+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
-      "date": "2026-12-08T01:55:21Z"
+      "sha": "fd7de35c2aa1495cfdfb094f358389ce7552abe4",
+      "date": "2026-12-09T11:10:57Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "8412d09328bfacb2f9e2ad385c4103066f251d03",
-      "date": "2026-12-08T14:46:56Z"
+      "sha": "0d96ebfc0447df7c5e81324034ae05478c5c0038",
+      "date": "2026-12-09T17:10:53Z"
      }
     },
     {
@@ -287,19 +253,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-08T16:34:48+00:00",
+ "generated_at": "2026-12-09T18:51:27+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "4d0edf9572c56cd879e4038c766eebe0c5817569",
-  "run_id": "48107629872"
+  "commit": "18df8120202870ebe1ad17b45f885d54fa8f6ed5",
+  "run_id": "48378859853"
  },
  "ficha": {
-  "id": "sha256:1ed932eea8f52ec5bc48857c4d24c45d2b2691db4194fdcf00d86497f3812c9b",
+  "id": "sha256:da3638b3dfeb87faaec7b7bdbbf1a9da690df767145c6aa30eed3cf81aa7d397",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=ato-declaratorio-ambiental-ada",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/ato-declaratorio-ambiental-ada.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'ato-declaratorio-ambiental-ada' (IBAMA), 2026-12-08, sha256:1ed932eea8f52ec5…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=ato-declaratorio-ambiental-ada",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'ato-declaratorio-ambiental-ada' (IBAMA), 2026-12-08, sha256:1ed932eea8f52ec5…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=ato-declaratorio-ambiental-ada"
+   "en": "5L-TEP Layer 5 record of 'ato-declaratorio-ambiental-ada' (IBAMA), 2026-12-09, sha256:da3638b3dfeb87fa…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=ato-declaratorio-ambiental-ada",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'ato-declaratorio-ambiental-ada' (IBAMA), 2026-12-09, sha256:da3638b3dfeb87fa…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=ato-declaratorio-ambiental-ada"
   }
  }
 }

@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.6,
+  "coverage": 0.5,
   "valid_layers": [
    "L1",
-   "L2"
+   "L4"
   ],
   "integrity": [],
-  "low": 0.29341477381179615,
-  "high": 0.6934147738117962,
-  "band": "critical",
+  "low": 0.2,
+  "high": 0.7,
+  "band": "alert",
   "eligible": false,
   "missing_layers": [
-   "L3",
-   "L4"
+   "L2",
+   "L3"
   ]
  },
  "layers": {
@@ -50,34 +50,27 @@
    ]
   },
   "L2": {
-   "status": "valid",
-   "reason": null,
-   "rate": 0.9780492460393205,
-   "evaluated_at": "2026-12-03T04:08:23+00:00",
-   "current": false,
+   "status": "missing",
+   "reason": "l2_not_evaluated",
+   "rate": null,
+   "evaluated_at": "2026-12-09T18:20:46+00:00",
+   "current": null,
    "facts": {
-    "rules": [
-     "pmfs-intensity-manual-over-10",
-     "pmfs-intensity-mechanized-over-30"
-    ],
-    "checks": 5239,
-    "signals": 115,
-    "not_evaluated": []
+    "rules": [],
+    "checks": 0,
+    "signals": 0,
+    "not_evaluated": [
+     {
+      "rule": "pmfs-intensity-manual-over-10",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "pmfs-intensity-mechanized-over-30",
+      "reason": "source_portal_unreachable"
+     }
+    ]
    },
-   "signals": [
-    {
-     "key": "L2:pmfs-intensity-manual-over-10",
-     "count": 28,
-     "en": "28 signal(s) of rule 'Cutting intensity above 10 m³/ha in forest management without machines for skidding' in 85 check(s)",
-     "pt": "28 sinal(is) da regra 'Intensidade de corte acima de 10 m³/ha em manejo sem máquinas no arraste' em 85 verificação(ões)"
-    },
-    {
-     "key": "L2:pmfs-intensity-mechanized-over-30",
-     "count": 87,
-     "en": "87 signal(s) of rule 'Cutting intensity above 30 m³/ha in forest management with mechanized skidding' in 5154 check(s)",
-     "pt": "87 sinal(is) da regra 'Intensidade de corte acima de 30 m³/ha em manejo com arraste mecanizado' em 5154 verificação(ões)"
-    }
-   ]
+   "signals": []
   },
   "L3": {
    "status": "missing",
@@ -89,13 +82,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
-   "current": null,
+   "current": true,
    "facts": {
-    "observations": 59,
+    "observations": 56,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/17c29a10-de5c-46cf-89f1-8aa3e6cc66d9#b2441c055a6c"
    },
@@ -114,29 +107,11 @@
   },
   {
    "layer": "L2",
-   "kind": "signal",
-   "key": "L2:pmfs-intensity-manual-over-10",
-   "count": 28,
-   "when": null,
-   "en": "28 signal(s) of rule 'Cutting intensity above 10 m³/ha in forest management without machines for skidding' in 85 check(s)",
-   "pt": "28 sinal(is) da regra 'Intensidade de corte acima de 10 m³/ha em manejo sem máquinas no arraste' em 85 verificação(ões)"
-  },
-  {
-   "layer": "L2",
-   "kind": "signal",
-   "key": "L2:pmfs-intensity-mechanized-over-30",
-   "count": 87,
-   "when": null,
-   "en": "87 signal(s) of rule 'Cutting intensity above 30 m³/ha in forest management with mechanized skidding' in 5154 check(s)",
-   "pt": "87 sinal(is) da regra 'Intensidade de corte acima de 30 m³/ha em manejo com arraste mecanizado' em 5154 verificação(ões)"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-12-07T17:38:31+00:00",
-   "resource_id": "fac201c9-8e09-49d5-9113-1608cf45b8c8",
-   "en": "the bytes of resource fac201c9-8e09-49d5-9113-1608cf45b8c8 changed between 2026-12-03 and 2026-12-07 with no change in the portal metadata",
-   "pt": "os bytes do recurso fac201c9-8e09-49d5-9113-1608cf45b8c8 mudaram entre 2026-12-03 e 2026-12-07 sem mudança nos metadados do portal"
+   "kind": "evidence_lost",
+   "when": "2026-12-09T18:51:27+00:00",
+   "reason": "l2_not_evaluated",
+   "en": "L2 had evidence on this dataset and no longer has it",
+   "pt": "a L2 tinha evidência sobre este conjunto e deixou de ter"
   }
  ],
  "outcomes": {
@@ -154,37 +129,44 @@
      "fac201c9-8e09-49d5-9113-1608cf45b8c8": "531b68cf1e0d6ba9104dc5dc372e7dee9067130c33ed194c329bd86a5c81c8d6"
     },
     "first_change_seen": "2026-10-14T10:05:24+00:00"
-   },
+   }
+  ],
+  "closed": [
    {
-    "key": "L2:pmfs-intensity-manual-over-10",
     "layer": "L2",
     "first_reported": "2026-10-13T19:15:59+00:00",
     "count": 28,
     "evaluated_at": "2026-10-09T13:34:40+00:00",
-    "status": "changed_signal_persists",
+    "status": "remediated_observed",
     "en": "28 signal(s) of rule 'Cutting intensity above 10 m³/ha in forest management without machines for skidding' in 85 check(s)",
     "pt": "28 sinal(is) da regra 'Intensidade de corte acima de 10 m³/ha em manejo sem máquinas no arraste' em 85 verificação(ões)",
     "digests": {
      "fac201c9-8e09-49d5-9113-1608cf45b8c8": "531b68cf1e0d6ba9104dc5dc372e7dee9067130c33ed194c329bd86a5c81c8d6"
     },
-    "first_change_seen": "2026-10-14T10:05:24+00:00"
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:pmfs-intensity-manual-over-10",
+    "dataset": "sinaflor-pmfs-amazonia-legal",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
    },
    {
-    "key": "L2:pmfs-intensity-mechanized-over-30",
     "layer": "L2",
     "first_reported": "2026-10-13T19:15:59+00:00",
     "count": 87,
     "evaluated_at": "2026-10-09T13:34:40+00:00",
-    "status": "changed_signal_persists",
+    "status": "remediated_observed",
     "en": "87 signal(s) of rule 'Cutting intensity above 30 m³/ha in forest management with mechanized skidding' in 4895 check(s)",
     "pt": "87 sinal(is) da regra 'Intensidade de corte acima de 30 m³/ha em manejo com arraste mecanizado' em 4895 verificação(ões)",
     "digests": {
      "fac201c9-8e09-49d5-9113-1608cf45b8c8": "531b68cf1e0d6ba9104dc5dc372e7dee9067130c33ed194c329bd86a5c81c8d6"
     },
-    "first_change_seen": "2026-10-14T10:05:24+00:00"
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:pmfs-intensity-mechanized-over-30",
+    "dataset": "sinaflor-pmfs-amazonia-legal",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
    }
-  ],
-  "closed": []
+  ]
  },
  "sources": {
   "L1": {
@@ -214,14 +196,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-03T04:09:10+00:00",
+   "generated_at": "2026-12-09T18:20:46+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2/main/docs/data/layer2.json",
      "commit": {
-      "sha": "2cc3c2fb16493ef1cd8596d2377f549db26ed9cd",
-      "date": "2026-12-03T04:09:31Z"
+      "sha": "097d5e3177c5ee497b1d858e5225a7c17dba341a",
+      "date": "2026-12-09T18:21:05Z"
      }
     }
    ],
@@ -254,22 +236,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-08T01:55:21.187677+00:00",
+   "generated_at": "2026-12-09T11:10:57.560528+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
-      "date": "2026-12-08T01:55:21Z"
+      "sha": "fd7de35c2aa1495cfdfb094f358389ce7552abe4",
+      "date": "2026-12-09T11:10:57Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "8412d09328bfacb2f9e2ad385c4103066f251d03",
-      "date": "2026-12-08T14:46:56Z"
+      "sha": "0d96ebfc0447df7c5e81324034ae05478c5c0038",
+      "date": "2026-12-09T17:10:53Z"
      }
     },
     {
@@ -329,19 +311,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-08T16:34:48+00:00",
+ "generated_at": "2026-12-09T18:51:27+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "4d0edf9572c56cd879e4038c766eebe0c5817569",
-  "run_id": "48107629872"
+  "commit": "18df8120202870ebe1ad17b45f885d54fa8f6ed5",
+  "run_id": "48378859853"
  },
  "ficha": {
-  "id": "sha256:f29dc266ab5f6883d6e93e57dea04665d5773b4fbdf65cb94341c6ca186f8571",
+  "id": "sha256:5b0c7baac4db8abe8ce57811279df55891ab697ba28a0a893270edbd0107628c",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-pmfs-amazonia-legal",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/sinaflor-pmfs-amazonia-legal.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'sinaflor-pmfs-amazonia-legal' (IBAMA), 2026-12-08, sha256:f29dc266ab5f6883…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-pmfs-amazonia-legal",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-pmfs-amazonia-legal' (IBAMA), 2026-12-08, sha256:f29dc266ab5f6883…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-pmfs-amazonia-legal"
+   "en": "5L-TEP Layer 5 record of 'sinaflor-pmfs-amazonia-legal' (IBAMA), 2026-12-09, sha256:5b0c7baac4db8abe…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-pmfs-amazonia-legal",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-pmfs-amazonia-legal' (IBAMA), 2026-12-09, sha256:5b0c7baac4db8abe…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-pmfs-amazonia-legal"
   }
  }
 }

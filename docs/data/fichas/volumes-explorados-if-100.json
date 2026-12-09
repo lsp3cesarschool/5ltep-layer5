@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.6,
+  "coverage": 0.5,
   "valid_layers": [
    "L1",
-   "L2"
+   "L4"
   ],
   "integrity": [],
-  "low": 0.24519206668391735,
-  "high": 0.6451920666839174,
-  "band": "critical",
+  "low": 0.2,
+  "high": 0.7,
+  "band": "alert",
   "eligible": false,
   "missing_layers": [
-   "L3",
-   "L4"
+   "L2",
+   "L3"
   ]
  },
  "layers": {
@@ -50,34 +50,27 @@
    ]
   },
   "L2": {
-   "status": "valid",
-   "reason": null,
-   "rate": 0.8173068889463913,
-   "evaluated_at": "2026-12-03T04:08:23+00:00",
-   "current": false,
+   "status": "missing",
+   "reason": "l2_not_evaluated",
+   "rate": null,
+   "evaluated_at": "2026-12-09T18:20:46+00:00",
+   "current": null,
    "facts": {
-    "rules": [
-     "exploration-outside-validity",
-     "species-not-in-commercial-timber-list"
-    ],
-    "checks": 4931204,
-    "signals": 900897,
-    "not_evaluated": []
+    "rules": [],
+    "checks": 0,
+    "signals": 0,
+    "not_evaluated": [
+     {
+      "rule": "exploration-outside-validity",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "species-not-in-commercial-timber-list",
+      "reason": "source_portal_unreachable"
+     }
+    ]
    },
-   "signals": [
-    {
-     "key": "L2:exploration-outside-validity",
-     "count": 72175,
-     "en": "72175 signal(s) of rule 'Harvest outside the authorisation's validity' in 2465602 check(s)",
-     "pt": "72175 sinal(is) da regra 'Exploração fora da validade da autorização' em 2465602 verificação(ões)"
-    },
-    {
-     "key": "L2:species-not-in-commercial-timber-list",
-     "count": 828722,
-     "en": "828722 signal(s) of rule 'Harvested species missing from the list of commercial timber species' in 2465602 check(s)",
-     "pt": "828722 sinal(is) da regra 'Espécie explorada fora da lista de espécies madeireiras comerciais' em 2465602 verificação(ões)"
-    }
-   ]
+   "signals": []
   },
   "L3": {
    "status": "missing",
@@ -89,13 +82,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
-   "current": null,
+   "current": true,
    "facts": {
-    "observations": 59,
+    "observations": 56,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/08bac698-0921-47d7-b20a-83b9bf5a474c#c7b851598e78"
    },
@@ -121,24 +114,6 @@
    "pt": "3 de 3 arquivo(s) verificável(is) fora do esquema declarado"
   },
   {
-   "layer": "L2",
-   "kind": "signal",
-   "key": "L2:exploration-outside-validity",
-   "count": 72175,
-   "when": null,
-   "en": "72175 signal(s) of rule 'Harvest outside the authorisation's validity' in 2465602 check(s)",
-   "pt": "72175 sinal(is) da regra 'Exploração fora da validade da autorização' em 2465602 verificação(ões)"
-  },
-  {
-   "layer": "L2",
-   "kind": "signal",
-   "key": "L2:species-not-in-commercial-timber-list",
-   "count": 828722,
-   "when": null,
-   "en": "828722 signal(s) of rule 'Harvested species missing from the list of commercial timber species' in 2465602 check(s)",
-   "pt": "828722 sinal(is) da regra 'Espécie explorada fora da lista de espécies madeireiras comerciais' em 2465602 verificação(ões)"
-  },
-  {
    "layer": "L4",
    "kind": "signal",
    "key": "L4:access:2026-10-08T23:18:16+00:00",
@@ -148,28 +123,12 @@
    "pt": "3 URL(s) de recurso alterada(s) (3 movida(s) de dadosabertos.ibama.gov.br para stibamadadosabertosprd.blob.core.windows.net)"
   },
   {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-12-07T17:38:46+00:00",
-   "resource_id": "ac345e77-863b-472c-a06a-4f171263bc70",
-   "en": "the bytes of resource ac345e77-863b-472c-a06a-4f171263bc70 changed between 2026-12-03 and 2026-12-07 with no change in the portal metadata",
-   "pt": "os bytes do recurso ac345e77-863b-472c-a06a-4f171263bc70 mudaram entre 2026-12-03 e 2026-12-07 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-12-07T17:38:50+00:00",
-   "resource_id": "f27715d9-8f23-4c01-8440-5cc0c2567b00",
-   "en": "the bytes of resource f27715d9-8f23-4c01-8440-5cc0c2567b00 changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
-   "pt": "os bytes do recurso f27715d9-8f23-4c01-8440-5cc0c2567b00 mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
-  },
-  {
-   "layer": "L5",
-   "kind": "unrecorded_change",
-   "when": "2026-12-07T17:39:09+00:00",
-   "resource_id": "cc66d4ce-5eca-4a07-bc2c-aa4f567bc82f",
-   "en": "the bytes of resource cc66d4ce-5eca-4a07-bc2c-aa4f567bc82f changed between 2026-11-30 and 2026-12-07 with no change in the portal metadata",
-   "pt": "os bytes do recurso cc66d4ce-5eca-4a07-bc2c-aa4f567bc82f mudaram entre 2026-11-30 e 2026-12-07 sem mudança nos metadados do portal"
+   "layer": "L2",
+   "kind": "evidence_lost",
+   "when": "2026-12-09T18:51:27+00:00",
+   "reason": "l2_not_evaluated",
+   "en": "L2 had evidence on this dataset and no longer has it",
+   "pt": "a L2 tinha evidência sobre este conjunto e deixou de ter"
   }
  ],
  "outcomes": {
@@ -183,38 +142,6 @@
     "status": "changed_signal_persists",
     "en": "3 of 3 verifiable file(s) do not conform to the declared schema",
     "pt": "3 de 3 arquivo(s) verificável(is) fora do esquema declarado",
-    "digests": {
-     "ac345e77-863b-472c-a06a-4f171263bc70": "d9a4e8c1b3f1a6cff872600571868365d0f65c62dbb399c66e4da305e6965705",
-     "f27715d9-8f23-4c01-8440-5cc0c2567b00": "e94b2c41736bb884a0379c29bfec151913f0f5000cf228fcb423b26d416bcfd3",
-     "cc66d4ce-5eca-4a07-bc2c-aa4f567bc82f": "4aca3c50044e44f88e497a416b74eb5b74020893070ef83eaa484eeef2052948"
-    },
-    "first_change_seen": "2026-10-14T10:05:24+00:00"
-   },
-   {
-    "key": "L2:exploration-outside-validity",
-    "layer": "L2",
-    "first_reported": "2026-10-13T19:15:59+00:00",
-    "count": 60091,
-    "evaluated_at": "2026-10-09T13:34:39+00:00",
-    "status": "changed_signal_persists",
-    "en": "60091 signal(s) of rule 'Harvest outside the authorisation's validity' in 2386115 check(s)",
-    "pt": "60091 sinal(is) da regra 'Exploração fora da validade da autorização' em 2386115 verificação(ões)",
-    "digests": {
-     "ac345e77-863b-472c-a06a-4f171263bc70": "d9a4e8c1b3f1a6cff872600571868365d0f65c62dbb399c66e4da305e6965705",
-     "f27715d9-8f23-4c01-8440-5cc0c2567b00": "e94b2c41736bb884a0379c29bfec151913f0f5000cf228fcb423b26d416bcfd3",
-     "cc66d4ce-5eca-4a07-bc2c-aa4f567bc82f": "4aca3c50044e44f88e497a416b74eb5b74020893070ef83eaa484eeef2052948"
-    },
-    "first_change_seen": "2026-10-14T10:05:24+00:00"
-   },
-   {
-    "key": "L2:species-not-in-commercial-timber-list",
-    "layer": "L2",
-    "first_reported": "2026-10-13T19:15:59+00:00",
-    "count": 804801,
-    "evaluated_at": "2026-10-09T13:34:39+00:00",
-    "status": "changed_signal_persists",
-    "en": "804801 signal(s) of rule 'Harvested species missing from the list of commercial timber species' in 2386115 check(s)",
-    "pt": "804801 sinal(is) da regra 'Espécie explorada fora da lista de espécies madeireiras comerciais' em 2386115 verificação(ões)",
     "digests": {
      "ac345e77-863b-472c-a06a-4f171263bc70": "d9a4e8c1b3f1a6cff872600571868365d0f65c62dbb399c66e4da305e6965705",
      "f27715d9-8f23-4c01-8440-5cc0c2567b00": "e94b2c41736bb884a0379c29bfec151913f0f5000cf228fcb423b26d416bcfd3",
@@ -258,6 +185,44 @@
     "dataset": "volumes-explorados-if-100",
     "outcome": "remediated_observed",
     "at": "2026-11-10T12:09:32+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 60091,
+    "evaluated_at": "2026-10-09T13:34:39+00:00",
+    "status": "remediated_observed",
+    "en": "60091 signal(s) of rule 'Harvest outside the authorisation's validity' in 2386115 check(s)",
+    "pt": "60091 sinal(is) da regra 'Exploração fora da validade da autorização' em 2386115 verificação(ões)",
+    "digests": {
+     "ac345e77-863b-472c-a06a-4f171263bc70": "d9a4e8c1b3f1a6cff872600571868365d0f65c62dbb399c66e4da305e6965705",
+     "f27715d9-8f23-4c01-8440-5cc0c2567b00": "e94b2c41736bb884a0379c29bfec151913f0f5000cf228fcb423b26d416bcfd3",
+     "cc66d4ce-5eca-4a07-bc2c-aa4f567bc82f": "4aca3c50044e44f88e497a416b74eb5b74020893070ef83eaa484eeef2052948"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:exploration-outside-validity",
+    "dataset": "volumes-explorados-if-100",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 804801,
+    "evaluated_at": "2026-10-09T13:34:39+00:00",
+    "status": "remediated_observed",
+    "en": "804801 signal(s) of rule 'Harvested species missing from the list of commercial timber species' in 2386115 check(s)",
+    "pt": "804801 sinal(is) da regra 'Espécie explorada fora da lista de espécies madeireiras comerciais' em 2386115 verificação(ões)",
+    "digests": {
+     "ac345e77-863b-472c-a06a-4f171263bc70": "d9a4e8c1b3f1a6cff872600571868365d0f65c62dbb399c66e4da305e6965705",
+     "f27715d9-8f23-4c01-8440-5cc0c2567b00": "e94b2c41736bb884a0379c29bfec151913f0f5000cf228fcb423b26d416bcfd3",
+     "cc66d4ce-5eca-4a07-bc2c-aa4f567bc82f": "4aca3c50044e44f88e497a416b74eb5b74020893070ef83eaa484eeef2052948"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:species-not-in-commercial-timber-list",
+    "dataset": "volumes-explorados-if-100",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
    }
   ]
  },
@@ -289,14 +254,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-03T04:09:10+00:00",
+   "generated_at": "2026-12-09T18:20:46+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2/main/docs/data/layer2.json",
      "commit": {
-      "sha": "2cc3c2fb16493ef1cd8596d2377f549db26ed9cd",
-      "date": "2026-12-03T04:09:31Z"
+      "sha": "097d5e3177c5ee497b1d858e5225a7c17dba341a",
+      "date": "2026-12-09T18:21:05Z"
      }
     }
    ],
@@ -329,22 +294,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-08T01:55:21.187677+00:00",
+   "generated_at": "2026-12-09T11:10:57.560528+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
-      "date": "2026-12-08T01:55:21Z"
+      "sha": "fd7de35c2aa1495cfdfb094f358389ce7552abe4",
+      "date": "2026-12-09T11:10:57Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "8412d09328bfacb2f9e2ad385c4103066f251d03",
-      "date": "2026-12-08T14:46:56Z"
+      "sha": "0d96ebfc0447df7c5e81324034ae05478c5c0038",
+      "date": "2026-12-09T17:10:53Z"
      }
     },
     {
@@ -404,19 +369,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-08T16:34:48+00:00",
+ "generated_at": "2026-12-09T18:51:27+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "4d0edf9572c56cd879e4038c766eebe0c5817569",
-  "run_id": "48107629872"
+  "commit": "18df8120202870ebe1ad17b45f885d54fa8f6ed5",
+  "run_id": "48378859853"
  },
  "ficha": {
-  "id": "sha256:8fba78a3de91b32a85fae9d178744dc3f91205f587b91104d3d2cb13181c2d8e",
+  "id": "sha256:f3bdb2a6795eda3f603f5ae00b4ee618cdda182649e2db9cba04a8baae632d37",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=volumes-explorados-if-100",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/volumes-explorados-if-100.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'volumes-explorados-if-100' (IBAMA), 2026-12-08, sha256:8fba78a3de91b32a…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=volumes-explorados-if-100",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'volumes-explorados-if-100' (IBAMA), 2026-12-08, sha256:8fba78a3de91b32a…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=volumes-explorados-if-100"
+   "en": "5L-TEP Layer 5 record of 'volumes-explorados-if-100' (IBAMA), 2026-12-09, sha256:f3bdb2a6795eda3f…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=volumes-explorados-if-100",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'volumes-explorados-if-100' (IBAMA), 2026-12-09, sha256:f3bdb2a6795eda3f…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=volumes-explorados-if-100"
   }
  }
 }

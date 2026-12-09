@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.6,
+  "coverage": 0.5,
   "valid_layers": [
    "L1",
-   "L2"
+   "L4"
   ],
   "integrity": [],
-  "low": 0.2994853354040977,
-  "high": 0.6994853354040977,
-  "band": "critical",
+  "low": 0.2,
+  "high": 0.7,
+  "band": "alert",
   "eligible": false,
   "missing_layers": [
-   "L3",
-   "L4"
+   "L2",
+   "L3"
   ]
  },
  "layers": {
@@ -50,27 +50,23 @@
    ]
   },
   "L2": {
-   "status": "valid",
-   "reason": null,
-   "rate": 0.9982844513469924,
-   "evaluated_at": "2026-12-03T04:08:09+00:00",
-   "current": true,
+   "status": "missing",
+   "reason": "l2_not_evaluated",
+   "rate": null,
+   "evaluated_at": "2026-12-09T18:20:46+00:00",
+   "current": null,
    "facts": {
-    "rules": [
-     "incident-milestones-order"
-    ],
-    "checks": 418525,
-    "signals": 718,
-    "not_evaluated": []
+    "rules": [],
+    "checks": 0,
+    "signals": 0,
+    "not_evaluated": [
+     {
+      "rule": "incident-milestones-order",
+      "reason": "source_portal_unreachable"
+     }
+    ]
    },
-   "signals": [
-    {
-     "key": "L2:incident-milestones-order",
-     "count": 718,
-     "en": "718 signal(s) of rule 'Fire incident milestones out of order' in 418525 check(s)",
-     "pt": "718 sinal(is) da regra 'Marcos do incêndio fora de ordem' em 418525 verificação(ões)"
-    }
-   ]
+   "signals": []
   },
   "L3": {
    "status": "missing",
@@ -82,13 +78,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
-   "current": null,
+   "current": true,
    "facts": {
-    "observations": 59,
+    "observations": 56,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/d2eb0087-6500-4315-92ec-e66fe2c56ec1#de48f007d0a5"
    },
@@ -114,15 +110,6 @@
    "pt": "1 de 1 arquivo(s) verificável(is) fora do esquema declarado"
   },
   {
-   "layer": "L2",
-   "kind": "signal",
-   "key": "L2:incident-milestones-order",
-   "count": 718,
-   "when": null,
-   "en": "718 signal(s) of rule 'Fire incident milestones out of order' in 418525 check(s)",
-   "pt": "718 sinal(is) da regra 'Marcos do incêndio fora de ordem' em 418525 verificação(ões)"
-  },
-  {
    "layer": "L4",
    "kind": "signal",
    "key": "L4:access:2026-11-18T20:26:28+00:00",
@@ -130,6 +117,14 @@
    "when": "2026-11-18T20:26:28+00:00",
    "en": "5 resource URL(s) changed (4 moved from dadosabertos.ibama.gov.br to stibamadadosabertosprd.blob.core.windows.net)",
    "pt": "5 URL(s) de recurso alterada(s) (4 movida(s) de dadosabertos.ibama.gov.br para stibamadadosabertosprd.blob.core.windows.net)"
+  },
+  {
+   "layer": "L2",
+   "kind": "evidence_lost",
+   "when": "2026-12-09T18:51:27+00:00",
+   "reason": "l2_not_evaluated",
+   "en": "L2 had evidence on this dataset and no longer has it",
+   "pt": "a L2 tinha evidência sobre este conjunto e deixou de ter"
   },
   {
    "layer": "L4",
@@ -157,20 +152,6 @@
     "first_change_seen": "2026-11-19T14:20:23+00:00"
    },
    {
-    "key": "L2:incident-milestones-order",
-    "layer": "L2",
-    "first_reported": "2026-10-13T19:15:59+00:00",
-    "count": 718,
-    "evaluated_at": "2026-10-09T13:34:29+00:00",
-    "status": "changed_signal_persists",
-    "en": "718 signal(s) of rule 'Fire incident milestones out of order' in 418525 check(s)",
-    "pt": "718 sinal(is) da regra 'Marcos do incêndio fora de ordem' em 418525 verificação(ões)",
-    "digests": {
-     "c2ac514d-3701-4255-9b47-fcbb042fb9b2": "252aa380626d9377c0e24b9fbcc8a0c7572e5e7ee8acab0c152b1888ad0ebc91"
-    },
-    "first_change_seen": "2026-11-19T14:20:23+00:00"
-   },
-   {
     "key": "L4:access:2026-11-18T20:26:28+00:00",
     "layer": "L4",
     "first_reported": "2026-11-19T14:20:23+00:00",
@@ -185,7 +166,25 @@
     "first_change_seen": "2026-11-24T15:45:33+00:00"
    }
   ],
-  "closed": []
+  "closed": [
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 718,
+    "evaluated_at": "2026-10-09T13:34:29+00:00",
+    "status": "remediated_observed",
+    "en": "718 signal(s) of rule 'Fire incident milestones out of order' in 418525 check(s)",
+    "pt": "718 sinal(is) da regra 'Marcos do incêndio fora de ordem' em 418525 verificação(ões)",
+    "digests": {
+     "c2ac514d-3701-4255-9b47-fcbb042fb9b2": "252aa380626d9377c0e24b9fbcc8a0c7572e5e7ee8acab0c152b1888ad0ebc91"
+    },
+    "first_change_seen": "2026-11-19T14:20:23+00:00",
+    "key": "L2:incident-milestones-order",
+    "dataset": "sisfogo-roi",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
+   }
+  ]
  },
  "sources": {
   "L1": {
@@ -215,14 +214,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-03T04:09:10+00:00",
+   "generated_at": "2026-12-09T18:20:46+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2/main/docs/data/layer2.json",
      "commit": {
-      "sha": "2cc3c2fb16493ef1cd8596d2377f549db26ed9cd",
-      "date": "2026-12-03T04:09:31Z"
+      "sha": "097d5e3177c5ee497b1d858e5225a7c17dba341a",
+      "date": "2026-12-09T18:21:05Z"
      }
     }
    ],
@@ -255,22 +254,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-08T01:55:21.187677+00:00",
+   "generated_at": "2026-12-09T11:10:57.560528+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
-      "date": "2026-12-08T01:55:21Z"
+      "sha": "fd7de35c2aa1495cfdfb094f358389ce7552abe4",
+      "date": "2026-12-09T11:10:57Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "8412d09328bfacb2f9e2ad385c4103066f251d03",
-      "date": "2026-12-08T14:46:56Z"
+      "sha": "0d96ebfc0447df7c5e81324034ae05478c5c0038",
+      "date": "2026-12-09T17:10:53Z"
      }
     },
     {
@@ -330,19 +329,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-08T16:34:48+00:00",
+ "generated_at": "2026-12-09T18:51:27+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "4d0edf9572c56cd879e4038c766eebe0c5817569",
-  "run_id": "48107629872"
+  "commit": "18df8120202870ebe1ad17b45f885d54fa8f6ed5",
+  "run_id": "48378859853"
  },
  "ficha": {
-  "id": "sha256:56e6661a126c4a2599ce2d25867fa81fad12fc443ca9eb2813b3995be799a432",
+  "id": "sha256:f1e17e1ced524fb167318f6a424d1db45c3e680fc90190f469ca3d7553a15fa4",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sisfogo-roi",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/sisfogo-roi.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'sisfogo-roi' (IBAMA), 2026-12-08, sha256:56e6661a126c4a25…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sisfogo-roi",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'sisfogo-roi' (IBAMA), 2026-12-08, sha256:56e6661a126c4a25…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sisfogo-roi"
+   "en": "5L-TEP Layer 5 record of 'sisfogo-roi' (IBAMA), 2026-12-09, sha256:f1e17e1ced524fb1…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sisfogo-roi",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'sisfogo-roi' (IBAMA), 2026-12-09, sha256:f1e17e1ced524fb1…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sisfogo-roi"
   }
  }
 }
