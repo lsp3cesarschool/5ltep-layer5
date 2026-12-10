@@ -12,10 +12,8 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -53,13 +51,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
-   "current": true,
+   "current": null,
    "facts": {
-    "observations": 56,
+    "observations": 54,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/5d850331-ceba-46d0-a83e-05f011d9a3e8#737d8f68f021"
    },
@@ -207,22 +205,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-09T11:10:57.560528+00:00",
+   "generated_at": "2026-12-10T02:56:52.389864+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "fd7de35c2aa1495cfdfb094f358389ce7552abe4",
-      "date": "2026-12-09T11:10:57Z"
+      "sha": "1b183977a9536f2f34fe4432ba307d44b39c011b",
+      "date": "2026-12-10T02:56:52Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "0d96ebfc0447df7c5e81324034ae05478c5c0038",
-      "date": "2026-12-09T17:10:53Z"
+      "sha": "dea17275dff3cab770f5f7bceb156fe831e8449d",
+      "date": "2026-12-10T18:44:11Z"
      }
     },
     {
@@ -282,19 +280,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-09T18:51:27+00:00",
+ "generated_at": "2026-12-10T20:45:44+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "18df8120202870ebe1ad17b45f885d54fa8f6ed5",
-  "run_id": "48378859853"
+  "commit": "7ecb22d15a5492c217238c1df55ddd22dc3c8555",
+  "run_id": "48643606106"
  },
  "ficha": {
-  "id": "sha256:f2e1750c3a74d2ef45a17f22c8603834e6924ac9e0cff62e5ea67e4118782804",
+  "id": "sha256:5c426816a535568671ba505d21de710b09be7393de9a8e0bc536f3da38ea3c91",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=efluentes-liquidos",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/efluentes-liquidos.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'efluentes-liquidos' (IBAMA), 2026-12-09, sha256:f2e1750c3a74d2ef…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=efluentes-liquidos",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'efluentes-liquidos' (IBAMA), 2026-12-09, sha256:f2e1750c3a74d2ef…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=efluentes-liquidos"
+   "en": "5L-TEP Layer 5 record of 'efluentes-liquidos' (IBAMA), 2026-12-10, sha256:5c426816a5355686…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=efluentes-liquidos",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'efluentes-liquidos' (IBAMA), 2026-12-10, sha256:5c426816a5355686…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=efluentes-liquidos"
   }
  }
 }
