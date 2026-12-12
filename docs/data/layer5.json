@@ -1,11 +1,11 @@
 {
  "layer": 5,
  "run": {
-  "generated_at": "2026-12-11T21:53:17+00:00",
+  "generated_at": "2026-12-12T20:38:47+00:00",
   "repository": "lsp3cesarschool/5ltep-layer5",
   "version": "0.1.0",
-  "commit": "ac5b17d8957c9c05088159b74cc94cf0c18c4c44",
-  "run_id": "48883654705"
+  "commit": "bf0561c4b22c94d62f6d8d368125c65043aab11c",
+  "run_id": "49023476249"
  },
  "portal": {
   "portal_url": "https://dadosabertos.ibama.gov.br",
@@ -59,7 +59,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-12-07T18:32:07+00:00",
-   "age_days": 4.14,
+   "age_days": 5.09,
    "validity_days": 14.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer1",
@@ -102,7 +102,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-12-09T18:20:46+00:00",
-   "age_days": 2.15,
+   "age_days": 3.1,
    "validity_days": 14.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer2",
@@ -137,7 +137,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-12-05T15:38:04+00:00",
-   "age_days": 6.26,
+   "age_days": 7.21,
    "validity_days": 62.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer3",
@@ -168,8 +168,8 @@
    "status": "ok",
    "reason": null,
    "detail": null,
-   "generated_at": "2026-12-11T14:57:30.634884+00:00",
-   "age_days": 0.29,
+   "generated_at": "2026-12-12T09:28:41.281533+00:00",
+   "age_days": 0.47,
    "validity_days": 0.5,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer4",
@@ -180,16 +180,16 @@
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "bc841624ea15f3bfd1377645551c114066a5412f",
-      "date": "2026-12-11T14:57:30Z"
+      "sha": "baaaee869e3576b8f6fc0c6238ca5da957b94fbc",
+      "date": "2026-12-12T09:28:41Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "70247893107a6656d03abaedda567a2dc9b55015",
-      "date": "2026-12-11T19:57:51Z"
+      "sha": "8b0486a5e836a947ca4ef5089be94d9c76b0e58d",
+      "date": "2026-12-12T18:44:44Z"
      }
     },
     {
@@ -357,7 +357,7 @@
    "reported": 0
   },
   "median_days_to_first_change": 0.6,
-  "rounds_observed": 60
+  "rounds_observed": 61
  },
  "datasets": [
   {
@@ -407,7 +407,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:2683944843cc4b9fe7b6ae25fd0ee77faf56d1c97d711504b326dd0cdc6ca817"
+   "ficha_id": "sha256:69bd9808691f522157fe49038af0bc4251bf0ff95dc39ff73e91deb8cd92943b"
   },
   {
    "name": "arrecadacao-com-tcfa",
@@ -458,7 +458,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:43b20d173c36611a046801e1b4ee701bec3b7f6de33d1240426d387c3159e070"
+   "ficha_id": "sha256:2cc7076d9b364d95ded02877fd6dc3e787dc474a322400e273b8acafa3cf9b9e"
   },
   {
    "name": "arrecadacao-de-multas-ambientais-bens-tutelados",
@@ -489,7 +489,7 @@
     },
     "L4": {
      "status": "valid",
-     "rate": 0.9807692307692307,
+     "rate": 0.98,
      "reason": null,
      "evaluated_at": "2026-12-08T01:55:03+00:00",
      "current": true
@@ -503,8 +503,8 @@
      "L1",
      "L4"
     ],
-    "low": 0.49615384615384617,
-    "high": 0.9961538461538462,
+    "low": 0.496,
+    "high": 0.996,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
@@ -519,7 +519,7 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:ded41edab41225446e78fcfb03853b91d27ef1eb31a00f9f36216b9634db571b"
+   "ficha_id": "sha256:de9f9424e19f6346ba6a0fef0da222edfb1cd070147eddc60d707b3940b7c7af"
   },
   {
    "name": "ato-declaratorio-ambiental-ada",
@@ -570,7 +570,7 @@
    "finding_kinds": [
     "evidence_lost"
    ],
-   "ficha_id": "sha256:f96f245f93538980f2af740dbcb443e8417a0351841eabdc8ce0f47533fb98d9"
+   "ficha_id": "sha256:b442ee6633c7352a96447f4ee4a116e23cededa8317ee9051055b384ab0ce7d6"
   },
   {
    "name": "audit-probe-1314123",
@@ -619,7 +619,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b914674074ddbe65f13b5d15e98d393b23d1bda0f39e4b9853a9f8c774f0b318"
+   "ficha_id": "sha256:aeaa37970ecd9c9e38248172f07b78e4df53867cdc45e475a33b739d22d4fb2f"
   },
   {
    "name": "autorizacao-ambiental-para-o-transporte-interestadual-de-produtos-perigosos-aatipp",
@@ -679,7 +679,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:b137c82f4f8d0be2a35013e58bb8547aa908a52a7e32d810fd487197f7294074"
+   "ficha_id": "sha256:af36e34bad1f2752dc90e725a8e167cebd18d20b3d14456806b583606c33f728"
   },
   {
    "name": "catalogo-de-imagens-orbitais",
@@ -728,7 +728,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:ed2e13342c2a32f6320e11993fed384e91217ca6ef09dd2de9214190a4028361"
+   "ficha_id": "sha256:d21236079e29259b246783ade1e0b650b9abd0dec75802167fc21f0da8fe59b2"
   },
   {
    "name": "certificados-ambientais",
@@ -777,7 +777,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:f98ef85e9707b88df6785e5d3aafa71d227af1fb756b5f2b0a0e7735a71a86d6"
+   "ficha_id": "sha256:a66e6e1b3edb21e920a3e6369b71575698b7e0889fb89d20f725e2d5183ec897"
   },
   {
    "name": "dof-autorizacoes-de-exploracao-florestal",
@@ -826,7 +826,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:20408e0bb9d48c012fcf44c4e8b26d8f2dae5e41692842b6bdb217611f3b28a0"
+   "ficha_id": "sha256:2da492d064bf4f7f4d4cbca5387490705c92fcd32465ef9f02b76eb839e5fa14"
   },
   {
    "name": "dof-conversoes-de-produtos-florestais",
@@ -885,7 +885,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:300c7c4e1d47d26c34fddbc73ee922a6ed748bfa77898b13f667dffaa22d700f"
+   "ficha_id": "sha256:523667194d6def802ca8e3563c1e6041ad36828602f07239eb5473e9bc0e2644"
   },
   {
    "name": "dof-transportes-de-produtos-florestais",
@@ -944,7 +944,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a9677c2ff9a03dffcb8ca5232cc20398dac528c4a9aa2477814948a173eec654"
+   "ficha_id": "sha256:6d470fad89175098ab3a5b07c8a9e6c62389f0b920740aff08a5abc19073d762"
   },
   {
    "name": "dof-trechos-e-veiculos-de-transportes-florestais-detalhes",
@@ -1003,7 +1003,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:18685193c78cd841b72836912346191df2ecb13d1b9e906040c9f1225a4b1094"
+   "ficha_id": "sha256:5935ca0f6490dcad36a6850c11c454c49bb643e267f644d2ea7254a6c0eeabe1"
   },
   {
    "name": "efluentes-liquidos",
@@ -1054,7 +1054,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:4828b65387e4a45a8c45e77a4083961062aeb20c5cb8ea645126d7f182a6b183"
+   "ficha_id": "sha256:e23cea4873bd4037a4ddfcd19775dc4c5784cddc0df9fd065760a5528ca35ffc"
   },
   {
    "name": "emissoes-de-poluentes-atmosfericos",
@@ -1103,7 +1103,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:0cb5a51dec377aebf153bbb73ab9d2d1eb3d352db252f65ed7ca7c1a40a31888"
+   "ficha_id": "sha256:2f03106b0a540e17d0437ee6af91421a18c4d77378c4e95ef0c6206f3ad96b09"
   },
   {
    "name": "evolucao-das-receitas-arrecadadas",
@@ -1154,7 +1154,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d5770f9ea8b85041f3384ea7b79d61351cedcde67b76acc0fe8e7f84bffcb2c1"
+   "ficha_id": "sha256:195820fde0100c89511f5ae33284f7435c7dba053eb2ed88cbba935b15cc44ad"
   },
   {
    "name": "exploracao-economica-da-madeira-ou-lenha-e-subprodutos-florestais",
@@ -1203,7 +1203,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:9bb6cb779ee19bffb38db2b1e8036480414543de850b2f561a47b978b1de95a1"
+   "ficha_id": "sha256:e598fddcbf673276c04bce45db86edc0f15926113d009ec1e2f995cb5f3b98aa"
   },
   {
    "name": "extracao-e-tratamento-de-produtos-minerais",
@@ -1252,7 +1252,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:acce0bb90ab7d7532b39e8b8ba32ce638194e7dd6b0d8fc1f9c42a9bc1d9dd8f"
+   "ficha_id": "sha256:47cdc612fb662f584350337558e0ecca98abf65744d0227d998a806b7302ad1e"
   },
   {
    "name": "fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal",
@@ -1301,7 +1301,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:63c348a1182735186bcc91e377fb40a4bd6a0d5afb49a67ede75658271930d0a"
+   "ficha_id": "sha256:a81f467e3e2166e17be487d0a99b0f39936c08ae76ab1579f45c296023c17d82"
   },
   {
    "name": "fila-de-acompanhamento-de-registro-de-agrotoxicos-quimicos",
@@ -1352,7 +1352,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b14eb68e31f9978e317b71aefff47b39ae8e450a3ff1923d55f2968a4440a085"
+   "ficha_id": "sha256:d4db01515cbe912cce8b84c07d94bbeee11bfd9468b72337b0dac67b810b4d9c"
   },
   {
    "name": "fiscalizacao-auto-de-infracao",
@@ -1383,7 +1383,7 @@
     },
     "L4": {
      "status": "valid",
-     "rate": 0.9807692307692307,
+     "rate": 0.98,
      "reason": null,
      "evaluated_at": "2026-12-08T01:55:03+00:00",
      "current": true
@@ -1398,8 +1398,8 @@
      "L3",
      "L4"
     ],
-    "low": 0.6318638461538462,
-    "high": 0.9318638461538462,
+    "low": 0.63171,
+    "high": 0.93171,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
@@ -1415,7 +1415,7 @@
     "simultaneous",
     "unrecorded_change"
    ],
-   "ficha_id": "sha256:70298b5b486065b846b949d1f99635e8c3e65b549366579c7b335024ef8fd481"
+   "ficha_id": "sha256:ce41caacc7ccff609a87f37dc4e5fd255054c73630e1a3ee200124b6b064ec4a"
   },
   {
    "name": "fiscalizacao-notificacao",
@@ -1474,7 +1474,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:81417b0fece4dcc1d6b54275c1a196f0ea1a97f9506c98ef7544a8ea9651083f"
+   "ficha_id": "sha256:3c0bff21d4a7c4f4b63c42fa713e3d87c36c9a9821a24f26a0e96e1b293e100c"
   },
   {
    "name": "fiscalizacao-termo-de-apreensao",
@@ -1535,7 +1535,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:6edfef70e2d346eb016237d6cec48dca16fea4b587f40d15c521719959805309"
+   "ficha_id": "sha256:f5b67be754396f48c2a4c2733d3b6f203e917370b2fa5507e5594163f000a062"
   },
   {
    "name": "fiscalizacao-termo-de-demolicao",
@@ -1594,7 +1594,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:8cd4003e7ff5af1f21d168ebc2632154ab604523eb5101d845048e9b3fdaea80"
+   "ficha_id": "sha256:c4283d9222750c90d9b363820c231ccf052ace32299186f0d90254e2a03a0a2b"
   },
   {
    "name": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
@@ -1653,7 +1653,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:16402c9e6411fe65cc4dd6627b39d2ac5e6c589d8c03701f3de92b353601290b"
+   "ficha_id": "sha256:1503f19ce42c49946ad2a05bb5f3e073180ef10d77b84b28de0e3852155d4d56"
   },
   {
    "name": "fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b",
@@ -1713,7 +1713,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:0d433fed63003a37e11484e2d2ab766bd700761505a3bdcdd3d9541e39e2adce"
+   "ficha_id": "sha256:192b95678f121ec6fe40a20206f87f5e86fb2668a86cb1586a019ecebc5cc1a9"
   },
   {
    "name": "fiscalizacao-termo-de-doacao",
@@ -1772,7 +1772,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a0a52778182432be73e3a44a1f3bf8119602a78c1eebc2262932059ed4a3c346"
+   "ficha_id": "sha256:ad0ec58dcaf84f20de91c2ccf15cadfa4be14c2153759d08fb0c4fd7cf723aae"
   },
   {
    "name": "fiscalizacao-termo-de-embargo",
@@ -1803,7 +1803,7 @@
     },
     "L4": {
      "status": "valid",
-     "rate": 0.9807692307692307,
+     "rate": 0.98,
      "reason": null,
      "evaluated_at": "2026-12-08T01:55:03+00:00",
      "current": true
@@ -1817,8 +1817,8 @@
      "L1",
      "L4"
     ],
-    "low": 0.30865384615384617,
-    "high": 0.8086538461538462,
+    "low": 0.3085,
+    "high": 0.8085,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
@@ -1834,7 +1834,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:fdd50b84deee609e8941adc7620f4e8211d15057a2cbd431dd7cf015e82a953f"
+   "ficha_id": "sha256:1d5b8d3aa1dfef92a30bbcc42e153404f5b9454fa3583812bedf008c87043d66"
   },
   {
    "name": "fiscalizacao-termo-de-incineracao",
@@ -1893,7 +1893,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f67682055387d7f31a6c4b958d26e724ce1e82ef6e0a4db97ade7739ca0fc2e6"
+   "ficha_id": "sha256:6442c91fb1308980722a85f7184fe69735bf063a45da6b6aabc0dbbcdf12f0e3"
   },
   {
    "name": "fiscalizacao-termo-de-soltura",
@@ -1952,7 +1952,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:01225566cde9cfe51cef355132cd0e844eb68a6e30c25c21aeef8c58e6285bbc"
+   "ficha_id": "sha256:3368039f6b2e2fbd3cc2a2fdddc5316f1360bf426ea88a063e627d8a5bc6a13f"
   },
   {
    "name": "fiscalizacao-termo-de-suspensao",
@@ -2011,7 +2011,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:ffc7e15a036ecfd7ce7340488fa0a9ba99725f2f0ae901036f81c730e591eb95"
+   "ficha_id": "sha256:78a10759cbb17fa2978e5099f690b2e9b03fba46ff38527ed37b2692feb52e4e"
   },
   {
    "name": "fonte-energetica",
@@ -2060,7 +2060,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:8a6b544d5409ce88e07527b9473aa3190164e21babc86ef136bd5eda0037021c"
+   "ficha_id": "sha256:1dcafd396226c99acbce22f399e1abee4fe3a6208ba4bcd2c347e793689cb800"
   },
   {
    "name": "fontes-energeticas",
@@ -2109,7 +2109,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:d3e3a25acdd4b27b4998e7fd8b473167e719f9a58ec590f0a14a383f1621c17a"
+   "ficha_id": "sha256:9d37ed7aec7fcbe5b718be6c5cb62c117dc70116dc6c86e459ccf3a53ab6709c"
   },
   {
    "name": "imagens-aereas-do-desastre-mariana-mg",
@@ -2158,7 +2158,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:e51ba55abe4d6508ea4e74be8a71495b97f247451ebb4b07e9f075f6da8430ff"
+   "ficha_id": "sha256:b59ff8592f35e8d85743f1c05e33536799a349e18f9a9e0cf93b0d1aa11e0d23"
   },
   {
    "name": "importador-exportador-de-fauna-e-flora-produtos-parte",
@@ -2207,7 +2207,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:14f802b504e569441deaa3098b23bd612dc18e0e88be21035b5ab77cc9ac1f08"
+   "ficha_id": "sha256:0fbd39213837c505f6dbf1e015368fa66faca38db9a97a37d47c4ea717cae3fa"
   },
   {
    "name": "julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama",
@@ -2260,7 +2260,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:6e71a4452478f5c19eb893eea291c33e66346b9c3669fd8e8153a5e33d461330"
+   "ficha_id": "sha256:451ec3081876f3cf29a0a3d1fc3c2d92cefe297393f77b2572a12cd55229acfc"
   },
   {
    "name": "licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama",
@@ -2311,7 +2311,7 @@
    "finding_kinds": [
     "evidence_lost"
    ],
-   "ficha_id": "sha256:c72bca483d91b3a601815fadf6e6ec493707c0cc4af72aec8fa74b6c7bca3475"
+   "ficha_id": "sha256:8e331af8f0d7ed7cc91795b80a8a0e6ae707af97b28ea6c2d07534daae3b48b8"
   },
   {
    "name": "multas-ambientais-distribuidas-por-bens-tutelados",
@@ -2342,7 +2342,7 @@
     },
     "L4": {
      "status": "valid",
-     "rate": 0.9807692307692307,
+     "rate": 0.98,
      "reason": null,
      "evaluated_at": "2026-12-08T01:55:03+00:00",
      "current": true
@@ -2356,8 +2356,8 @@
      "L1",
      "L4"
     ],
-    "low": 0.49615384615384617,
-    "high": 0.9961538461538462,
+    "low": 0.496,
+    "high": 0.996,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
@@ -2371,7 +2371,7 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:930398fa7d9436ed6b38087e23ccfb65ce3b7724cb999711ce2e947d44fb6e4a"
+   "ficha_id": "sha256:6f09c1b03f0b2ee49d0872e493cce89fbd25647c89f81486a1fc99ce24e3e100"
   },
   {
    "name": "pescador-profissional",
@@ -2420,7 +2420,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:5ef37f3b25c2d168ed3717a5ebefe4f912d831a840ecb058f10e591816a81743"
+   "ficha_id": "sha256:cdd9e1df1cf528363b8d9f6bfa402b9902194c14641aa273388eb5c76259eafa"
   },
   {
    "name": "pessoas-juridicas-inscritas-no-ctf-aida",
@@ -2451,7 +2451,7 @@
     },
     "L4": {
      "status": "valid",
-     "rate": 0.9807692307692307,
+     "rate": 0.98,
      "reason": null,
      "evaluated_at": "2026-12-08T01:55:03+00:00",
      "current": true
@@ -2465,8 +2465,8 @@
      "L1",
      "L4"
     ],
-    "low": 0.49615384615384617,
-    "high": 0.9961538461538462,
+    "low": 0.496,
+    "high": 0.996,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
@@ -2480,7 +2480,7 @@
     "scope",
     "simultaneous"
    ],
-   "ficha_id": "sha256:30cc3e27c0af792251de8faf5c7744689e9503f01199ff8a6f17099771aaa8b7"
+   "ficha_id": "sha256:136c998c7767ce90f8f450eb46d871ae466cb4258a75c8f0a1cbba3daeceaa19"
   },
   {
    "name": "pessoas-juridicas-inscritas-no-ctf-app",
@@ -2539,7 +2539,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:5d79227c9831d3d734da7620dd3672f6b6bdeb92a36eaba2c32efac742184fa5"
+   "ficha_id": "sha256:b0da92c062e38df5a6e73b7c90496fe7e51f7bb3f651fd27f2a7b578da9ddea9"
   },
   {
    "name": "plantacao-vegetacao-nativa",
@@ -2588,7 +2588,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:5e2262b54af428b546bad240af6fdd69e61499cca2def508f833d62ddf49de82"
+   "ficha_id": "sha256:b17377a80bac0098f6f7815555d1dc0494b99dbc747028f56c24fa66d62d2444"
   },
   {
    "name": "produtos-reciclados",
@@ -2637,7 +2637,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:34c53857181ddfd7a4c21e2dc57965ed4e8f8067b249cc71a24b762fe48677be"
+   "ficha_id": "sha256:067ce2aa2a6d3b93996316c03a3e42b393d489efcd000166e9d4f6a67d15abc5"
   },
   {
    "name": "pwnp79151",
@@ -2686,7 +2686,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:bc7faf6aebd7a610ff0fd3bfda951700c81d870c7f668fef2b35c848de2b2436"
+   "ficha_id": "sha256:6c3a3b20d27a9d7d82d20274b52483465f1711a3feb45be083822aa8372ae640"
   },
   {
    "name": "rapp-pilhas-e-baterias-fabricante-nacional",
@@ -2745,7 +2745,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:47f9688e9f5c44bdc85dd16b1cf9a4a7520394cc2dbbd0cea76d025691f2fe84"
+   "ficha_id": "sha256:df69f72cbbb1fc41f46932b013abd2f1de81fdc1eb13ddd524e5279eb6c4cfad"
   },
   {
    "name": "rapp-pilhas-e-baterias-importador",
@@ -2805,7 +2805,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:39f6471939debe66cdf9cc3d33a826f5ae3ca6795cdf0d0cf817b0de2864e38b"
+   "ficha_id": "sha256:9ffe3a9321e44a83dfd51d9cdcd6afdc7f5ab4f5f32e5f33e4ab51c4ceab352c"
   },
   {
    "name": "rapp-pilhas-e-baterias-reciclador",
@@ -2864,7 +2864,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:416e650f27d853c47b6f672e146e3eaf8780c1dbce9d92ffc635c6d32c7a99ff"
+   "ficha_id": "sha256:b36635c59a129c5d6a2297bc1028fac6469454fa72a10f4bcd0eb813a710917d"
   },
   {
    "name": "relatorios-de-comercializacao-de-agrotoxicos",
@@ -2915,7 +2915,7 @@
    "finding_kinds": [
     "evidence_lost"
    ],
-   "ficha_id": "sha256:e129edbece9f4c577bfc2aa9d8713495efc8699206c18f75055de0e8eec376bd"
+   "ficha_id": "sha256:2f400e13efe29cb667164a7dbb816190901046bd003641fd597ca44ab0dfa37d"
   },
   {
    "name": "residuos-solidos-armazenador",
@@ -2964,7 +2964,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:55b2d8a99ce4e683d17298c6b028b33d496c32069201d4167805b11beebe7ecf"
+   "ficha_id": "sha256:217c0110e60b3869e2b808b125875a054278f69db120306808456b87f8c024c7"
   },
   {
    "name": "residuos-solidos-destinador",
@@ -3013,7 +3013,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:46d50c1a856ae7c70e1c3fd4b64234e129520aa51d00f06ac6b4c1b656656103"
+   "ficha_id": "sha256:d5ae11ecc99d86a7df1ab3ffe1ff117039453956117cb4e8ef7091cec01342a5"
   },
   {
    "name": "residuos-solidos-gerador-a-partir-de-2012",
@@ -3062,7 +3062,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:cd32982d0e618d86e8ec5e9ad944f9cc6e12fcc2e6b253d7053c4ff86655b1e3"
+   "ficha_id": "sha256:5e56c4b359e7727257f6a8ffe1d6c172aed4eb3a92b14f2f582fcc33e94936e9"
   },
   {
    "name": "residuos-solidos-gerador-anterior-a-2012",
@@ -3111,7 +3111,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:ecbfef2230f871432f84294ffd218205b7f381b35468a1fc8f5825a9fa74600c"
+   "ficha_id": "sha256:e94df39738bf8829de5e1a9fe58e1919fc23698fa63413f4fce6f76eaea14337"
   },
   {
    "name": "residuos-solidos-transportador",
@@ -3160,7 +3160,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:d0f3b76fccdeeffb2b2d19be4ba717a06f2ce2e519095d9fe7bf4eedfe66eae5"
+   "ficha_id": "sha256:1b467d6b31d8807f3636647475a92ae3c19afb08af7a98a19f595a8f3b004770"
   },
   {
    "name": "siema-comunicado-de-acidente-ambiental",
@@ -3209,7 +3209,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:1270def891048d0323ae3a3ba75316274e3419563d0a34c762d849910782c1f7"
+   "ficha_id": "sha256:a5d5b563053f62f9b790d179d69a1fb66d421340423b12a4e187e5714d311b40"
   },
   {
    "name": "silvicultura",
@@ -3258,7 +3258,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:746b48cef565f55f5c8548d1825ecfa58a0d0ca14b0802a77b988d687e1f8bf0"
+   "ficha_id": "sha256:2e6cb228e853767d66f36241336f65f27b586cd180daea8c944eecee20704698"
   },
   {
    "name": "sinaflor-autorizacao-de-supressao-de-vegetacao",
@@ -3317,7 +3317,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:9d677f67bc2a904f6e3eb1d9abc400e5e03c8a9b659aae2cc8f0cf344102ad10"
+   "ficha_id": "sha256:82c5f3c8d0839f1fc64afbe2ef876cc90ac444ffefe092e95fa796a108a27545"
   },
   {
    "name": "sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal",
@@ -3366,7 +3366,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:ba47125b898602654f12fcf2c0287f908b6d9efee8235dcbb7e1976a61a69807"
+   "ficha_id": "sha256:be4b4fc61decaa7428c9a2506d9976bbeaebe3a9baafdb325b4b01b7e156830b"
   },
   {
    "name": "sinaflor-autorizacao-especial",
@@ -3425,7 +3425,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:68ab185147927789382342770d65be80de795c4286cd26dba810d6f392d2dd55"
+   "ficha_id": "sha256:1e8e369355f3db91c5dbaa36e6d7ac774b680c9e40b2b7f7a2f57f16ff905991"
   },
   {
    "name": "sinaflor-corte-de-arvores-isoladas",
@@ -3484,7 +3484,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:06ae89eef7ae2d193a894ea0a76884486131fbe44b12f0eeda1239a509cda977"
+   "ficha_id": "sha256:3150244fe027c856e47150481080a71d3c5359f7688bfe28891033001340c108"
   },
   {
    "name": "sinaflor-empreendimentos-de-base-florestal",
@@ -3544,7 +3544,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:c592da4eb37337c8dc1b590890c5074d1d32ea48c4ef73723904476f283cb643"
+   "ficha_id": "sha256:7439c03a6d328bb12ccba7d540672cb4b75ebb47bbdf9ee840828aba63d3fb89"
   },
   {
    "name": "sinaflor-exploracao-de-floresta-plantada",
@@ -3603,7 +3603,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:6b4d462dcd3dd4f8e56b17ad91f2d03718964fbbdf1333269d71ed9bc17987dc"
+   "ficha_id": "sha256:ad56f341829d4b783000dd0cf943abd5e4f93895a9df4ffff23ba8ebb25b85f5"
   },
   {
    "name": "sinaflor-pmfs-amazonia-legal",
@@ -3663,7 +3663,7 @@
     "evidence_lost",
     "signal"
    ],
-   "ficha_id": "sha256:7c30b16e2bab88321b5ba99a6f32559a6a15c7384b02a073faefb372f28da10f"
+   "ficha_id": "sha256:9506a14a701d23ce68e787a79d604d7b1a79026e88967ad44a10e4d8ae380263"
   },
   {
    "name": "sinaflor-pmfs-outros-biomas",
@@ -3722,7 +3722,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:9447b32ebeb88a71bae4c3944beed3f98f33792ac572ef33e8fbe1d91e215fe5"
+   "ficha_id": "sha256:6bbb00de501e5399415ec0be2c39893977acc02186ded3dc005874bb36b86176"
   },
   {
    "name": "sinaflor-poa-amazonia-legal",
@@ -3781,7 +3781,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:79bf5b5b198ba1dc614edbc2f0cc3ab1d6188322a4401c5e64f0cfcf0c00e56b"
+   "ficha_id": "sha256:e58f1a5fe988c5eea8f38c951d1130c38cc575b2577c952d8111999cb44aad4f"
   },
   {
    "name": "sinaflor-poa-outros-biomas",
@@ -3840,7 +3840,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f2cf1791585f29ec17fb951af5022f492eb9bba507fd6ab77dc665d246dc6496"
+   "ficha_id": "sha256:39c0ee2656c8f2806fd823b9969f534bf131947e6de8e951f798450d2410d16d"
   },
   {
    "name": "sinaflor-responsavel-tecnico",
@@ -3897,7 +3897,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:1bf343c9b6c0d1c2ba40cd32be1daf05566a6c0980cbe4feac26a2667b50c383"
+   "ficha_id": "sha256:e087b35e23b1374c716798382c1a806c520b8e920f434a211adb59c3605f95bf"
   },
   {
    "name": "sinaflor-uso-alternativo-do-solo",
@@ -3956,7 +3956,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:1072c9495268afe11642f7009c3c670bc502d8cf32e55ea9060e42cea7c29fca"
+   "ficha_id": "sha256:1f9b376df00762cdb16a4980e71eda0c8891f7e12f69c8b1528a2ed6af25b4b5"
   },
   {
    "name": "sinaflor-uso-alternativo-do-solo-agricultor-familiar",
@@ -4015,7 +4015,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:444c188b43ce24b8264ae428a19c95364ffe49c2b675f8e81a5022bd99db01bb"
+   "ficha_id": "sha256:74abc4cabfb4054f2b8874b5594c4234a66da9fee606688fea3dedbe106695bf"
   },
   {
    "name": "siscites-licencas-de-fauna-e-flora-emitidas",
@@ -4066,7 +4066,7 @@
    "finding_kinds": [
     "evidence_lost"
    ],
-   "ficha_id": "sha256:18f417997216851e4a0d6dcd21947f6b76ff5b5980360956dabaf7053ba84ec7"
+   "ficha_id": "sha256:2d18ce7f2e4d5aa585966d2f02c2e411ba990b18be83fc8a9c48d3eaa554641c"
   },
   {
    "name": "sisfauna-comercializacao-de-partes-produtos",
@@ -4115,7 +4115,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:c406daa1d71512432023ddf30dc23fa30e073a47ac2cf29d46226bea9699a42c"
+   "ficha_id": "sha256:b1c043681e92e590cc83d82eced24a92cdb03ae1414a5a7ba8796194361a354b"
   },
   {
    "name": "sisfauna-plantel-estimado",
@@ -4164,7 +4164,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:0b0fed7e9afb5ae5240f4f19a5b0d5c8493369d579c876b8cac5b344177af1c6"
+   "ficha_id": "sha256:3874618e5232184f3ad1b9f3ebbc1572cf3d212954dff26479a71276629e48e1"
   },
   {
    "name": "sisfauna-plantel-exato",
@@ -4215,7 +4215,7 @@
    "finding_kinds": [
     "evidence_lost"
    ],
-   "ficha_id": "sha256:0c80bc08d59c1441e0f4970d270ea7e88d1b29997424d878dffa24e577a1ebb4"
+   "ficha_id": "sha256:b37b1880ce8edbedc6f3823f02f8a6c1422646c01e31968e79577cc32d821021"
   },
   {
    "name": "sisfogo-roi",
@@ -4276,7 +4276,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:2a8eb26c9a4037d4a0c3416a72ec1155b3a339fbf2a3d56bbd188808643720d0"
+   "ficha_id": "sha256:9af19da344245b5c5a62de422aaaa76966e147d34b917fb9a7b440917c933e95"
   },
   {
    "name": "supressao-de-vegetacao-nao-florestal-no-bioma-amazonia",
@@ -4325,7 +4325,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:4be52ac3551ea09f38a8d60540beca5bb22bd36f7f842bb28d97a952363b4b5d"
+   "ficha_id": "sha256:778b06d16f4bd247443007ae2d5c3de5ca5a1fc85f3afc0fb50fb81430a6a6f3"
   },
   {
    "name": "termos-de-embargo",
@@ -4374,7 +4374,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:5e3076dbc3954068b7fa0318d2748942e4bf846b7dfada02c1e1c6d2d8e7f42a"
+   "ficha_id": "sha256:bb44f626963b96ac9f3c8b4c5880d507874e23f59d4b82e57633484e63d66568"
   },
   {
    "name": "transporte-de-produtos-quimicos-perigosos-ou-combustiveis",
@@ -4423,7 +4423,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:048dac9e1c822c31173341f484c98f9331a6d88f59bdeb2adcac123f319b69ac"
+   "ficha_id": "sha256:1f91ce700fed11c1301556435d440d8544d4f76712ac44e8f1eb1599d559c701"
   },
   {
    "name": "unidade-poluidora",
@@ -4472,7 +4472,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:471d09f728e3504646c572416ae3c3c1890c946a9bb3dec6faa9ba6ac7e5dbf6"
+   "ficha_id": "sha256:bb807b0dc5e9bc4707d9a65f52c3f0b9c02969b375108124eb971277f56b1c19"
   },
   {
    "name": "unidades-ibama",
@@ -4521,7 +4521,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:d259ae52d27764ee950e17777c0cdbda7bb629b86d5d4ba54e9ac8482319aae5"
+   "ficha_id": "sha256:fad401cf33136f9f9bc21c8462d65fe4ef028e3bfc2fad818f28f6f2de7a05c5"
   },
   {
    "name": "vegetacao-de-mangue-brasileira",
@@ -4570,7 +4570,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:197571cbf7b9ef24b49766887a43f1a21f7c07401831310882d653807bd2e1f7"
+   "ficha_id": "sha256:67db4103c4032e68049456f3c5bc973ca0b844e4e29070f49ea98319a8eb80f3"
   },
   {
    "name": "vias-despavimentadas",
@@ -4619,7 +4619,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:03fbd8e168eadb4d895966640853192ef8d7896b8f51d027fdb0e16afe731301"
+   "ficha_id": "sha256:566804db859df988a769576e7c435e93b4108a35054b42b9cae08b076656a1f6"
   },
   {
    "name": "volumes-explorados-if-100",
@@ -4679,7 +4679,7 @@
     "evidence_lost",
     "signal"
    ],
-   "ficha_id": "sha256:1f67fd5e39185700c988c49ec2354d2e6edda8e955ee0d74ba39fa47603fd222"
+   "ficha_id": "sha256:799abcfc37fad99a9000af9e7e3f72a36171841ccc211c16d178ad9ca2b96be2"
   },
   {
    "name": "volumes-explorados-inventario-amostral",
@@ -4738,7 +4738,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d4f4d0a623721db65a87860683b14c64cfba8b73ef44fda85d7569079bd2527a"
+   "ficha_id": "sha256:29a2b2167dea21e8c44fc23d1391cd02d40efe4c0f2c94a12e656ad47490362e"
   }
  ]
 }
