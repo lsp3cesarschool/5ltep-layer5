@@ -12,10 +12,8 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -53,11 +51,11 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
-   "current": true,
+   "current": null,
    "facts": {
     "observations": 8,
     "critical_in_window": 0,
@@ -139,22 +137,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-12T09:28:41.281533+00:00",
+   "generated_at": "2026-12-13T04:20:12.994806+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "baaaee869e3576b8f6fc0c6238ca5da957b94fbc",
-      "date": "2026-12-12T09:28:41Z"
+      "sha": "410c0285b2cf44798d000d4116dd1f441acbce83",
+      "date": "2026-12-13T04:20:13Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "8b0486a5e836a947ca4ef5089be94d9c76b0e58d",
-      "date": "2026-12-12T18:44:44Z"
+      "sha": "3db56b5222e740165cca6cc4c80f8fed07f77ff5",
+      "date": "2026-12-13T18:13:37Z"
      }
     },
     {
@@ -214,19 +212,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-12T20:38:47+00:00",
+ "generated_at": "2026-12-13T19:51:13+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "bf0561c4b22c94d62f6d8d368125c65043aab11c",
-  "run_id": "49023476249"
+  "commit": "029cbc2e4ee24461df2663108f457162a640f226",
+  "run_id": "49155812971"
  },
  "ficha": {
-  "id": "sha256:aeaa37970ecd9c9e38248172f07b78e4df53867cdc45e475a33b739d22d4fb2f",
+  "id": "sha256:560e9d1d81d7858f972ff627d7843b3614a242f59993b4793475fa77e1ab9f23",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=audit-probe-1314123",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/audit-probe-1314123.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'audit-probe-1314123' (IBAMA), 2026-12-12, sha256:aeaa37970ecd9c9e…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=audit-probe-1314123",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'audit-probe-1314123' (IBAMA), 2026-12-12, sha256:aeaa37970ecd9c9e…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=audit-probe-1314123"
+   "en": "5L-TEP Layer 5 record of 'audit-probe-1314123' (IBAMA), 2026-12-13, sha256:560e9d1d81d7858f…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=audit-probe-1314123",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'audit-probe-1314123' (IBAMA), 2026-12-13, sha256:560e9d1d81d7858f…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=audit-probe-1314123"
   }
  }
 }
