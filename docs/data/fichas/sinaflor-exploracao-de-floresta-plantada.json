@@ -139,14 +139,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-09T18:20:46+00:00",
+   "generated_at": "2026-12-16T15:40:40+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2/main/docs/data/layer2.json",
      "commit": {
-      "sha": "097d5e3177c5ee497b1d858e5225a7c17dba341a",
-      "date": "2026-12-09T18:21:05Z"
+      "sha": "d9a83d3953d6eed94bb5ea4530151f12998f9e92",
+      "date": "2026-12-16T15:40:58Z"
      }
     }
    ],
@@ -179,22 +179,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-15T13:52:05.139243+00:00",
+   "generated_at": "2026-12-16T08:29:30.932246+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "3eb249f705e891266fabf6ec34b0cfb261317312",
-      "date": "2026-12-15T13:52:05Z"
+      "sha": "0d89723316fcd61eec4bc2f892a7e7822007a9ca",
+      "date": "2026-12-16T08:29:31Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "f8a766a6dd3510543863e12d589f03133f832ec8",
-      "date": "2026-12-15T23:38:28Z"
+      "sha": "f7fbde1ef93396024566296ca57e9bfed6576570",
+      "date": "2026-12-16T14:43:47Z"
      }
     },
     {
@@ -254,19 +254,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-16T01:03:02+00:00",
+ "generated_at": "2026-12-16T15:55:10+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "fc30cf8892cac91e6cee0eedf22fe885398d61aa",
-  "run_id": "49689129585"
+  "commit": "d4c2f4069ab70f3b36dc9860408e86a7f2908485",
+  "run_id": "49838968087"
  },
  "ficha": {
-  "id": "sha256:b4619b232b6facb3ce20ae5af8f33100badd4b2703253c7ada6da3166b9ecc23",
+  "id": "sha256:85334b763e34ea9779cd7767463d6c0734bf711974f0fe0f2ae26fd32b3c55dd",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-exploracao-de-floresta-plantada",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/sinaflor-exploracao-de-floresta-plantada.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'sinaflor-exploracao-de-floresta-plantada' (IBAMA), 2026-12-16, sha256:b4619b232b6facb3…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-exploracao-de-floresta-plantada",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-exploracao-de-floresta-plantada' (IBAMA), 2026-12-16, sha256:b4619b232b6facb3…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-exploracao-de-floresta-plantada"
+   "en": "5L-TEP Layer 5 record of 'sinaflor-exploracao-de-floresta-plantada' (IBAMA), 2026-12-16, sha256:85334b763e34ea97…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-exploracao-de-floresta-plantada",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-exploracao-de-floresta-plantada' (IBAMA), 2026-12-16, sha256:85334b763e34ea97…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-exploracao-de-floresta-plantada"
   }
  }
 }
