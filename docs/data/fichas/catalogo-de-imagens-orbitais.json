@@ -59,7 +59,7 @@
    "evaluated_at": "2026-12-08T01:55:03+00:00",
    "current": true,
    "facts": {
-    "observations": 45,
+    "observations": 40,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/70412bc5-33f3-4937-b4ab-028d2b6c2094#ae254ebad6f7"
    },
@@ -139,22 +139,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-14T13:56:34.942839+00:00",
+   "generated_at": "2026-12-15T13:52:05.139243+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "dee1d85006a7b3a4f5395580f574c3e615ead376",
-      "date": "2026-12-14T13:56:35Z"
+      "sha": "3eb249f705e891266fabf6ec34b0cfb261317312",
+      "date": "2026-12-15T13:52:05Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "9d9fc4e1209b7338320a5d1177ef680f9e351edd",
-      "date": "2026-12-14T19:52:40Z"
+      "sha": "f8a766a6dd3510543863e12d589f03133f832ec8",
+      "date": "2026-12-15T23:38:28Z"
      }
     },
     {
@@ -214,19 +214,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-14T22:22:07+00:00",
+ "generated_at": "2026-12-16T01:03:02+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "30730e3b87d7df63748520841e825f46a873bc77",
-  "run_id": "49407728259"
+  "commit": "fc30cf8892cac91e6cee0eedf22fe885398d61aa",
+  "run_id": "49689129585"
  },
  "ficha": {
-  "id": "sha256:f14a8000eb4bd35e25d868131f75d5cdae5ef5fcfb1b3f717c604b6d662d18da",
+  "id": "sha256:6ff4b2580b7a704e04371fc0a1f2e34323714f353fc5b7b28c6c279cd7af9531",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=catalogo-de-imagens-orbitais",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/catalogo-de-imagens-orbitais.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'catalogo-de-imagens-orbitais' (IBAMA), 2026-12-14, sha256:f14a8000eb4bd35e…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=catalogo-de-imagens-orbitais",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'catalogo-de-imagens-orbitais' (IBAMA), 2026-12-14, sha256:f14a8000eb4bd35e…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=catalogo-de-imagens-orbitais"
+   "en": "5L-TEP Layer 5 record of 'catalogo-de-imagens-orbitais' (IBAMA), 2026-12-16, sha256:6ff4b2580b7a704e…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=catalogo-de-imagens-orbitais",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'catalogo-de-imagens-orbitais' (IBAMA), 2026-12-16, sha256:6ff4b2580b7a704e…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=catalogo-de-imagens-orbitais"
   }
  }
 }

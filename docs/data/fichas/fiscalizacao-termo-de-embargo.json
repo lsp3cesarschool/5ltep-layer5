@@ -18,8 +18,8 @@
    "L4"
   ],
   "integrity": [],
-  "low": 0.3080555555555555,
-  "high": 0.8080555555555555,
+  "low": 0.3075,
+  "high": 0.8075,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
@@ -84,22 +84,15 @@
   "L4": {
    "status": "valid",
    "reason": null,
-   "rate": 0.9777777777777777,
+   "rate": 0.975,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
    "current": true,
    "facts": {
-    "observations": 45,
+    "observations": 40,
     "critical_in_window": 1,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558#864a4d3c0e8f"
    },
    "signals": [
-    {
-     "key": "L4:access:2026-09-16T16:19:30+00:00",
-     "count": 3,
-     "when": "2026-09-16T16:19:30+00:00",
-     "en": "3 resource URL(s) changed (3 moved from dadosabertos.ibama.gov.br to stibamadadosabertosprd.blob.core.windows.net)",
-     "pt": "3 URL(s) de recurso alterada(s) (3 movida(s) de dadosabertos.ibama.gov.br para stibamadadosabertosprd.blob.core.windows.net)"
-    },
     {
      "key": "L4:access:2026-09-22T16:28:15+00:00",
      "count": 3,
@@ -119,15 +112,6 @@
    "when": null,
    "en": "5 of 8 verifiable file(s) do not conform to the declared schema",
    "pt": "5 de 8 arquivo(s) verificável(is) fora do esquema declarado"
-  },
-  {
-   "layer": "L4",
-   "kind": "signal",
-   "key": "L4:access:2026-09-16T16:19:30+00:00",
-   "count": 3,
-   "when": "2026-09-16T16:19:30+00:00",
-   "en": "3 resource URL(s) changed (3 moved from dadosabertos.ibama.gov.br to stibamadadosabertosprd.blob.core.windows.net)",
-   "pt": "3 URL(s) de recurso alterada(s) (3 movida(s) de dadosabertos.ibama.gov.br para stibamadadosabertosprd.blob.core.windows.net)"
   },
   {
    "layer": "L4",
@@ -181,27 +165,6 @@
     "status": "changed_signal_persists",
     "en": "5 of 8 verifiable file(s) do not conform to the declared schema",
     "pt": "5 de 8 arquivo(s) verificável(is) fora do esquema declarado",
-    "digests": {
-     "8f88b43e-287a-470b-a730-db440f9e37fa": "c5336cab703e81437c41d4d44f80f83daf0404f53c322c07a1194b46fbfc70dc",
-     "aba90ea8-e2f3-431e-a0cc-1ae24773843b": "49bdbe891673a2587f1cd34b4262d87730d2576fd5e70afbe5f7b394ca31ec8a",
-     "90d17ce7-6a9b-4bfb-804c-6d52e43af264": "fc7a2f9cad38aa047bf433111196a2f36cfc6a8073ede8ec5893b8eace3016c5",
-     "3360882c-a038-4129-a1f0-7013af37926a": "4cd987b1f7f51884287588016ac0f438a5bd71904f9e61dd80fc619f51555499",
-     "0a4284aa-e142-4d6d-823f-9958f26c829e": "d1e7058480ed19e6c6f865de0ed45f00895506cd8dda7e2f8da78adb382dcbb6",
-     "ccdbf737-0fbf-4547-adf6-267204aa4413": "c3a2c6515d2d1b83e2a4f3a0967dacde143008302d885646085ca6d7eaf46923",
-     "21347475-cd71-41de-a677-f0fbaa8c02b2": "b0c5137470d12911b12535220a4e3d2025a01bb6dbdfc66ede7aa307cf9858a5",
-     "04f7998d-58e1-4717-85f5-401dc9994b19": "6d7e3f494194339606de49cc215eb2365d3c712f7cfb489379d0d0b894559711"
-    },
-    "first_change_seen": "2026-10-14T10:05:24+00:00"
-   },
-   {
-    "key": "L4:access:2026-09-16T16:19:30+00:00",
-    "layer": "L4",
-    "first_reported": "2026-10-13T19:15:59+00:00",
-    "count": 3,
-    "evaluated_at": "2026-10-13T00:35:39+00:00",
-    "status": "changed_signal_persists",
-    "en": "3 resource URL(s) changed (3 moved from dadosabertos.ibama.gov.br to stibamadadosabertosprd.blob.core.windows.net)",
-    "pt": "3 URL(s) de recurso alterada(s) (3 movida(s) de dadosabertos.ibama.gov.br para stibamadadosabertosprd.blob.core.windows.net)",
     "digests": {
      "8f88b43e-287a-470b-a730-db440f9e37fa": "c5336cab703e81437c41d4d44f80f83daf0404f53c322c07a1194b46fbfc70dc",
      "aba90ea8-e2f3-431e-a0cc-1ae24773843b": "49bdbe891673a2587f1cd34b4262d87730d2576fd5e70afbe5f7b394ca31ec8a",
@@ -428,6 +391,30 @@
     "dataset": "fiscalizacao-termo-de-embargo",
     "outcome": "remediated_observed",
     "at": "2026-12-10T20:45:44+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 3,
+    "evaluated_at": "2026-10-13T00:35:39+00:00",
+    "status": "remediated_observed",
+    "en": "3 resource URL(s) changed (3 moved from dadosabertos.ibama.gov.br to stibamadadosabertosprd.blob.core.windows.net)",
+    "pt": "3 URL(s) de recurso alterada(s) (3 movida(s) de dadosabertos.ibama.gov.br para stibamadadosabertosprd.blob.core.windows.net)",
+    "digests": {
+     "8f88b43e-287a-470b-a730-db440f9e37fa": "c5336cab703e81437c41d4d44f80f83daf0404f53c322c07a1194b46fbfc70dc",
+     "aba90ea8-e2f3-431e-a0cc-1ae24773843b": "49bdbe891673a2587f1cd34b4262d87730d2576fd5e70afbe5f7b394ca31ec8a",
+     "90d17ce7-6a9b-4bfb-804c-6d52e43af264": "fc7a2f9cad38aa047bf433111196a2f36cfc6a8073ede8ec5893b8eace3016c5",
+     "3360882c-a038-4129-a1f0-7013af37926a": "4cd987b1f7f51884287588016ac0f438a5bd71904f9e61dd80fc619f51555499",
+     "0a4284aa-e142-4d6d-823f-9958f26c829e": "d1e7058480ed19e6c6f865de0ed45f00895506cd8dda7e2f8da78adb382dcbb6",
+     "ccdbf737-0fbf-4547-adf6-267204aa4413": "c3a2c6515d2d1b83e2a4f3a0967dacde143008302d885646085ca6d7eaf46923",
+     "21347475-cd71-41de-a677-f0fbaa8c02b2": "b0c5137470d12911b12535220a4e3d2025a01bb6dbdfc66ede7aa307cf9858a5",
+     "04f7998d-58e1-4717-85f5-401dc9994b19": "6d7e3f494194339606de49cc215eb2365d3c712f7cfb489379d0d0b894559711"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L4:access:2026-09-16T16:19:30+00:00",
+    "dataset": "fiscalizacao-termo-de-embargo",
+    "outcome": "remediated_observed",
+    "at": "2026-12-16T01:03:02+00:00"
    }
   ]
  },
@@ -499,22 +486,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-14T13:56:34.942839+00:00",
+   "generated_at": "2026-12-15T13:52:05.139243+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "dee1d85006a7b3a4f5395580f574c3e615ead376",
-      "date": "2026-12-14T13:56:35Z"
+      "sha": "3eb249f705e891266fabf6ec34b0cfb261317312",
+      "date": "2026-12-15T13:52:05Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "9d9fc4e1209b7338320a5d1177ef680f9e351edd",
-      "date": "2026-12-14T19:52:40Z"
+      "sha": "f8a766a6dd3510543863e12d589f03133f832ec8",
+      "date": "2026-12-15T23:38:28Z"
      }
     },
     {
@@ -574,19 +561,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-14T22:22:07+00:00",
+ "generated_at": "2026-12-16T01:03:02+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "30730e3b87d7df63748520841e825f46a873bc77",
-  "run_id": "49407728259"
+  "commit": "fc30cf8892cac91e6cee0eedf22fe885398d61aa",
+  "run_id": "49689129585"
  },
  "ficha": {
-  "id": "sha256:b0faf3f6e351a60832ec67d0b38b05af2f0749c110a9fa56afc01891729106d8",
+  "id": "sha256:bbbe8e4d5ea9aee6d71098adac5164b0366b223796e4b50ae8ebb8ddb52595a2",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-termo-de-embargo.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-14, sha256:b0faf3f6e351a608…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-14, sha256:b0faf3f6e351a608…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo"
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-16, sha256:bbbe8e4d5ea9aee6…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-16, sha256:bbbe8e4d5ea9aee6…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo"
   }
  }
 }

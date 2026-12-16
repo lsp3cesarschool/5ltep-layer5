@@ -19,8 +19,8 @@
    "L4"
   ],
   "integrity": [],
-  "low": 0.6312655555555555,
-  "high": 0.9312655555555556,
+  "low": 0.63071,
+  "high": 0.9307099999999999,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
@@ -136,11 +136,11 @@
   "L4": {
    "status": "valid",
    "reason": null,
-   "rate": 0.9777777777777777,
+   "rate": 0.975,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
    "current": true,
    "facts": {
-    "observations": 45,
+    "observations": 40,
     "critical_in_window": 1,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9#d24cdd2783a1"
    },
@@ -650,22 +650,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-14T13:56:34.942839+00:00",
+   "generated_at": "2026-12-15T13:52:05.139243+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "dee1d85006a7b3a4f5395580f574c3e615ead376",
-      "date": "2026-12-14T13:56:35Z"
+      "sha": "3eb249f705e891266fabf6ec34b0cfb261317312",
+      "date": "2026-12-15T13:52:05Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "9d9fc4e1209b7338320a5d1177ef680f9e351edd",
-      "date": "2026-12-14T19:52:40Z"
+      "sha": "f8a766a6dd3510543863e12d589f03133f832ec8",
+      "date": "2026-12-15T23:38:28Z"
      }
     },
     {
@@ -725,19 +725,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-14T22:22:07+00:00",
+ "generated_at": "2026-12-16T01:03:02+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "30730e3b87d7df63748520841e825f46a873bc77",
-  "run_id": "49407728259"
+  "commit": "fc30cf8892cac91e6cee0eedf22fe885398d61aa",
+  "run_id": "49689129585"
  },
  "ficha": {
-  "id": "sha256:e7a6a08d76756f0d7ea4bd903a29db03906a861b6da11efceb9b451bdadf33e1",
+  "id": "sha256:bf684926af4de368d131dab9de4484eab6e1f177e188c0968e6c74d4974aad1f",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-auto-de-infracao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-12-14, sha256:e7a6a08d76756f0d…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-12-14, sha256:e7a6a08d76756f0d…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao"
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-12-16, sha256:bf684926af4de368…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-12-16, sha256:bf684926af4de368…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao"
   }
  }
 }
