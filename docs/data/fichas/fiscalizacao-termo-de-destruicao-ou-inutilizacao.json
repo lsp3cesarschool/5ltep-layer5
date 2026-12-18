@@ -74,7 +74,7 @@
    "evaluated_at": "2026-12-08T01:55:03+00:00",
    "current": true,
    "facts": {
-    "observations": 38,
+    "observations": 36,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/656f3fbb-febc-428a-9e01-2e2d4d54adab#3e6dfb350f30"
    },
@@ -183,22 +183,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-17T05:43:47.532869+00:00",
+   "generated_at": "2026-12-18T05:11:56.994862+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "86dac790a0ed59126f14725e725bef07dde2973b",
-      "date": "2026-12-17T05:43:47Z"
+      "sha": "1b8013df2a0b902d6b83602f5ed7e7f572107b09",
+      "date": "2026-12-18T05:11:57Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "8d96ca10239a63fcae1166a31fb03350186b1573",
-      "date": "2026-12-17T10:18:22Z"
+      "sha": "714030f30f2ccdcd163fa4faf7a044f78475c1b6",
+      "date": "2026-12-18T09:56:54Z"
      }
     },
     {
@@ -258,19 +258,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-17T11:36:44+00:00",
+ "generated_at": "2026-12-18T11:11:17+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "0d1e43159adf6087d6e6bbdf9a15d2539ab5c06d",
-  "run_id": "50043730892"
+  "commit": "375d4818f5178dad53fe820305d78fa661538baa",
+  "run_id": "50283114226"
  },
  "ficha": {
-  "id": "sha256:f18c57831a0f7e9221a50f64b9faefe28cc1722db34cdf1125b7c6384d74301f",
+  "id": "sha256:3a45f3c94a8c314f1510ca57211c386c25ecc4f93aa192b1a38e00d4c6875024",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-termo-de-destruicao-ou-inutilizacao.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-12-17, sha256:f18c57831a0f7e92…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-12-17, sha256:f18c57831a0f7e92…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao"
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-12-18, sha256:3a45f3c94a8c314f…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-destruicao-ou-inutilizacao' (IBAMA), 2026-12-18, sha256:3a45f3c94a8c314f…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-destruicao-ou-inutilizacao"
   }
  }
 }
