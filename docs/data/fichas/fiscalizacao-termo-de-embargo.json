@@ -18,8 +18,8 @@
    "L4"
   ],
   "integrity": [],
-  "low": 0.30694444444444446,
-  "high": 0.8069444444444445,
+  "low": 0.30661764705882355,
+  "high": 0.8066176470588236,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
@@ -84,11 +84,11 @@
   "L4": {
    "status": "valid",
    "reason": null,
-   "rate": 0.9722222222222222,
+   "rate": 0.9705882352941176,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
    "current": true,
    "facts": {
-    "observations": 36,
+    "observations": 34,
     "critical_in_window": 1,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558#864a4d3c0e8f"
    },
@@ -486,22 +486,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-18T05:11:56.994862+00:00",
+   "generated_at": "2026-12-19T05:01:13.238851+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "1b8013df2a0b902d6b83602f5ed7e7f572107b09",
-      "date": "2026-12-18T05:11:57Z"
+      "sha": "001d65f839e6a1c85203e300690d37a7d71d8380",
+      "date": "2026-12-19T05:01:13Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "714030f30f2ccdcd163fa4faf7a044f78475c1b6",
-      "date": "2026-12-18T09:56:54Z"
+      "sha": "7d76e9133a3426c867894546056444471afb7b58",
+      "date": "2026-12-19T09:32:11Z"
      }
     },
     {
@@ -561,19 +561,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-18T11:11:17+00:00",
+ "generated_at": "2026-12-19T10:40:56+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "375d4818f5178dad53fe820305d78fa661538baa",
-  "run_id": "50283114226"
+  "commit": "13d216f936223236c078edce6cbc9daf19e0a7ae",
+  "run_id": "50477406499"
  },
  "ficha": {
-  "id": "sha256:71e4c6ef2f05e905aa325feb19dab77ba54ab8562d6a19d3b4b9d6c5749dda52",
+  "id": "sha256:d8f6203eb9b0f11cadccf6442579694eadd7c768b8b89c6a5494382aebd04773",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-termo-de-embargo.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-18, sha256:71e4c6ef2f05e905…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-18, sha256:71e4c6ef2f05e905…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo"
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-19, sha256:d8f6203eb9b0f11c…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-termo-de-embargo' (IBAMA), 2026-12-19, sha256:d8f6203eb9b0f11c…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-termo-de-embargo"
   }
  }
 }
