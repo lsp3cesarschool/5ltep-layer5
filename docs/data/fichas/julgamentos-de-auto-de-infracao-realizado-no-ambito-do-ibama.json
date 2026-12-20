@@ -73,7 +73,7 @@
    "evaluated_at": "2026-12-08T01:55:03+00:00",
    "current": true,
    "facts": {
-    "observations": 34,
+    "observations": 32,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/41cffdc5-d9ec-4c16-a6eb-ab31407425c4#3d440bbd82be"
    },
@@ -237,22 +237,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-19T05:01:13.238851+00:00",
+   "generated_at": "2026-12-20T04:52:26.867422+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "001d65f839e6a1c85203e300690d37a7d71d8380",
-      "date": "2026-12-19T05:01:13Z"
+      "sha": "04422783cb01889cc4c7eb76af6ecd6c1b4e6de4",
+      "date": "2026-12-20T04:52:27Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "7d76e9133a3426c867894546056444471afb7b58",
-      "date": "2026-12-19T09:32:11Z"
+      "sha": "231317c636ae40436a13c986776eb3b9304ee6f8",
+      "date": "2026-12-20T09:39:29Z"
      }
     },
     {
@@ -312,19 +312,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-19T10:40:56+00:00",
+ "generated_at": "2026-12-20T10:44:30+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "13d216f936223236c078edce6cbc9daf19e0a7ae",
-  "run_id": "50477406499"
+  "commit": "9dd85c63cf23920eca64b6597966e17afed31ff0",
+  "run_id": "50614960777"
  },
  "ficha": {
-  "id": "sha256:0c5d8468096cc68dbff44e26855749c09884244e05bac7da906c92e486ee9918",
+  "id": "sha256:6f2fef69a165397f3c294660449d3817142cc6f6e326e16fc795432050470268",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama' (IBAMA), 2026-12-19, sha256:0c5d8468096cc68d…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama' (IBAMA), 2026-12-19, sha256:0c5d8468096cc68d…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama"
+   "en": "5L-TEP Layer 5 record of 'julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama' (IBAMA), 2026-12-20, sha256:6f2fef69a165397f…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama' (IBAMA), 2026-12-20, sha256:6f2fef69a165397f…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama"
   }
  }
 }
