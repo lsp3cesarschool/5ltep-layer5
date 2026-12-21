@@ -59,7 +59,7 @@
    "evaluated_at": "2026-12-08T01:55:03+00:00",
    "current": true,
    "facts": {
-    "observations": 32,
+    "observations": 30,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/932624b2-b1f5-40f2-970a-a41098e91b01#d662e1ce56a7"
    },
@@ -139,22 +139,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-20T04:52:26.867422+00:00",
+   "generated_at": "2026-12-21T05:27:20.146104+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "04422783cb01889cc4c7eb76af6ecd6c1b4e6de4",
-      "date": "2026-12-20T04:52:27Z"
+      "sha": "a982f8bf2088ca486b0eaf242b0eecb59fa5281b",
+      "date": "2026-12-21T05:27:20Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "231317c636ae40436a13c986776eb3b9304ee6f8",
-      "date": "2026-12-20T09:39:29Z"
+      "sha": "0bd67caae833ee01e6675ef3296a7717635a29e0",
+      "date": "2026-12-21T11:01:16Z"
      }
     },
     {
@@ -214,19 +214,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-20T10:44:30+00:00",
+ "generated_at": "2026-12-21T12:52:58+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "9dd85c63cf23920eca64b6597966e17afed31ff0",
-  "run_id": "50614960777"
+  "commit": "0b29e0348014e60161305f6fec758340c57528ce",
+  "run_id": "50804835321"
  },
  "ficha": {
-  "id": "sha256:459503fc4362ae5b1fd9aa8a48468209c65802749ca9a0d7eac0948b7fb8c025",
+  "id": "sha256:978acf591cd96804bdbab944dc4890aaa28099fe8e8036fff9b4ecbd88604c37",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fontes-energeticas",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fontes-energeticas.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fontes-energeticas' (IBAMA), 2026-12-20, sha256:459503fc4362ae5b…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fontes-energeticas",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fontes-energeticas' (IBAMA), 2026-12-20, sha256:459503fc4362ae5b…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fontes-energeticas"
+   "en": "5L-TEP Layer 5 record of 'fontes-energeticas' (IBAMA), 2026-12-21, sha256:978acf591cd96804…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fontes-energeticas",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fontes-energeticas' (IBAMA), 2026-12-21, sha256:978acf591cd96804…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fontes-energeticas"
   }
  }
 }

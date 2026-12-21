@@ -69,7 +69,7 @@
    "evaluated_at": "2026-12-08T01:55:03+00:00",
    "current": true,
    "facts": {
-    "observations": 32,
+    "observations": 30,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/b705b94b-e5b9-4246-9038-eaf1ecd4ff04#6c1ba666f510"
    },
@@ -197,22 +197,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-20T04:52:26.867422+00:00",
+   "generated_at": "2026-12-21T05:27:20.146104+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "04422783cb01889cc4c7eb76af6ecd6c1b4e6de4",
-      "date": "2026-12-20T04:52:27Z"
+      "sha": "a982f8bf2088ca486b0eaf242b0eecb59fa5281b",
+      "date": "2026-12-21T05:27:20Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "231317c636ae40436a13c986776eb3b9304ee6f8",
-      "date": "2026-12-20T09:39:29Z"
+      "sha": "0bd67caae833ee01e6675ef3296a7717635a29e0",
+      "date": "2026-12-21T11:01:16Z"
      }
     },
     {
@@ -272,19 +272,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-20T10:44:30+00:00",
+ "generated_at": "2026-12-21T12:52:58+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "9dd85c63cf23920eca64b6597966e17afed31ff0",
-  "run_id": "50614960777"
+  "commit": "0b29e0348014e60161305f6fec758340c57528ce",
+  "run_id": "50804835321"
  },
  "ficha": {
-  "id": "sha256:d000a7dfd10247c553c8cc3a5b989616aae6fdbfe7d4eb8ac2ecf9224495d100",
+  "id": "sha256:6e59772b589115d37097b4145249c6aaab20b00917412e32d54454339f70b8aa",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=relatorios-de-comercializacao-de-agrotoxicos",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/relatorios-de-comercializacao-de-agrotoxicos.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'relatorios-de-comercializacao-de-agrotoxicos' (IBAMA), 2026-12-20, sha256:d000a7dfd10247c5…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=relatorios-de-comercializacao-de-agrotoxicos",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'relatorios-de-comercializacao-de-agrotoxicos' (IBAMA), 2026-12-20, sha256:d000a7dfd10247c5…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=relatorios-de-comercializacao-de-agrotoxicos"
+   "en": "5L-TEP Layer 5 record of 'relatorios-de-comercializacao-de-agrotoxicos' (IBAMA), 2026-12-21, sha256:6e59772b589115d3…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=relatorios-de-comercializacao-de-agrotoxicos",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'relatorios-de-comercializacao-de-agrotoxicos' (IBAMA), 2026-12-21, sha256:6e59772b589115d3…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=relatorios-de-comercializacao-de-agrotoxicos"
   }
  }
 }
