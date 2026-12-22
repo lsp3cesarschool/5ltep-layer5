@@ -12,10 +12,8 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0.2,
-  "valid_layers": [
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
   "band": null
  },
@@ -53,13 +51,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
-   "current": true,
+   "current": null,
    "facts": {
-    "observations": 30,
+    "observations": 28,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/0c9880cd-8c76-4da9-bf97-357cc6b6d3d6#9d16b9606ed0"
    },
@@ -139,22 +137,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-21T05:27:20.146104+00:00",
+   "generated_at": "2026-12-22T00:27:41.327830+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "a982f8bf2088ca486b0eaf242b0eecb59fa5281b",
-      "date": "2026-12-21T05:27:20Z"
+      "sha": "b960378b199c2876abaac139f7ca3e691bb618a8",
+      "date": "2026-12-22T00:27:41Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "0bd67caae833ee01e6675ef3296a7717635a29e0",
-      "date": "2026-12-21T11:01:16Z"
+      "sha": "41804a89d3fdbccd06037befd95b8d8830ccbe30",
+      "date": "2026-12-22T10:38:19Z"
      }
     },
     {
@@ -214,19 +212,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-21T12:52:58+00:00",
+ "generated_at": "2026-12-22T12:36:14+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "0b29e0348014e60161305f6fec758340c57528ce",
-  "run_id": "50804835321"
+  "commit": "e8c8bf6b4810596887c5c28b0962d96caa3d9d67",
+  "run_id": "51058941641"
  },
  "ficha": {
-  "id": "sha256:f6c1d85eaeb14cf167e7fbc44bea58c95b22cfe128bdb0c9a0e9407773e55a65",
+  "id": "sha256:721e319460e8908def9f72f013e7f36baceb3bbc51621acd9fd251eb6c4e695c",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal' (IBAMA), 2026-12-21, sha256:f6c1d85eaeb14cf1…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal' (IBAMA), 2026-12-21, sha256:f6c1d85eaeb14cf1…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal"
+   "en": "5L-TEP Layer 5 record of 'sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal' (IBAMA), 2026-12-22, sha256:721e319460e8908d…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal' (IBAMA), 2026-12-22, sha256:721e319460e8908d…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal"
   }
  }
 }

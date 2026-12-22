@@ -10,30 +10,20 @@
   "portal_page": "https://dadosabertos.ibama.gov.br/dataset/pessoas-juridicas-inscritas-no-ctf-aida"
  },
  "qs": {
-  "kind": "partial",
+  "kind": "none",
   "factor": 1.0,
-  "coverage": 0.5,
-  "valid_layers": [
-   "L1",
-   "L4"
-  ],
+  "coverage": 0,
+  "valid_layers": [],
   "integrity": [],
-  "low": 0.49333333333333335,
-  "high": 0.9933333333333334,
-  "band": "undetermined",
-  "eligible": false,
-  "missing_layers": [
-   "L2",
-   "L3"
-  ]
+  "band": null
  },
  "layers": {
   "L1": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
    "evaluated_at": "2026-12-07T14:03:54+00:00",
-   "current": true,
+   "current": null,
    "facts": {
     "level": 2,
     "tables": 1,
@@ -61,13 +51,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
-   "rate": 0.9666666666666667,
+   "status": "expired",
+   "reason": "summary_too_old",
+   "rate": 0.9642857142857143,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
-   "current": true,
+   "current": null,
    "facts": {
-    "observations": 30,
+    "observations": 28,
     "critical_in_window": 1,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/520bbf04-e66f-430b-813b-2efd4bc0d56e#062dbc7cdd2f"
    },
@@ -163,22 +153,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-21T05:27:20.146104+00:00",
+   "generated_at": "2026-12-22T00:27:41.327830+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "a982f8bf2088ca486b0eaf242b0eecb59fa5281b",
-      "date": "2026-12-21T05:27:20Z"
+      "sha": "b960378b199c2876abaac139f7ca3e691bb618a8",
+      "date": "2026-12-22T00:27:41Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "0bd67caae833ee01e6675ef3296a7717635a29e0",
-      "date": "2026-12-21T11:01:16Z"
+      "sha": "41804a89d3fdbccd06037befd95b8d8830ccbe30",
+      "date": "2026-12-22T10:38:19Z"
      }
     },
     {
@@ -238,19 +228,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-21T12:52:58+00:00",
+ "generated_at": "2026-12-22T12:36:14+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "0b29e0348014e60161305f6fec758340c57528ce",
-  "run_id": "50804835321"
+  "commit": "e8c8bf6b4810596887c5c28b0962d96caa3d9d67",
+  "run_id": "51058941641"
  },
  "ficha": {
-  "id": "sha256:38bba9799960f5b33765a941b8b52d7ca3f4c538f772ac223e0320529910c917",
+  "id": "sha256:22a60df457fcf90ef9b32b608a91e6bbef678f58a1c9f7c0ae3c559a1567b3cd",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=pessoas-juridicas-inscritas-no-ctf-aida",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/pessoas-juridicas-inscritas-no-ctf-aida.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'pessoas-juridicas-inscritas-no-ctf-aida' (IBAMA), 2026-12-21, sha256:38bba9799960f5b3…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=pessoas-juridicas-inscritas-no-ctf-aida",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'pessoas-juridicas-inscritas-no-ctf-aida' (IBAMA), 2026-12-21, sha256:38bba9799960f5b3…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=pessoas-juridicas-inscritas-no-ctf-aida"
+   "en": "5L-TEP Layer 5 record of 'pessoas-juridicas-inscritas-no-ctf-aida' (IBAMA), 2026-12-22, sha256:22a60df457fcf90e…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=pessoas-juridicas-inscritas-no-ctf-aida",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'pessoas-juridicas-inscritas-no-ctf-aida' (IBAMA), 2026-12-22, sha256:22a60df457fcf90e…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=pessoas-juridicas-inscritas-no-ctf-aida"
   }
  }
 }
