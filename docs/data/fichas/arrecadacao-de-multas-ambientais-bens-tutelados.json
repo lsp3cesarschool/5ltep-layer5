@@ -12,8 +12,10 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0,
-  "valid_layers": [],
+  "coverage": 0.2,
+  "valid_layers": [
+   "L4"
+  ],
   "integrity": [],
   "band": null
  },
@@ -36,7 +38,7 @@
    "status": "missing",
    "reason": "l2_not_evaluated",
    "rate": null,
-   "evaluated_at": "2026-12-16T15:40:40+00:00",
+   "evaluated_at": "2026-12-23T11:54:08+00:00",
    "current": null,
    "facts": {
     "rules": [],
@@ -65,13 +67,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
-   "rate": 0.9642857142857143,
+   "status": "valid",
+   "reason": null,
+   "rate": 0.9615384615384616,
    "evaluated_at": "2026-12-08T01:55:03+00:00",
-   "current": null,
+   "current": true,
    "facts": {
-    "observations": 28,
+    "observations": 26,
     "critical_in_window": 1,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/ef55602f-73f2-4976-a35d-23d6bfebc1df#99a1875376f4"
    },
@@ -193,14 +195,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-16T15:40:40+00:00",
+   "generated_at": "2026-12-23T11:54:08+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2/main/docs/data/layer2.json",
      "commit": {
-      "sha": "d9a83d3953d6eed94bb5ea4530151f12998f9e92",
-      "date": "2026-12-16T15:40:58Z"
+      "sha": "5bc7a8ffb7fed69e37e15fe6871a2d5afb504cc0",
+      "date": "2026-12-23T11:54:26Z"
      }
     }
    ],
@@ -233,22 +235,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-22T00:27:41.327830+00:00",
+   "generated_at": "2026-12-23T05:53:27.958991+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "b960378b199c2876abaac139f7ca3e691bb618a8",
-      "date": "2026-12-22T00:27:41Z"
+      "sha": "43f21770e36b9f082b05109840ecb83ad56dd886",
+      "date": "2026-12-23T05:53:28Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "41804a89d3fdbccd06037befd95b8d8830ccbe30",
-      "date": "2026-12-22T10:38:19Z"
+      "sha": "de99ee902ac94eab6674bfbfdb8cf35d47cfc1a9",
+      "date": "2026-12-23T10:39:57Z"
      }
     },
     {
@@ -308,19 +310,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-22T12:36:14+00:00",
+ "generated_at": "2026-12-23T12:11:54+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "e8c8bf6b4810596887c5c28b0962d96caa3d9d67",
-  "run_id": "51058941641"
+  "commit": "61a5adbf6c153121c999ac38c8d135dc8e150e9f",
+  "run_id": "51329055799"
  },
  "ficha": {
-  "id": "sha256:da1e8d63ff238e4d264cd2881883df7a34f850518322b2d68296009967b1a097",
+  "id": "sha256:2ad0928cbcdebe600e2bea704ee577b4f97b371b588bde1e59a130314e0cf7c3",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=arrecadacao-de-multas-ambientais-bens-tutelados",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/arrecadacao-de-multas-ambientais-bens-tutelados.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'arrecadacao-de-multas-ambientais-bens-tutelados' (IBAMA), 2026-12-22, sha256:da1e8d63ff238e4d…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=arrecadacao-de-multas-ambientais-bens-tutelados",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'arrecadacao-de-multas-ambientais-bens-tutelados' (IBAMA), 2026-12-22, sha256:da1e8d63ff238e4d…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=arrecadacao-de-multas-ambientais-bens-tutelados"
+   "en": "5L-TEP Layer 5 record of 'arrecadacao-de-multas-ambientais-bens-tutelados' (IBAMA), 2026-12-23, sha256:2ad0928cbcdebe60…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=arrecadacao-de-multas-ambientais-bens-tutelados",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'arrecadacao-de-multas-ambientais-bens-tutelados' (IBAMA), 2026-12-23, sha256:2ad0928cbcdebe60…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=arrecadacao-de-multas-ambientais-bens-tutelados"
   }
  }
 }
