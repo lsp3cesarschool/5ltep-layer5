@@ -59,7 +59,7 @@
    "evaluated_at": "2026-12-08T01:55:03+00:00",
    "current": true,
    "facts": {
-    "observations": 26,
+    "observations": 24,
     "critical_in_window": 0,
     "entity": "https://dadosabertos.ibama.gov.br/dataset/8a511af0-519c-4c8b-8218-60a87a920ba2#a98c68b4e163"
    },
@@ -139,22 +139,22 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-23T05:53:27.958991+00:00",
+   "generated_at": "2026-12-24T05:57:12.835749+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
      "commit": {
-      "sha": "43f21770e36b9f082b05109840ecb83ad56dd886",
-      "date": "2026-12-23T05:53:28Z"
+      "sha": "b641f8f1ba930e65927745ce16abcef64fcfa1a8",
+      "date": "2026-12-24T05:57:13Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "de99ee902ac94eab6674bfbfdb8cf35d47cfc1a9",
-      "date": "2026-12-23T10:39:57Z"
+      "sha": "fd84fd4e1c020a3c88946c3e9a6986855a40b9c2",
+      "date": "2026-12-24T10:48:06Z"
      }
     },
     {
@@ -214,19 +214,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-23T12:11:54+00:00",
+ "generated_at": "2026-12-24T12:20:15+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5",
-  "commit": "61a5adbf6c153121c999ac38c8d135dc8e150e9f",
-  "run_id": "51329055799"
+  "commit": "3c264d33dbe396f7575636adf20b3731135ae509",
+  "run_id": "51583685645"
  },
  "ficha": {
-  "id": "sha256:fb1153e4ed31419d9f50aab85cb578d0fc426232bfed70127a9264827e83e7d6",
+  "id": "sha256:986ccf5d07e57744349233d950103a8eaf5fe92de8230d53e454f2f5fc072c9d",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal' (IBAMA), 2026-12-23, sha256:fb1153e4ed31419d…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal' (IBAMA), 2026-12-23, sha256:fb1153e4ed31419d…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal"
+   "en": "5L-TEP Layer 5 record of 'fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal' (IBAMA), 2026-12-24, sha256:986ccf5d07e57744…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal' (IBAMA), 2026-12-24, sha256:986ccf5d07e57744…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal"
   }
  }
 }
