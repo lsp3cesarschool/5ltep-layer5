@@ -1,0 +1,743 @@
+{
+ "dataset": {
+  "name": "fiscalizacao-auto-de-infracao",
+  "title": "Fiscalização - Auto de infração",
+  "id": "09850847-5ba2-435a-942c-a5dcd7e970c9",
+  "resources": 32,
+  "last_change": "2026-11-25T21:37:13+00:00",
+  "last_type": "SCHEMA_DRIFT",
+  "entity": "https://dadosabertos.ibama.gov.br/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9#d24cdd2783a1",
+  "portal_page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao"
+ },
+ "qs": {
+  "kind": "partial",
+  "factor": 1.0,
+  "coverage": 0.4,
+  "valid_layers": [
+   "L3",
+   "L4"
+  ],
+  "integrity": [],
+  "low": 0.4,
+  "high": 1.0,
+  "band": "undetermined",
+  "eligible": false,
+  "missing_layers": [
+   "L1",
+   "L2"
+  ]
+ },
+ "layers": {
+  "L1": {
+   "status": "expired",
+   "reason": "summary_too_old",
+   "rate": 0.7857,
+   "evaluated_at": "2026-12-07T14:03:20+00:00",
+   "current": null,
+   "facts": {
+    "level": 2,
+    "tables": 14,
+    "verifiable": 14,
+    "conformant": 11
+   },
+   "signals": [
+    {
+     "key": "L1:fiscalizacao-auto-de-infracao",
+     "count": 3,
+     "en": "3 of 14 verifiable file(s) do not conform to the declared schema",
+     "pt": "3 de 14 arquivo(s) verificável(is) fora do esquema declarado"
+    }
+   ]
+  },
+  "L2": {
+   "status": "missing",
+   "reason": "l2_not_evaluated",
+   "rate": null,
+   "evaluated_at": "2026-12-23T11:54:08+00:00",
+   "current": null,
+   "facts": {
+    "rules": [],
+    "checks": 0,
+    "signals": 0,
+    "not_evaluated": [
+     {
+      "rule": "act-end-before-start",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "biomes-without-infraction",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "embargo-link-without-term",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "fact-after-issue",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "fine-outside-legal-limits",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "infraction-coordinates-missing-or-zero",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "issued-over-five-years-after-fact",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "legal-basis-without-infraction",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "notice-before-issue",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "notice-date-implausible",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "seizure-link-without-term",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "species-without-infraction",
+      "reason": "source_portal_unreachable"
+     },
+     {
+      "rule": "municipality-state",
+      "reason": "source_portal_unreachable"
+     }
+    ]
+   },
+   "signals": []
+  },
+  "L3": {
+   "status": "valid",
+   "reason": null,
+   "rate": 1.0,
+   "evaluated_at": "2026-12-05T14:57:01+00:00",
+   "current": false,
+   "facts": {
+    "profile": "ibama-autos-infracao",
+    "window": [
+     "2025-12",
+     "2026-11"
+    ],
+    "pairs_evaluated": 24,
+    "anomalies": 43
+   },
+   "signals": []
+  },
+  "L4": {
+   "status": "valid",
+   "reason": null,
+   "rate": 1.0,
+   "evaluated_at": "2026-12-08T01:55:03+00:00",
+   "current": true,
+   "facts": {
+    "observations": 20,
+    "critical_in_window": 0,
+    "entity": "https://dadosabertos.ibama.gov.br/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9#d24cdd2783a1"
+   },
+   "signals": []
+  }
+ },
+ "findings": [
+  {
+   "layer": "L1",
+   "kind": "signal",
+   "key": "L1:fiscalizacao-auto-de-infracao",
+   "count": 3,
+   "when": null,
+   "en": "3 of 14 verifiable file(s) do not conform to the declared schema",
+   "pt": "3 de 14 arquivo(s) verificável(is) fora do esquema declarado"
+  },
+  {
+   "layer": "L4",
+   "kind": "scope",
+   "when": "2026-11-25T21:37:13+00:00",
+   "en": "the dataset structure changed (SCHEMA_DRIFT): earlier evaluations no longer cover it",
+   "pt": "a estrutura do conjunto mudou (SCHEMA_DRIFT): avaliações anteriores deixam de cobri-lo"
+  },
+  {
+   "layer": "L5",
+   "kind": "unrecorded_change",
+   "when": "2026-12-07T13:57:39+00:00",
+   "resource_id": "b2aba344-95df-43c0-b2ba-f4353cfd9a00",
+   "en": "the bytes of resource b2aba344-95df-43c0-b2ba-f4353cfd9a00 changed between 2026-12-05 and 2026-12-07 with no change in the portal metadata",
+   "pt": "os bytes do recurso b2aba344-95df-43c0-b2ba-f4353cfd9a00 mudaram entre 2026-12-05 e 2026-12-07 sem mudança nos metadados do portal"
+  },
+  {
+   "layer": "L2",
+   "kind": "evidence_lost",
+   "when": "2026-12-09T18:51:27+00:00",
+   "reason": "l2_not_evaluated",
+   "en": "L2 had evidence on this dataset and no longer has it",
+   "pt": "a L2 tinha evidência sobre este conjunto e deixou de ter"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-11-25T21:37:13+00:00",
+   "count": 5,
+   "en": "SCHEMA_DRIFT in 5 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "SCHEMA_DRIFT em 5 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  }
+ ],
+ "outcomes": {
+  "open": [
+   {
+    "key": "L1:fiscalizacao-auto-de-infracao",
+    "layer": "L1",
+    "first_reported": "2026-11-30T16:48:52+00:00",
+    "count": 3,
+    "evaluated_at": "2026-11-30T14:10:54+00:00",
+    "status": "changed_signal_persists",
+    "en": "3 of 14 verifiable file(s) do not conform to the declared schema",
+    "pt": "3 de 14 arquivo(s) verificável(is) fora do esquema declarado",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "f8b3c5d574bc8f374b00d5623220ca035e4999512c281690546d3424c05a4953",
+     "761dbd28-235b-4199-8613-92245416421e": "20a1a8ea7212f919c74bd25a95fc603ad61896f91561e7b4f4a851c259652cc2",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "a105bee91f5ad50dbb0bf744fa2b02b1b934bc8cd9729036e3977a6762dfbcbb",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "b677e08ce43de52e30228e72fec37dbe5cfc1a1e501ccce84b90857f8279c747",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "76287338a13015f863cf9d173275173338873a6449dc98a3eb339888b7475048",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "f72e11a000a7e93affee8f0575c01b28e9f3ef84932760d29103d0b5a6a9d2ff",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "920e148973d30d8c9044c7ad8c2cf4ad86c307bc5803f7b9c20941b57dccf85e",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "28507ab03e1ad1f14461ef13e4d657c1d7094f91e42acd6bd4878d276702b975",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "817b5ba34cfca74b6b283f4327496fbee3b235941d74dc9420b70a60f751358e",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "98d3fbc5e6c0d29eb0e467bd3978f0415bd90f8df69ade1d808b0bc6a81c6b18",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "885819ac12d792eacd1b6e6191ba7c4b523181b2404ca763c41c312667d5616d",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "3d64d5f3f62b5c3b5bd29590b4d50525aa254f46399925bee139e734f565dfdf",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "141b77ff71d7e5290b0452d0fecc75d71e9628c46b0e0bb28e2c7b975823d1d8",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "42f4386e3568ede58ba7d30cf4faf130b693117d42986d2ae221ae4f80081f4a"
+    },
+    "first_change_seen": "2026-12-03T04:50:50+00:00"
+   }
+  ],
+  "closed": [
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 10633,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "10633 signal(s) of rule 'Seizure term cited by the notice but not published' in 109558 check(s)",
+    "pt": "10633 sinal(is) da regra 'Termo de apreensão citado no auto e não publicado' em 109558 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:seizure-link-without-term",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-11-25T15:30:11+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 23233,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "23233 signal(s) of rule 'Biome record without a matching infraction notice' in 294563 check(s)",
+    "pt": "23233 sinal(is) da regra 'Registro de bioma sem auto de infração correspondente' em 294563 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:biomes-without-infraction",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-03T04:50:50+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 34751,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "34751 signal(s) of rule 'Legal basis record without a matching infraction notice' in 689929 check(s)",
+    "pt": "34751 sinal(is) da regra 'Registro de enquadramento sem auto de infração correspondente' em 689929 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:legal-basis-without-infraction",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-03T04:50:50+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 3395,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "3395 signal(s) of rule 'Specimen record without a matching infraction notice' in 38056 check(s)",
+    "pt": "3395 sinal(is) da regra 'Registro de espécime sem auto de infração correspondente' em 38056 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:species-without-infraction",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-03T04:50:50+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 634,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "634 signal(s) of rule 'Unequivocal act ending before it starts' in 86295 check(s)",
+    "pt": "634 sinal(is) da regra 'Fim do ato inequívoco anterior ao início' em 86295 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:act-end-before-start",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 21538,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "21538 signal(s) of rule 'Embargo term cited by the notice but not published' in 96761 check(s)",
+    "pt": "21538 sinal(is) da regra 'Termo de embargo citado no auto e não publicado' em 96761 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:embargo-link-without-term",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 2108,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "2108 signal(s) of rule 'Offence dated after the infraction notice was issued' in 86300 check(s)",
+    "pt": "2108 sinal(is) da regra 'Fato infracional posterior à lavratura do auto' em 86300 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:fact-after-issue",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 28345,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "28345 signal(s) of rule 'Infraction notice without coordinates or at (0,0)' in 246121 check(s)",
+    "pt": "28345 sinal(is) da regra 'Auto de infração sem coordenada ou em (0,0)' em 246121 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:infraction-coordinates-missing-or-zero",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 1596,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "1596 signal(s) of rule 'Notice issued more than five years after the offence' in 84192 check(s)",
+    "pt": "1596 sinal(is) da regra 'Lavratura mais de cinco anos depois do fato' em 84192 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:issued-over-five-years-after-fact",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 1093,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "1093 signal(s) of rule 'Offender notified before the notice was issued' in 432266 check(s)",
+    "pt": "1093 sinal(is) da regra 'Ciência do autuado anterior à lavratura' em 432266 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:notice-before-issue",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-10-13T19:15:59+00:00",
+    "count": 814,
+    "evaluated_at": "2026-10-09T13:34:49+00:00",
+    "status": "remediated_observed",
+    "en": "814 signal(s) of rule 'Municipality code consistent with the state of the same place' in 711926 check(s)",
+    "pt": "814 sinal(is) da regra 'Código do município compatível com a UF do mesmo local' em 711926 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "6bbb85b89fbf8ebd938259d5d7787c4c86a65cae0901564f2076dfe3bf7d5b52",
+     "761dbd28-235b-4199-8613-92245416421e": "254d0e069eb3ce13e4ed92789e5652c01559759672a1123bfc15afabc2b90bff",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "7ab7dfa6f5a53c9a5f2b22ad2d7c410dca4ac8982a14cb5d0b38810576429877",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "1444c22bbdec4b5ba9440172db831ea9c2d87e97ece1023fbc65a44686dc2ab8",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "5c9e7a10c9d7ed170e0de9b6f70fcca7c387c0ff1f1b2bbc1b62d06c6ef90011",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "fdd177808a7ee6022b6676a22dce9f78cc46cc55eb82af357667116cbb846ef4",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "2d627637e78e235ab11bd35b83fe8123a833ce1903616f6a26eb4acbc5f7b009",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "c9f6383fa39d0e2b7e84090f4443ea46c996e048ba709bd1eb7fc949547dad0a",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "827359479f7c025963e7d942277d86b2a996dc9011d937d13b99b1d1a2666ef1",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "5d6daade4f236d51b850669f999cee22e12339265d0525a02503ff6b2fed2d09",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "59b24c5fdd513f5ac30fd3184379bea0b89cd87ca188ee7e9988c3ce29b42dc0",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "7aad824db39192c43e897fd3c106c1f37841f62f2e163c186ded016d4e404917",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "ad9cdfd171e6d079bbb305a10a4eb8e4f51847b4fe226e8222e9b3e23d8978f1",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "2ccaba145abfe74ea5fc6d7cf4b84235f86e3d01a70326747bea5cf54102e1eb"
+    },
+    "first_change_seen": "2026-10-14T10:05:24+00:00",
+    "key": "L2:municipality-state",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
+   },
+   {
+    "layer": "L2",
+    "first_reported": "2026-11-10T12:09:32+00:00",
+    "count": 1489,
+    "evaluated_at": "2026-11-10T12:07:11+00:00",
+    "status": "remediated_observed",
+    "en": "1489 signal(s) of rule 'Simple fine outside the legal limits (BRL 50.00 to BRL 50,000,000.00)' in 543482 check(s)",
+    "pt": "1489 sinal(is) da regra 'Multa simples fora dos limites legais (R$ 50,00 a R$ 50.000.000,00)' em 543482 verificação(ões)",
+    "digests": {
+     "b2aba344-95df-43c0-b2ba-f4353cfd9a00": "5f0aec889f87765d808dcfca6bf7003c9daa03e941874359fb753fb5be840d4a",
+     "761dbd28-235b-4199-8613-92245416421e": "aedcf5883e812750f6acdea1018c5c5b97bd015b44b8d79cf717ed7bc2e8405e",
+     "c3aea257-5c96-44ee-9e49-c1d3a439b61d": "5cfeba3da6a03b70aa889954c7fe9f2050459bcbfef67f470b040ed163652e5f",
+     "903120d7-9a73-46d2-8e22-93576f4f855b": "a23dcde565aea75628b39ef110f4316013407b0a2d096ada2e301b3b5c0dca57",
+     "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9": "daeb5f4ef2a0d494ea8ece2b1d587438d4677bdbde796d0c0ceae90d9b396168",
+     "6f8b8b68-ee86-4ce0-9799-13698ad91062": "153c1c1af7d2d76e5c3e9e76b572ab2d884a0312aa6c786435eb6f43b13eb6e1",
+     "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea": "1d255fd49d9972481bd1bb30b70d969458321d8bca72462b682ebdb81dfd131e",
+     "96c79c3e-a979-47a1-9a05-1eba3df4ce20": "632cd1788a11a6d35d5ddcc0ff036f8f2c136637ba71a7f184491b6743d684b6",
+     "160b14e2-d7d8-40aa-b06c-295575a5fb9c": "b7f7dc7504cbec81a851d54acc2104fcc183af1c4161de2819d39aef2db3f83e",
+     "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5": "c8ec3631c1c74583dec29b8240ec4e05e8324527655fde2761c74646e1aa3e45",
+     "afe30a48-eb96-4915-8f13-c4e838dae033": "aa6bcbd6ff4c1972fe0c7199c568d5d8d923d1a94432a7c784d72f28fad3ec56",
+     "2783a310-045b-4255-869a-c46a5647f8fc": "81e776480de20d4ed819244fe0ecbab83c86bc3ccbfefe85395f1fe30093ad8b",
+     "4244aee7-93c3-4b5f-89aa-fa6a09f1344f": "c11342b70c256730860bf2327e8a51922b3876629f80c2d0d86db6c92f9d9d63",
+     "67fa25c0-8869-4cd9-8938-36d4c7061e07": "1ece16e50cf0aeb7a90744d938ab55716765145882a050795c7934e7e7a9a94f"
+    },
+    "first_change_seen": "2026-11-11T12:39:10+00:00",
+    "key": "L2:fine-outside-legal-limits",
+    "dataset": "fiscalizacao-auto-de-infracao",
+    "outcome": "remediated_observed",
+    "at": "2026-12-09T18:51:27+00:00"
+   }
+  ]
+ },
+ "sources": {
+  "L1": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-07T18:32:07+00:00",
+   "files": [
+    {
+     "path": "results/layer1_summary.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/layer1_summary.json",
+     "commit": {
+      "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
+      "date": "2026-12-07T18:32:07Z"
+     }
+    },
+    {
+     "path": "results/validation.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/validation.json",
+     "commit": {
+      "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
+      "date": "2026-12-07T18:32:07Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer1/"
+  },
+  "L2": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-23T11:54:08+00:00",
+   "files": [
+    {
+     "path": "docs/data/layer2.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2/main/docs/data/layer2.json",
+     "commit": {
+      "sha": "5bc7a8ffb7fed69e37e15fe6871a2d5afb504cc0",
+      "date": "2026-12-23T11:54:26Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer2/"
+  },
+  "L3": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-05T15:38:04+00:00",
+   "files": [
+    {
+     "path": "docs/data/index.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3/main/docs/data/index.json",
+     "commit": {
+      "sha": "9bbbae5b1be89d4cc31dbbbea6d1785d0bfe107b",
+      "date": "2026-09-29T18:50:44Z"
+     }
+    },
+    {
+     "path": "results/ibama-autos-infracao/layer3_summary.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3/main/results/ibama-autos-infracao/layer3_summary.json",
+     "commit": {
+      "sha": "ee6e8793e4ed906e9e204d7635891d8accf74dfb",
+      "date": "2026-12-05T15:38:04Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer3/"
+  },
+  "L4": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-26T05:44:48.393181+00:00",
+   "files": [
+    {
+     "path": "docs/data/layer4.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
+     "commit": {
+      "sha": "1fc7c4620ab78d7df2c59e310ad3984e9375220e",
+      "date": "2026-12-26T05:44:48Z"
+     }
+    },
+    {
+     "path": "docs/data/cross_check.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
+     "commit": {
+      "sha": "b9ae68838c028d8afb704bad07e1fa8311852227",
+      "date": "2026-12-26T10:28:54Z"
+     }
+    },
+    {
+     "path": "data/hash_store.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
+     "commit": {
+      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
+      "date": "2026-12-08T01:55:21Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer4/"
+  }
+ },
+ "policy": {
+  "policy_version": "1.1.0",
+  "aggregation": "arithmetic",
+  "weights": {
+   "L1": 0.3,
+   "L2": 0.3,
+   "L3": 0.2,
+   "L4": 0.2
+  },
+  "cutoff": 0.85,
+  "critical_floor": 0.7,
+  "integrity_factor": 0.5,
+  "integrity_types": [
+   "RETRO_ALTER"
+  ],
+  "scope_types": [
+   "SCHEMA_DRIFT"
+  ],
+  "unrecorded_change": "finding",
+  "cadence_days": {
+   "L1": 7,
+   "L2": 7,
+   "L3": 31,
+   "L4": 0.25
+  },
+  "validity_days": {
+   "L1": 14.0,
+   "L2": 14.0,
+   "L3": 62.0,
+   "L4": 0.5
+  },
+  "l4_window_days": 30,
+  "findings_window_days": 90,
+  "simultaneous_event_min_datasets": 3
+ },
+ "portal": {
+  "portal_url": "https://dadosabertos.ibama.gov.br",
+  "name": "IBAMA",
+  "title": "IBAMA open data portal (Dados Abertos IBAMA)",
+  "repository": "lsp3cesarschool/5ltep-layer5"
+ },
+ "notice": {
+  "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
+  "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
+ },
+ "generated_at": "2026-12-26T11:37:04+00:00",
+ "engine": {
+  "repository": "lsp3cesarschool/5ltep-layer5",
+  "commit": "5c7536faa2eb3cd7392295f49bd4199be37a9cc5",
+  "run_id": "51942084077"
+ },
+ "ficha": {
+  "id": "sha256:933743138a06fc1484de397116aef319a0ed69a3055969cb1a097f6e43c4e9a6",
+  "page": "https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao",
+  "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5/main/docs/data/fichas/fiscalizacao-auto-de-infracao.json",
+  "how_to_cite": {
+   "en": "5L-TEP Layer 5 record of 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-12-26, sha256:933743138a06fc14…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'fiscalizacao-auto-de-infracao' (IBAMA), 2026-12-26, sha256:933743138a06fc14…, https://lsp3cesarschool.github.io/5ltep-layer5/ficha.html?d=fiscalizacao-auto-de-infracao"
+  }
+ }
+}

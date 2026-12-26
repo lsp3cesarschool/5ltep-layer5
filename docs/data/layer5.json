@@ -1,11 +1,11 @@
 {
  "layer": 5,
  "run": {
-  "generated_at": "2026-12-25T12:05:22+00:00",
+  "generated_at": "2026-12-26T11:37:04+00:00",
   "repository": "lsp3cesarschool/5ltep-layer5",
   "version": "0.1.0",
-  "commit": "4790947278ceb45c4730635df1283839184e6043",
-  "run_id": "51782257001"
+  "commit": "5c7536faa2eb3cd7392295f49bd4199be37a9cc5",
+  "run_id": "51942084077"
  },
  "portal": {
   "portal_url": "https://dadosabertos.ibama.gov.br",
@@ -55,13 +55,13 @@
  "layers": {
   "L1": {
    "layer": "L1",
-   "status": "error",
-   "reason": "fetch_failed",
-   "detail": "HTTPError: HTTP Error 503: Backend.max_conn reached",
-   "generated_at": null,
-   "age_days": null,
+   "status": "ok",
+   "reason": null,
+   "detail": null,
+   "generated_at": "2026-12-07T18:32:07+00:00",
+   "age_days": 18.71,
    "validity_days": 14.0,
-   "expired": false,
+   "expired": true,
    "repository": "lsp3cesarschool/5ltep-layer1",
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer1/",
    "workflow": "https://github.com/lsp3cesarschool/5ltep-layer1/actions/workflows/layer1.yml",
@@ -73,67 +73,172 @@
       "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
       "date": "2026-12-07T18:32:07Z"
      }
+    },
+    {
+     "path": "results/validation.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1/main/results/validation.json",
+     "commit": {
+      "sha": "7c90c81282d5faf613ad1e9aa0e1167c2b4978bc",
+      "date": "2026-12-07T18:32:07Z"
+     }
     }
    ],
-   "portal": {}
+   "portal": {
+    "rate": 0.3835,
+    "verifiable": 133,
+    "conformant": 51,
+    "datasets_by_level": {
+     "0": 41,
+     "1": 12,
+     "2": 25,
+     "3": 0,
+     "4": 0
+    }
+   }
   },
   "L2": {
    "layer": "L2",
-   "status": "error",
-   "reason": "fetch_failed",
-   "detail": "HTTPError: HTTP Error 503: Backend.max_conn reached",
-   "generated_at": null,
-   "age_days": null,
+   "status": "ok",
+   "reason": null,
+   "detail": null,
+   "generated_at": "2026-12-23T11:54:08+00:00",
+   "age_days": 2.99,
    "validity_days": 14.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer2",
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer2/",
    "workflow": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/workflows/layer2.yml",
-   "files": [],
-   "portal": {}
+   "files": [
+    {
+     "path": "docs/data/layer2.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2/main/docs/data/layer2.json",
+     "commit": {
+      "sha": "5bc7a8ffb7fed69e37e15fe6871a2d5afb504cc0",
+      "date": "2026-12-23T11:54:26Z"
+     }
+    }
+   ],
+   "portal": {
+    "rate": null,
+    "rules": 35,
+    "evaluated": 0,
+    "references": [
+     "dados.agricultura.gov.br › sistema-de-agrotoxicos-fitossanitarios-agrofit › Produto Técnico",
+     "dados.florestal.gov.br › especies-florestais-madeireiras-comerciais › Dados_abertos_especies_madeireiras_SNIF_fonte_LPF_SFB",
+     "dados.mma.gov.br › especies-ameacadas › FAUNA - Lista de Espécies Ameaçadas - 2021.csv",
+     "dadosabertos.tse.jus.br › codigos-oficiais-de-uf-e-municipios-segundo-o-tse-e-o-ibge › Códigos oficiais de UF e municípios segundo o TSE e o IBGE"
+    ],
+    "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/51323768693"
+   }
   },
   "L3": {
    "layer": "L3",
-   "status": "error",
-   "reason": "fetch_failed",
-   "detail": "HTTPError: HTTP Error 503: Backend.max_conn reached",
-   "generated_at": null,
-   "age_days": null,
+   "status": "ok",
+   "reason": null,
+   "detail": null,
+   "generated_at": "2026-12-05T15:38:04+00:00",
+   "age_days": 20.83,
    "validity_days": 62.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer3",
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer3/",
    "workflow": "https://github.com/lsp3cesarschool/5ltep-layer3/actions/workflows/layer3.yml",
-   "files": [],
+   "files": [
+    {
+     "path": "docs/data/index.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3/main/docs/data/index.json",
+     "commit": {
+      "sha": "9bbbae5b1be89d4cc31dbbbea6d1785d0bfe107b",
+      "date": "2026-09-29T18:50:44Z"
+     }
+    },
+    {
+     "path": "results/ibama-autos-infracao/layer3_summary.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3/main/results/ibama-autos-infracao/layer3_summary.json",
+     "commit": {
+      "sha": "ee6e8793e4ed906e9e204d7635891d8accf74dfb",
+      "date": "2026-12-05T15:38:04Z"
+     }
+    }
+   ],
    "portal": {}
   },
   "L4": {
    "layer": "L4",
-   "status": "error",
-   "reason": "fetch_failed",
-   "detail": "HTTPError: HTTP Error 503: Backend.max_conn reached",
-   "generated_at": null,
-   "age_days": null,
+   "status": "ok",
+   "reason": null,
+   "detail": null,
+   "generated_at": "2026-12-26T05:44:48.393181+00:00",
+   "age_days": 0.24,
    "validity_days": 0.5,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer4",
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer4/",
    "workflow": "https://github.com/lsp3cesarschool/5ltep-layer4/actions/workflows/monitor.yml",
-   "files": [],
-   "portal": {}
+   "files": [
+    {
+     "path": "docs/data/layer4.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/layer4.json",
+     "commit": {
+      "sha": "1fc7c4620ab78d7df2c59e310ad3984e9375220e",
+      "date": "2026-12-26T05:44:48Z"
+     }
+    },
+    {
+     "path": "docs/data/cross_check.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/docs/data/cross_check.json",
+     "commit": {
+      "sha": "b9ae68838c028d8afb704bad07e1fa8311852227",
+      "date": "2026-12-26T10:28:54Z"
+     }
+    },
+    {
+     "path": "data/hash_store.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4/main/data/hash_store.json",
+     "commit": {
+      "sha": "3ba962c4e9284fb65580883833f1f37242ba78b5",
+      "date": "2026-12-08T01:55:21Z"
+     }
+    }
+   ],
+   "portal": {
+    "datasets": 81,
+    "relocations": [
+     {
+      "from": "dadosabertos.ibama.gov.br",
+      "to": "stibamadadosabertosprd.blob.core.windows.net",
+      "urls": 129,
+      "events": 36,
+      "datasets": 25,
+      "last": "2026-12-02T02:09:21+00:00"
+     },
+     {
+      "from": "",
+      "to": "stibamadadosabertosprd.blob.core.windows.net",
+      "urls": 1,
+      "events": 1,
+      "datasets": 1,
+      "last": "2026-10-06T18:19:17+00:00"
+     }
+    ],
+    "toolkit_version": "1.1.0"
+   }
   }
  },
  "totals": {
-  "datasets": 0,
+  "datasets": 81,
   "complete": 0,
-  "partial": 0,
-  "no_content": 0,
+  "partial": 1,
+  "no_content": 80,
   "eligible": 0,
-  "bands": {}
+  "bands": {
+   "none:None": 80,
+   "partial:undetermined": 1
+  }
  },
  "coverage": {
   "L1": {
-   "reached": 0,
+   "reached": 37,
    "valid": 0
   },
   "L2": {
@@ -141,54 +246,4202 @@
    "valid": 0
   },
   "L3": {
-   "reached": 0,
-   "valid": 0
+   "reached": 1,
+   "valid": 1
   },
   "L4": {
-   "reached": 0,
-   "valid": 0
+   "reached": 81,
+   "valid": 81
   }
  },
- "combinations": [],
- "groups": [],
- "unrecorded_changes": [],
+ "combinations": [
+  {
+   "layers": [
+    "L4"
+   ],
+   "datasets": 80
+  },
+  {
+   "layers": [
+    "L3",
+    "L4"
+   ],
+   "datasets": 1
+  }
+ ],
+ "groups": [
+  {
+   "type": "SCHEMA_DRIFT",
+   "when": "2026-11-25T21:37:13+00:00",
+   "datasets": [
+    "arrecadacao-de-multas-ambientais-bens-tutelados",
+    "fiscalizacao-auto-de-infracao",
+    "fiscalizacao-termo-de-embargo",
+    "multas-ambientais-distribuidas-por-bens-tutelados",
+    "pessoas-juridicas-inscritas-no-ctf-aida"
+   ]
+  },
+  {
+   "type": "CONTENT_MOD",
+   "when": "2026-11-18T20:26:28+00:00",
+   "datasets": [
+    "autorizacao-ambiental-para-o-transporte-interestadual-de-produtos-perigosos-aatipp",
+    "fiscalizacao-termo-de-apreensao",
+    "fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b",
+    "julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama",
+    "sisfogo-roi"
+   ]
+  },
+  {
+   "type": "CONTENT_MOD",
+   "when": "2026-10-07T23:02:39+00:00",
+   "datasets": [
+    "fiscalizacao-termo-de-embargo",
+    "rapp-pilhas-e-baterias-importador",
+    "sinaflor-empreendimentos-de-base-florestal"
+   ]
+  }
+ ],
+ "unrecorded_changes": [
+  {
+   "dataset": "fiscalizacao-auto-de-infracao",
+   "resource_id": "b2aba344-95df-43c0-b2ba-f4353cfd9a00",
+   "from": "2026-12-05T14:57:01+00:00",
+   "to": "2026-12-07T13:57:39+00:00",
+   "layers": [
+    "L3",
+    "L1"
+   ]
+  }
+ ],
  "alerts": {
   "new_integrity_events": [],
-  "unavailable_layers": [
-   {
-    "layer": "L1",
-    "status": "error",
-    "reason": "fetch_failed",
-    "detail": "HTTPError: HTTP Error 503: Backend.max_conn reached"
-   },
-   {
-    "layer": "L2",
-    "status": "error",
-    "reason": "fetch_failed",
-    "detail": "HTTPError: HTTP Error 503: Backend.max_conn reached"
-   },
-   {
-    "layer": "L3",
-    "status": "error",
-    "reason": "fetch_failed",
-    "detail": "HTTPError: HTTP Error 503: Backend.max_conn reached"
-   },
-   {
-    "layer": "L4",
-    "status": "error",
-    "reason": "fetch_failed",
-    "detail": "HTTPError: HTTP Error 503: Backend.max_conn reached"
-   }
-  ],
+  "unavailable_layers": [],
   "integrity_open": 0
  },
  "hitl": {
   "status": "instrumented_awaiting_steward",
-  "profiles": []
+  "profiles": [
+   {
+    "profile": "ibama-autos-infracao",
+    "issues": 30,
+    "decided": 0,
+    "open_by_level": {
+     "level-shift": 26,
+     "pending": 4
+    },
+    "human_llm_agreement": null
+   }
+  ]
  },
  "inference": {
-  "paused": "layer4_unavailable",
-  "rounds_observed": 73
+  "open_signals": 48,
+  "closed": {
+   "remediated_observed": 51,
+   "cleared_without_data_change": 2,
+   "withdrawn_observed": 2
+  },
+  "open_by_status": {
+   "unchanged": 0,
+   "changed_signal_persists": 48,
+   "not_reassessed": 0,
+   "reported": 0
+  },
+  "median_days_to_first_change": 0.6,
+  "rounds_observed": 74
  },
- "datasets": []
+ "datasets": [
+  {
+   "name": "antropizacao-dos-biomas-extra-amazonicos",
+   "title": "Antropização dos Biomas Extra-Amazônicos",
+   "resources": 16,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T13:57:21+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:ce43dba6804c43dd29424215c9376eec1f5c72e7ca8c035422a3d428682e000a"
+  },
+  {
+   "name": "arrecadacao-com-tcfa",
+   "title": "Arrecadação com TCFA",
+   "resources": 4,
+   "last_change": "2026-10-08T23:18:16+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T18:23:58+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:30f9a4aad6ff9b8af013a029f679b00aab265314f81374abdee71763dd5405e5"
+  },
+  {
+   "name": "arrecadacao-de-multas-ambientais-bens-tutelados",
+   "title": "Arrecadação de Multas Ambientais Bens tutelados",
+   "resources": 4,
+   "last_change": "2026-11-25T21:37:13+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 1.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:04:50+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 3,
+   "finding_kinds": [
+    "evidence_lost",
+    "scope",
+    "simultaneous"
+   ],
+   "ficha_id": "sha256:f9119a4f44b258ae730abcb532f187283f3cca0cadaa46506ff3f85748ad01a1"
+  },
+  {
+   "name": "ato-declaratorio-ambiental-ada",
+   "title": "Ato Declaratório Ambiental (ADA)",
+   "resources": 4,
+   "last_change": "2026-07-09T03:25:53+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T17:45:09+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "evidence_lost"
+   ],
+   "ficha_id": "sha256:26550173f1e39340de212f2efdd20adb80c0ddb57dba2e71bef298471515c889"
+  },
+  {
+   "name": "audit-probe-1314123",
+   "title": "AUDIT PROBE 1314123 - 可删除",
+   "resources": 1,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T13:57:20+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:93b54cfa9749dcb6fa19bf589f5283430664e4cda6ead1b67c8ca8168155b233"
+  },
+  {
+   "name": "autorizacao-ambiental-para-o-transporte-interestadual-de-produtos-perigosos-aatipp",
+   "title": "Autorização Ambiental para o Transporte Interestadual de Produtos Perigosos - AATIPP",
+   "resources": 4,
+   "last_change": "2026-11-18T20:26:28+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:11:20+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 3,
+   "finding_kinds": [
+    "signal",
+    "simultaneous"
+   ],
+   "ficha_id": "sha256:c8c247267a14978c4d26843d1adc82a64b582c452b6305b80f42d2b42776c961"
+  },
+  {
+   "name": "catalogo-de-imagens-orbitais",
+   "title": "Catálogo de Imagens Orbitais",
+   "resources": 1,
+   "last_change": "2026-10-31T21:29:10+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_nothing_verifiable",
+     "evaluated_at": "2026-12-07T18:32:07+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:fa3634e72e4f319b7ed0529063df27f2024a3db92b09d57924301e659291caec"
+  },
+  {
+   "name": "certificados-ambientais",
+   "title": "Certificados Ambientais",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:22+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:74c5925efeff97f47d657bd024f7a756cefdeffa0d8d43fac9a6f92ce34c09b1"
+  },
+  {
+   "name": "dof-autorizacoes-de-exploracao-florestal",
+   "title": "DOF - Autorizações de Exploração Florestal",
+   "resources": 3,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T17:51:07+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:13857d12fca054cc010c8a577272026eb87d46cced2761355edd61c43019d0c4"
+  },
+  {
+   "name": "dof-conversoes-de-produtos-florestais",
+   "title": "DOF - Conversões de Produtos Florestais",
+   "resources": 3,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T17:58:22+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:71e2d3ce2984dbea5b356b110c8f6668b4aa69a82e163042cd147b57b285d5eb"
+  },
+  {
+   "name": "dof-transportes-de-produtos-florestais",
+   "title": "DOF - Transportes de Produtos Florestais",
+   "resources": 3,
+   "last_change": "2026-11-14T06:12:30+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T16:37:54+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:f0a9e2cbc55add1987d56b74f40b9ed54bf440f7c57fa9fdc023c83164a16258"
+  },
+  {
+   "name": "dof-trechos-e-veiculos-de-transportes-florestais-detalhes",
+   "title": "DOF - Trechos e Veículos de Transportes Florestais (Detalhes)",
+   "resources": 3,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:16:02+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:ad7697c7fd239f892c9181d71005aedfa5d1c01fa5f7debe65aed44cc05d69a5"
+  },
+  {
+   "name": "efluentes-liquidos",
+   "title": "Efluentes Líquidos",
+   "resources": 4,
+   "last_change": "2026-12-04T07:51:06+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T13:57:27+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:b86b6e542000080b4381cb5a7665e019e21a8a1c6ebad3e69fe97c34d163848e"
+  },
+  {
+   "name": "emissoes-de-poluentes-atmosfericos",
+   "title": "Emissões de Poluentes Atmosféricos",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:25+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:28c3dc6d7ad668b018b941727c53c22411ff2c047da13edb8deb117afac86c56"
+  },
+  {
+   "name": "evolucao-das-receitas-arrecadadas",
+   "title": "Evolução das Receitas Arrecadadas",
+   "resources": 4,
+   "last_change": "2026-10-14T17:06:34+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T14:52:50+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:138b8759033945f85fa8338b75911dcfb82bad82416e386865f3ec89911dda33"
+  },
+  {
+   "name": "exploracao-economica-da-madeira-ou-lenha-e-subprodutos-florestais",
+   "title": "Exploração Econômica da Madeira ou Lenha e Subprodutos Florestais",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:26+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:7eb48b484410d97fcf5ff254b0c1a9ef1860af02b902187ffbbe99f4dc4adb1d"
+  },
+  {
+   "name": "extracao-e-tratamento-de-produtos-minerais",
+   "title": "Extração e tratamento de Produtos Minerais",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:29+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:e2f7fe1c255a2c8210e93cb7f2fc02c47f2410561437118386a75b63d8758d84"
+  },
+  {
+   "name": "fabricante-de-produtos-que-utilizam-materia-prima-de-origem-florestal",
+   "title": "Fabricante de Produtos que utilizam matéria prima de origem florestal",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:30+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:f74716fb5e0ae2533ff9899830b3ce8626714d62e65c83707ab2f581aaa0f60d"
+  },
+  {
+   "name": "fila-de-acompanhamento-de-registro-de-agrotoxicos-quimicos",
+   "title": "Fila de acompanhamento de registro de agrotóxicos químicos",
+   "resources": 3,
+   "last_change": "2026-09-28T23:00:33+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T14:52:55+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:61eddc30fb9dead345598fb1ce73608502337853c45a2ef38ae851fb01d71b99"
+  },
+  {
+   "name": "fiscalizacao-auto-de-infracao",
+   "title": "Fiscalização - Auto de infração",
+   "resources": 32,
+   "last_change": "2026-11-25T21:37:13+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.7857,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:03:20+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-05T14:57:01+00:00",
+     "current": false
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "partial",
+    "factor": 1.0,
+    "coverage": 0.4,
+    "valid_layers": [
+     "L3",
+     "L4"
+    ],
+    "low": 0.4,
+    "high": 1.0,
+    "band": "undetermined",
+    "eligible": false,
+    "missing_layers": [
+     "L1",
+     "L2"
+    ],
+    "integrity_open": false
+   },
+   "findings": 5,
+   "finding_kinds": [
+    "evidence_lost",
+    "scope",
+    "signal",
+    "simultaneous",
+    "unrecorded_change"
+   ],
+   "ficha_id": "sha256:933743138a06fc1484de397116aef319a0ed69a3055969cb1a097f6e43c4e9a6"
+  },
+  {
+   "name": "fiscalizacao-notificacao",
+   "title": "Fiscalização - Notificação",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:16:39+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:41418d7a200dcf300a586b232c59b515719791ed1e89a02636959e416d8699f0"
+  },
+  {
+   "name": "fiscalizacao-termo-de-apreensao",
+   "title": "Fiscalização - termo de apreensão",
+   "resources": 18,
+   "last_change": "2026-12-02T02:09:21+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.8571,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:32:37+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 5,
+   "finding_kinds": [
+    "evidence_lost",
+    "signal",
+    "simultaneous"
+   ],
+   "ficha_id": "sha256:07d66ccdf1273fb68087ff3d02c83cf77c30b81d2a0ebbba5f5eab9b7f28fe27"
+  },
+  {
+   "name": "fiscalizacao-termo-de-demolicao",
+   "title": "Fiscalização - Termo de demolição",
+   "resources": 12,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.6667,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:16:58+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:8f53b8c194be68e6911e1e47ee5994862e211eb4ecbbaad1855156a9a21a1da0"
+  },
+  {
+   "name": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
+   "title": "Fiscalização - Termo de destruição ou inutilização",
+   "resources": 20,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.6,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:17:15+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:089a4a81b9e20de2405ba573cc86de91472474c32a0501170bec5aa29987aa43"
+  },
+  {
+   "name": "fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b",
+   "title": "Fiscalização – termo de destruição ou inutilização (série A e B)",
+   "resources": 12,
+   "last_change": "2026-11-25T21:37:13+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 1.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:52:52+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 5,
+   "finding_kinds": [
+    "signal",
+    "simultaneous"
+   ],
+   "ficha_id": "sha256:d4d06d95685cd8bc9cd9c407d017f81add1f81a3c75c6cf128fc838badc60085"
+  },
+  {
+   "name": "fiscalizacao-termo-de-doacao",
+   "title": "Fiscalização - Termo de doação",
+   "resources": 20,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.4,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:17:38+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:aff2169736b8bea5f546c123b4892f0e21ae8586f98f70de0e8d12a06a447893"
+  },
+  {
+   "name": "fiscalizacao-termo-de-embargo",
+   "title": "Fiscalização - termo de embargo",
+   "resources": 32,
+   "last_change": "2026-11-25T21:37:13+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.375,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:05:07+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 5,
+   "finding_kinds": [
+    "evidence_lost",
+    "scope",
+    "signal",
+    "simultaneous"
+   ],
+   "ficha_id": "sha256:df814e12134176f7702b4e2f7b3e710bc50f388bc8240967e98d907c46457bf0"
+  },
+  {
+   "name": "fiscalizacao-termo-de-incineracao",
+   "title": "Fiscalização - Termo de incineração",
+   "resources": 12,
+   "last_change": "2026-06-11T16:05:34+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.6667,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:17:49+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:8102a1877edbec2e58050d0a2652bf9950086e1cd38dbb45af8cb693e33c3425"
+  },
+  {
+   "name": "fiscalizacao-termo-de-soltura",
+   "title": "Fiscalização - Termo de soltura",
+   "resources": 20,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.4,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:53:25+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:54f227e2140cbd17e9201ebc171e6ea3f80efa880665a2ed5c91aaae3923ef3a"
+  },
+  {
+   "name": "fiscalizacao-termo-de-suspensao",
+   "title": "Fiscalização - termo de suspensão",
+   "resources": 12,
+   "last_change": "2026-10-31T21:29:10+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:17:59+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:30f98bf5ce959d0196d446006cac9071b76194e7410ca7b3bc0217f213099df8"
+  },
+  {
+   "name": "fonte-energetica",
+   "title": "Fonte Energética",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:31+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:80f04048654ea164904b7d7a1d614c85dafa6dd16551da2dc4cacdf8030ec64c"
+  },
+  {
+   "name": "fontes-energeticas",
+   "title": "Fontes Energéticas",
+   "resources": 4,
+   "last_change": "2026-11-14T06:12:30+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:36+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:26e58ceaf5427f6b4e9d6ab311a434f80dfdcac89d6db90b1d96a93055d41bfc"
+  },
+  {
+   "name": "imagens-aereas-do-desastre-mariana-mg",
+   "title": "Imagens aéreas do desastre Mariana/MG",
+   "resources": 3,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T13:57:21+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:67229d75a4dbd00d72cffbab274fa97930ae0c175f812163281910ecf2e4a93e"
+  },
+  {
+   "name": "importador-exportador-de-fauna-e-flora-produtos-parte",
+   "title": "Importador/ Exportador de Fauna e Flora - Produtos/ Parte",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:37+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:b51bce18387a20c65f0ef8f7a96a331bdb31dfefc2b4b48bc38f1c84adec7889"
+  },
+  {
+   "name": "julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama",
+   "title": "Julgamentos de Auto de Infração - Realizado no âmbito do IBAMA",
+   "resources": 4,
+   "last_change": "2026-11-18T20:26:28+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T14:32:40+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 3,
+   "finding_kinds": [
+    "evidence_lost",
+    "signal",
+    "simultaneous"
+   ],
+   "ficha_id": "sha256:152edcf51bc3d0147a7dac37b6172c51ac60629d5f3190d843e0f22e8f75a68a"
+  },
+  {
+   "name": "licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama",
+   "title": "Licenças ambientais de atividades e empreendimentos licenciados pelo Ibama",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T14:53:33+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "evidence_lost"
+   ],
+   "ficha_id": "sha256:cc2f5f149c9953b6b3b2997207627d0cb5450f01436d9c66446d3ebee8c764db"
+  },
+  {
+   "name": "multas-ambientais-distribuidas-por-bens-tutelados",
+   "title": "Multas ambientais distribuídas por bens tutelados",
+   "resources": 4,
+   "last_change": "2026-11-25T21:37:13+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 1.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:06:32+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 2,
+   "finding_kinds": [
+    "scope",
+    "simultaneous"
+   ],
+   "ficha_id": "sha256:f87383686b366839a49480a6a7cdcbef1aef596085e327d9fb588572d388a7d0"
+  },
+  {
+   "name": "pescador-profissional",
+   "title": "Pescador Profissional",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:41+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:dc89cc9e03c8f11e6e8df07a2eb934a1961e91ebacb7ad9be4f9085dd36e72b4"
+  },
+  {
+   "name": "pessoas-juridicas-inscritas-no-ctf-aida",
+   "title": "Pessoas jurídicas inscritas no CTF/AIDA",
+   "resources": 4,
+   "last_change": "2026-11-25T21:37:13+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 1.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:03:54+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 2,
+   "finding_kinds": [
+    "scope",
+    "simultaneous"
+   ],
+   "ficha_id": "sha256:4851a65409a645f03df23db52e7f25bf12259ee055e127ae1f2aaa22d05eb8fc"
+  },
+  {
+   "name": "pessoas-juridicas-inscritas-no-ctf-app",
+   "title": "Pessoas jurídicas inscritas no CTF/APP",
+   "resources": 4,
+   "last_change": "2026-06-24T19:48:36+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:59:19+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:a6108abe690d0d11a0b32f1dfc4b1e73cda9fca25bade4ce25ebdbed6c0ff761"
+  },
+  {
+   "name": "plantacao-vegetacao-nativa",
+   "title": "Plantação/ Vegetação Nativa",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:42+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:4f9be07ed2242d8892805d4f41e0c07133847c4c817968316c580c468d502f9d"
+  },
+  {
+   "name": "produtos-reciclados",
+   "title": "Produtos Reciclados",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:43+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:b7a024c792e32220b3af783171853f626d89ba102985ee8b5e320bb9539d10f4"
+  },
+  {
+   "name": "pwnp79151",
+   "title": "p",
+   "resources": 5,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:c248b460e2c75b9953edc3875bc19b73623a44e683b97c24efe4cf1b93289e72"
+  },
+  {
+   "name": "rapp-pilhas-e-baterias-fabricante-nacional",
+   "title": "Rapp Pilhas e Baterias - Fabricante Nacional",
+   "resources": 20,
+   "last_change": "2026-10-06T18:19:17+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.2,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T15:02:38+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 2,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:ebb5daecea3eba40d7b8ab7a232f73bbe0f1c6414c60bd4c8d9cef46ec789e07"
+  },
+  {
+   "name": "rapp-pilhas-e-baterias-importador",
+   "title": "Rapp Pilhas e baterias - Importador",
+   "resources": 24,
+   "last_change": "2026-10-07T23:02:39+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.3333,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:18:11+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 2,
+   "finding_kinds": [
+    "signal",
+    "simultaneous"
+   ],
+   "ficha_id": "sha256:4600ec26c01c5d95424be9e697b1345e267be00a352c10e8c7279af1feec1e9c"
+  },
+  {
+   "name": "rapp-pilhas-e-baterias-reciclador",
+   "title": "Rapp Pilhas e Baterias - Reciclador",
+   "resources": 4,
+   "last_change": "2026-10-31T21:29:10+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:18:12+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:26b9e880ba59273fd72410a0b3838ddda679525005676e3202aae3ef29f18d3a"
+  },
+  {
+   "name": "relatorios-de-comercializacao-de-agrotoxicos",
+   "title": "Relatórios de Comercialização de Agrotóxicos",
+   "resources": 3,
+   "last_change": "2026-11-15T18:46:55+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T18:18:22+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "evidence_lost"
+   ],
+   "ficha_id": "sha256:8edbfe30349650a8c24b41ce4e63d702c91ed5ce81fe3cc56e5d0159280fe9ae"
+  },
+  {
+   "name": "residuos-solidos-armazenador",
+   "title": "Resíduos Sólidos – Armazenador",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:45+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:2fd1f60478dba56140e3f7a5e32c1939a8676307e92677fcc2638211836c0d63"
+  },
+  {
+   "name": "residuos-solidos-destinador",
+   "title": "Resíduos Sólidos – Destinador",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:07:48+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:e7e2283216f7d00bcadabe48612a275f4d57eeea376a71a7e24a8d97008e37c2"
+  },
+  {
+   "name": "residuos-solidos-gerador-a-partir-de-2012",
+   "title": "Resíduos Sólidos - Gerador (a partir de 2012)",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:08:48+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:3a057f87b73233a3a956c2ecedbc50a876465fcfd2f11c886bf9aede0e591b61"
+  },
+  {
+   "name": "residuos-solidos-gerador-anterior-a-2012",
+   "title": "Resíduos Sólidos - Gerador (anterior a 2012)",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:10:49+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:a1882f7d5b59dde5564489025de3303f98494982c0f6cd69ff2dcd3d391eb547"
+  },
+  {
+   "name": "residuos-solidos-transportador",
+   "title": "Resíduos Sólidos – Transportador",
+   "resources": 4,
+   "last_change": "2026-10-02T22:29:04+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:11:08+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:0b81fa5c38b12a381f6299b57aac07eb6ad1206a26b2d32926640a8485bfc3da"
+  },
+  {
+   "name": "siema-comunicado-de-acidente-ambiental",
+   "title": "Siema - Comunicado de Acidente Ambiental",
+   "resources": 3,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T13:57:21+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:1f9b16f796be5f9d304aa1df8f1e10ed50a3fcf45bd15e839c55f381aeb0fd37"
+  },
+  {
+   "name": "silvicultura",
+   "title": "Silvicultura",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:11:09+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:9c9c26a10fd84260e458465490b6aa94bf84030aa412b0faf0381b00f4e4cef0"
+  },
+  {
+   "name": "sinaflor-autorizacao-de-supressao-de-vegetacao",
+   "title": "Sinaflor - Autorização de Supressão de Vegetação",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T17:38:17+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:5486c319401fea6bb9c92263d47e6a7355d10b1ab4b9a971ba45083c4fce0942"
+  },
+  {
+   "name": "sinaflor-autorizacao-de-utilizacao-de-materia-prima-florestal",
+   "title": "Sinaflor - Autorização de Utilização de Matéria-Prima Florestal",
+   "resources": 3,
+   "last_change": "2026-07-08T14:12:22+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T17:38:17+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:2fc69527b1ad0f87f2b1bea96e721899505bdbdd89659939ea7642d28517e32a"
+  },
+  {
+   "name": "sinaflor-autorizacao-especial",
+   "title": "Sinaflor - Autorização Especial",
+   "resources": 3,
+   "last_change": "2026-08-14T02:01:51+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T17:38:20+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:294511c195871cfc177e85d990430987a4c054fb49cd1002464b99d4d98f2900"
+  },
+  {
+   "name": "sinaflor-corte-de-arvores-isoladas",
+   "title": "Sinaflor - Corte de Árvores Isoladas",
+   "resources": 4,
+   "last_change": "2026-07-09T15:12:50+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:23:55+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:371e9fdcee5df52d7d46fc3581185d7554205e3f635e6c1ebb0e2de3bf9ab8f0"
+  },
+  {
+   "name": "sinaflor-empreendimentos-de-base-florestal",
+   "title": "Sinaflor - Empreendimentos de Base Florestal",
+   "resources": 4,
+   "last_change": "2026-10-07T23:02:39+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:53:01+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 3,
+   "finding_kinds": [
+    "signal",
+    "simultaneous"
+   ],
+   "ficha_id": "sha256:c9df827b5f44e3cf41c82ae7514228e3a517af3527d4eb7d4a23a51fc1f30553"
+  },
+  {
+   "name": "sinaflor-exploracao-de-floresta-plantada",
+   "title": "Sinaflor - Exploração de Floresta Plantada",
+   "resources": 3,
+   "last_change": "2026-07-08T14:12:22+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T17:38:28+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:52bb7d67340d7e87db98ac57ce141b28afb876b1b078e8b15c01db4c2d87d425"
+  },
+  {
+   "name": "sinaflor-pmfs-amazonia-legal",
+   "title": "Sinaflor - PMFS Amazônia Legal",
+   "resources": 4,
+   "last_change": "2026-07-08T19:27:07+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T17:38:31+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 2,
+   "finding_kinds": [
+    "evidence_lost",
+    "signal"
+   ],
+   "ficha_id": "sha256:4c20023c37811ccc781c201f9dd18a94ead79fcb946c79ae8f0cdd2f3e23686a"
+  },
+  {
+   "name": "sinaflor-pmfs-outros-biomas",
+   "title": "Sinaflor - PMFS Outros Biomas",
+   "resources": 4,
+   "last_change": "2026-11-14T06:12:30+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:18:27+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:ab22a89ccf57362d1850ca8d5792f0e4199b60612c1f785d5f56c9356473bb97"
+  },
+  {
+   "name": "sinaflor-poa-amazonia-legal",
+   "title": "Sinaflor - POA Amazônia Legal",
+   "resources": 4,
+   "last_change": "2026-09-10T20:30:51+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T17:38:34+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:19b46861c243b2ee8955450e277d9f2356a660b3a918b4a5354a34dc8c5a1d78"
+  },
+  {
+   "name": "sinaflor-poa-outros-biomas",
+   "title": "Sinaflor - POA Outros Biomas",
+   "resources": 4,
+   "last_change": "2026-07-16T02:42:24+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T17:38:36+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:ab644cce8bf6611614f32c3e0ade52205f94b7de077691f745464b28cf6ece5d"
+  },
+  {
+   "name": "sinaflor-responsavel-tecnico",
+   "title": "Sinaflor - Responsável Técnico",
+   "resources": 3,
+   "last_change": "2026-08-12T19:02:56+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 1.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T17:38:40+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:634adebbdc060f9fb49f0e8523de2ab414e9050d41780269c144c7a0d3f8151e"
+  },
+  {
+   "name": "sinaflor-uso-alternativo-do-solo",
+   "title": "Sinaflor - Uso Alternativo do Solo",
+   "resources": 4,
+   "last_change": "2026-10-31T21:29:10+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:18:37+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:78b37344ca07ee52fb4e0c25551103c1955853871a4f361d2d7f8f03e6d172ee"
+  },
+  {
+   "name": "sinaflor-uso-alternativo-do-solo-agricultor-familiar",
+   "title": "Sinaflor - Uso Alternativo do Solo - Agricultor familiar",
+   "resources": 3,
+   "last_change": "2026-10-31T21:29:10+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:18:52+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:8c6835377257e1b9e3f5706d7c74769836f15ec9ce60879b0efd53bba70c97ce"
+  },
+  {
+   "name": "siscites-licencas-de-fauna-e-flora-emitidas",
+   "title": "Siscites - licenças de fauna e flora emitidas",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T17:38:44+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "evidence_lost"
+   ],
+   "ficha_id": "sha256:6ee910a81b02cc5c7e099f6a64ccf49455d8f50cb74d3e7f50d9d2ee8983e42b"
+  },
+  {
+   "name": "sisfauna-comercializacao-de-partes-produtos",
+   "title": "Sisfauna - Comercialização de Partes & Produtos",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:11:12+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:60631981ecb3d20ea9b5c559100e41a6b4229d173d58afcc83997ae804a4cd6c"
+  },
+  {
+   "name": "sisfauna-plantel-estimado",
+   "title": "Sisfauna - Plantel Estimado",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:11:12+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:865dc85e03c76910dee875f0b6e1a12901e34b501371b4d0ab596afc1474fedd"
+  },
+  {
+   "name": "sisfauna-plantel-exato",
+   "title": "Sisfauna - Plantel Exato",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:11:15+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "evidence_lost"
+   ],
+   "ficha_id": "sha256:2bed341f5326789de17f31c17e6ed1bdd4cafa58b2dff6fbd60ab40a03e08a7d"
+  },
+  {
+   "name": "sisfogo-roi",
+   "title": "Sisfogo - ROI",
+   "resources": 5,
+   "last_change": "2026-11-18T20:26:28+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T14:33:01+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 4,
+   "finding_kinds": [
+    "evidence_lost",
+    "signal",
+    "simultaneous"
+   ],
+   "ficha_id": "sha256:b47ede55ee8be68241225891b9d936a192f750c9f98090fee60216c5e476c921"
+  },
+  {
+   "name": "supressao-de-vegetacao-nao-florestal-no-bioma-amazonia",
+   "title": "Supressão de Vegetação não florestal no bioma Amazônia",
+   "resources": 3,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T13:57:22+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:7d9c8fb92bb0f8d756e502ebb25dcb3e5df89f6b94b1cb5428b32ed6eb02b6f7"
+  },
+  {
+   "name": "termos-de-embargo",
+   "title": "Termos de Embargo",
+   "resources": 1,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_nothing_verifiable",
+     "evaluated_at": "2026-12-07T18:32:07+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:30b19bf073f20daf1ed0bdccd5208119782138e93bc1f52876ce2e78f5e56224"
+  },
+  {
+   "name": "transporte-de-produtos-quimicos-perigosos-ou-combustiveis",
+   "title": "Transporte de Produtos Químicos Perigosos ou Combustíveis",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:11:31+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:4f723fff010e5a85de439464a107ddcf2f77945e8cb42e56a6474c3d69755aa2"
+  },
+  {
+   "name": "unidade-poluidora",
+   "title": "Unidade Poluidora",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:11:36+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:cf81ecd9ae5ae23e882af167ac9f974f6ce636ed19aa6ef3d3bfbfb9c1a5cb56"
+  },
+  {
+   "name": "unidades-ibama",
+   "title": "Unidades IBAMA",
+   "resources": 3,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T13:57:23+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:da3554ffe381df7ecd6d120d44868c82a1d933ae181b9965d4f2a2d2bf10cda7"
+  },
+  {
+   "name": "vegetacao-de-mangue-brasileira",
+   "title": "Vegetação de Mangue brasileira",
+   "resources": 3,
+   "last_change": "2026-10-31T12:18:20+00:00",
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-12-07T13:57:23+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:81fab1e29f81f63d219e843761182e75918d218a6010db620d30c5f65fa036ef"
+  },
+  {
+   "name": "vias-despavimentadas",
+   "title": "Vias Despavimentadas",
+   "resources": 4,
+   "last_change": null,
+   "layers": {
+    "L1": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l1_level0",
+     "evaluated_at": "2026-11-30T14:13:25+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 0,
+   "finding_kinds": [],
+   "ficha_id": "sha256:828924e6068a38cdd24c1a3b0171f0120b9fe0183478e802e9918ed1a6a39ef6"
+  },
+  {
+   "name": "volumes-explorados-if-100",
+   "title": "Volumes Explorados - IF 100%",
+   "resources": 3,
+   "last_change": "2026-10-08T23:18:16+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T17:39:09+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "l2_not_evaluated",
+     "evaluated_at": "2026-12-23T11:54:08+00:00",
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 3,
+   "finding_kinds": [
+    "evidence_lost",
+    "signal"
+   ],
+   "ficha_id": "sha256:492c3a50fd3d02803399bcabdbaef498555bbb3b314c75166ec71aaf59d6932d"
+  },
+  {
+   "name": "volumes-explorados-inventario-amostral",
+   "title": "Volumes Explorados - Inventário Amostral",
+   "resources": 3,
+   "last_change": "2026-10-02T22:29:04+00:00",
+   "layers": {
+    "L1": {
+     "status": "expired",
+     "rate": 0.0,
+     "reason": "summary_too_old",
+     "evaluated_at": "2026-12-07T18:22:37+00:00",
+     "current": null
+    },
+    "L2": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L3": {
+     "status": "missing",
+     "rate": null,
+     "reason": "not_reached",
+     "evaluated_at": null,
+     "current": null
+    },
+    "L4": {
+     "status": "valid",
+     "rate": 1.0,
+     "reason": null,
+     "evaluated_at": "2026-12-08T01:55:03+00:00",
+     "current": true
+    }
+   },
+   "qs": {
+    "kind": "none",
+    "factor": 1.0,
+    "coverage": 0.2,
+    "valid_layers": [
+     "L4"
+    ],
+    "band": null,
+    "integrity_open": false
+   },
+   "findings": 1,
+   "finding_kinds": [
+    "signal"
+   ],
+   "ficha_id": "sha256:ba725f8e640e446d007ee9026e680f2d8ffe54cb8bf286b285abd56feafba903"
+  }
+ ]
 }
